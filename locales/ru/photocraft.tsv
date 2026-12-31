@@ -12,6 +12,9 @@
 # consulted or copied; add entries the same way.
 
 	% of all commits	% от всех коммитов
+	% of height	% от высоты
+	% of width	% от ширины
+	'{name}' appears more than once in the first line.	Имя '{name}' встречается в первой строке более одного раза.
 	(coming soon)	(скоро)
 	(No neutral color exists for {mode} mode.)	(Для режима «{mode}» нет нейтрального цвета.)
 	(print to the printer)	(печать на принтере)
@@ -29,13 +32,17 @@
 	125%	125%
 	15 fps	15 кадр/с
 	150%	150%
+	16 Bit	16 бит
+	16 Bits	16 бит
 	16 Bits/Channel	16 бит/канал
+	16bit	16 бит
 	175%	175%
 	180°	180°
 	2-up Horizontal	Два по горизонтали
 	2-up Vertical	Два по вертикали
 	200%	200%
 	24 fps	24 кадр/с
+	24bit	24 бита
 	25 fps	25 кадр/с
 	250%	250%
 	3 by 3 Average	Среднее 3 × 3
@@ -47,12 +54,16 @@
 	30 frames @ 30 fps	30 кадров при 30 кадр/с
 	300%	300%
 	31 by 31 Average	Среднее 31 × 31
+	32 Bit	32 бита
+	32 Bits	32 бита
 	32 bit (float)	32 бит (float)
 	32 Bits/Channel	32 бита/канал
 	32-bit Preview Options	Параметры предпросмотра 32 бит
 	32-bit Preview Options…	Параметры предпросмотра 32 бит…
+	32bit	32 бита
 	3D	3D
 	3D LUT File	Файл 3D LUT
+	3DLUT File	Файл 3DLUT
 	3D…	3D…
 	4 x 4	4 × 4
 	4-up	Четыре
@@ -61,9 +72,12 @@
 	5 x 5	5 × 5
 	50% Gray	50% серого
 	50% Threshold	Порог 50%
+	50% gray	50% серого
 	51 by 51 Average	Среднее 51 × 51
 	6-up	Шесть
 	75%	75%
+	8 Bit	8 бит
+	8 Bits	8 бит
 	8 Bits/Channel	8 бит/канал
 	8 Columns	8 столбцов
 	80%	80%
@@ -73,16 +87,35 @@
 	90° Counter Clockwise	90° против часовой стрелке
 	95%	95%
 	@{login}: {prs} PRs, {commits} commits, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}	@{login}: PR: {prs}, коммиты: {commits}, строки +{added} / −{deleted} (Δ {delta}), двоичные файлы +{binAdded} / −{binDeleted}, {first} – {last}
+	A Background layer cannot be moved, reordered, or given a different blending mode or opacity. Convert it to a normal layer to make those changes.	Фоновый слой нельзя переместить, изменить его порядок или задать ему другой режим наложения или непрозрачность. Чтобы внести эти изменения, преобразуйте его в обычный слой.
+	A Save Images is still running	Сохранение изображений ещё выполняется
+	A bleed this wide leaves no image inside the trim. Use a width of {limit} {unit} or less.	При таком вылете под обрез не остаётся изображения внутри обрезного формата. Задайте ширину {limit} {unit} или меньше.
+	A brush preset keeps everything such a tool preset keeps, and also shows a stroke preview and can be sorted into groups.	Набор кисти хранит всё то же, что и такой набор инструментов, а также показывает образец штриха и может быть отнесён в группу.
+	A brush preset keeps the brush tip and its settings and is listed in the Brushes panel.	Набор кистей хранит кончик кисти и его параметры и отображается на панели «Кисти».
 	A brush preset with this name already exists	Набор параметров кисти с таким именем уже существует
+	A command was canceled or stopped during batch processing. Continue with the next file or stop?	Во время пакетной обработки команда была отменена или остановлена. Перейти к следующему файлу или остановиться?
+	A connected scanner or camera is not found either; importing through WIA is not available in this version.	Подключённый сканер или камера также не найдены; импорт через WIA в этой версии недоступен.
+	A custom shape is placed from its preset	Произвольная фигура размещается из своего набора
 	A frame supports affine transforms; select its image for perspective transforms	Рамка поддерживает аффинные преобразования; для перспективных преобразований выберите её изображение
 	A frame supports affine transforms; select its image to warp it	Рамка поддерживает аффинные преобразования; для деформации выберите её изображение
+	A light touch already paints strongly.	Даже лёгкое касание уже даёт насыщенный мазок.
+	A line with arrowheads can't be shorter than {w} px or thinner than {h} px.	Линия со стрелками не может быть короче {w} пикс. или тоньше {h} пикс.
+	A menu set file was not read: {error}	Файл набора меню не прочитан: {error}
 	A picked document is no longer a grayscale document of the same size.	Один из выбранных документов больше не является документом в градациях серого того же размера.
 	A picked document is no longer open.	Один из выбранных документов больше не открыт.
 	A save to {name} is still running; try again when it finishes	Сохранение в {name} ещё выполняется; повторите попытку после его завершения
+	A tool preset keeps the tool together with its options.	Набор инструментов хранит инструмент вместе с его параметрами.
+	A tool preset with this name already exists	Набор инструментов с таким именем уже существует
 	A:	Ш:
+	AI Blend into Scene	ИИ: вписать в сцену
+	AI Fill…	Заливка ИИ…
+	AI agents may not use PhotoCraft now. Let them in Preferences › AI Integrations, then ask the agent here.	ИИ-агентам сейчас нельзя пользоваться PhotoCraft. Разрешите им доступ в разделе «Настройки › Интеграции с ИИ», затем обратитесь к агенту здесь.
+	AI apps such as Claude can open, edit and save documents in this window. Only programs on this computer can connect.	ИИ-приложения, такие как Claude, могут открывать, редактировать и сохранять документы в этом окне. Подключаться могут только программы на этом компьютере.
 	About PhotoCraft	О программе PhotoCraft
 	About {app}	О программе {app}
 	Absolute	Абсолютный
+	Abstract	Абстрактный
+	Abstract Profile	Абстрактный профиль
 	Accelerated	Ускоренное
 	Accented Edges	Акцентированные края
 	Accept and Go to Conflict	Принять и перейти к конфликту
@@ -92,17 +125,30 @@
 	Action playback failed: {error}	Не удалось воспроизвести операцию: {error}
 	Action playback stopped	Воспроизведение операции остановлено
 	Actions	Операции
+	Active Layers	Активные слои
 	Actual Color	Фактический цвет
 	Actual Pixels	Реальный размер
+	Actual Size uses Screen Resolution because the display's physical size is unavailable	«Реальный размер» использует разрешение экрана, так как физический размер дисплея неизвестен
+	Actual Size uses the display's physical resolution	«Реальный размер» использует физическое разрешение дисплея
 	Adaptive Wide Angle	Адаптивный широкий угол
 	Adaptive Wide Angle isn't open	Адаптивный широкий угол не открыт
 	Adaptive Wide Angle…	Адаптивный широкий угол…
 	Add  (hold {key} to subtract)	Добавить  (удерживайте {key}, чтобы вычесть)
+	Add Anchor Point	Добавить опорную точку
+	Add Anchor Point tool	Инструмент «Добавить узел»
+	Add Frame to Layer	Добавить рамку на слой
+	Add Mask To Selection	Добавить маску к выделению
+	Add Noise Layer…	Слой с добавлением шума…
+	Add Pin	Добавить булавку
+	Add To Selection	Добавить к выделению
+	Add Transparency Mask	Добавить маску прозрачности
+	Add Variable	Добавить переменную
 	Add a layer style	Добавить стиль слоя
 	Add a mask  (from the selection; {key} inverts)	Добавить маску  (из выделения; {key} инвертирует)
 	Add a mask  (from the selection; ⌥ inverts)	Добавить маску  (из выделенной области; ⌥ инвертирует)
 	Add an adjustment	Добавить коррекцию
 	Add Anchor Point Tool	Добавить узел
+	Add artboard	Добавить монтажную область
 	Add beauty precomp from the AOVs	Добавить предкомпозит красоты из AOV
 	Add disk	Добавить диск
 	Add Layer Above to Selection	Добавить слой выше к выбору
@@ -114,15 +160,23 @@
 	Add Noise	Добавить шум
 	Add Noise…	Добавить шум…
 	Add Open Files	Добавить открытые файлы
+	Add from device	Добавить с устройства
+	Add image	Добавить изображение
+	Add or generate images	Добавить или сгенерировать изображения
 	Add pair	Добавить пару
 	Add Pins	Добавить булавки
 	Add Shortcut	Добавить комбинацию
 	Add space after paragraph	Добавить интервал после абзаца
 	Add space before paragraph	Добавить интервал перед абзацем
 	Add Stop	Добавить ограничитель
+	Add the default gradients to the end of the gradient presets?	Добавить стандартные градиенты в конец наборов градиентов?
+	Add the files to load	Добавьте файлы для загрузки
 	Add to	Добавить к
 	Add to Favorites	Добавить в избранное
 	Add to Sample	Добавить к выборке
+	Add to brushed area	Добавить к закрашенной области
+	Add to mask	Добавить к маске
+	Add to mask areas to apply adjustment to more of the image	Добавьте к областям маски, чтобы применить коррекцию к большей части изображения
 	Add to selection  ({key})	Добавить к выделению  ({key})
 	Add to selection  (⇧)	Добавить к выделенной области  (⇧)
 	Add Vector Mask	Добавить векторную маску
@@ -130,17 +184,29 @@
 	Add “copy” to Copied Layers and Groups	Добавлять «копия» к дублированным слоям и группам
 	Added swatch {name}	Добавлен образец {name}
 	Additional plugins folder	Дополнительная папка плагинов
+	Adds an anchor point to a path.	Добавляет узел на контур.
+	Adds crispness to the area you paint over.	Повышает чёткость там, где вы проводите кистью.
 	Adds grain to the soft edges of the brush tip.	Добавляет зерно к мягким краям кисти.
+	Adds or removes color saturation where you paint.	Повышает или снижает насыщенность цвета там, где вы проводите кистью.
+	Adds text that runs across the page.	Добавляет горизонтальный текст на страницу.
+	Adds text that runs down the page.	Добавляет вертикальный текст на страницу.
 	Adds the current gradient to the Gradients panel	Добавляет текущий градиент на панель «Градиенты»
+	Adds, moves and resizes artboards.	Добавляет, перемещает и меняет размер монтажных областей.
 	Adjust for Zoom	Учитывать масштаб
 	Adjust Interval For Loops	Настроить интервал циклов
+	Adjust spacing to fit	Подогнать интервал по размеру
+	Adjust the degree of diffusion	Настроить степень диффузии
+	Adjust the text selection box to include up to 3 lines of text.	Настройте рамку выделения текста так, чтобы в неё входило до 3 строк текста.
 	Adjustment	Корректирующий
+	Adjustment Brush tool	Инструмент «Корректирующая кисть»
+	Adjustment Composite	Композит коррекции
 	Adjustment Layer	Корректирующий слой
 	Adjustment Layers	Корректирующие слои
 	Adjustment layers have nothing to transform	В корректирующих слоях нечего трансформировать
 	Adjustment Preview	Предпросмотр коррекции
 	Adjustment Properties	Свойства коррекции
 	Adjustment visible	Коррекция видима
+	Adjustment:	Коррекция:
 	Adobe	Adobe
 	Adobe rgb	Adobe RGB
 	Adobe RGB (1998)	Adobe RGB (1998)
@@ -161,9 +227,15 @@
 	AI Integrations	Интеграции ИИ
 	AI Integrations…	Интеграции ИИ…
 smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded source; format-specific features may change.	Содержимое AI/PDF/EPS будет редактироваться как SVG. Сохранение заменит встроенный источник; особенности исходного формата могут измениться.
+	Agent	Агент
+	Airbrush Pressure Flow	Аэрограф: поток по нажиму
+	Airbrush Soft	Мягкий аэрограф
 	Airbrush: keeps depositing paint while the pointer rests.	Аэрограф: продолжает наносить краску, пока курсор неподвижен.
 	Airbrush: keeps painting while the pointer rests.	Аэрограф: продолжает рисовать, пока указатель неподвижен.
 	Align	Выравнивание
+	Align Edges	Выровнять края
+	Align Layers to Selection	Выровнять слои по выделению
+	Align To:	Выровнять по:
 	Align and Distribute	Выровнять и распределить
 	Align and distribute	Выровнять и распределить
 	Align bottom edges	Выровнять нижние края
@@ -172,28 +244,41 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	Align right edges	Выровнять по правому краю
 	Align top edges	Выровнять верхние края
 	Align vertical centers	Выровнять центры по вертикали
+	Align with Layer	Выровнять по слою
 	Align with layer	По слою
 	Align {what}	Выровнять: {what}
+	Align:	Выровнять:
 	Aligned	Выровнено
 	All	Всё
 	All Classes	Все классы
 	All Layers No Adjustments	Все слои без коррекции
+	All Paths	Все контуры
+	All Visible Layers	Все видимые слои
 	All shortcuts reset to PhotoCraft defaults.	Все комбинации клавиш сброшены к стандартным PhotoCraft.
 	All User Slices	Все пользовательские фрагменты
+	Allow Tool Recording	Разрешить запись инструментов
 	Allow agent control	Разрешить управление агентами
 	Allow Continue	Разрешить продолжение
 	Allow Non-Linear History	Разрешить нелинейную историю
 	Allow scripts to connect	Разрешить подключение сценариев
+	Allows rotation and scaling of selection	Разрешает поворот и масштабирование выделения
+	Also process images in nested source folders	Обрабатывать также изображения во вложенных исходных папках
 	Alt-click a plane to set the clone source	Щёлкните плоскость с Alt, чтобы задать источник клонирования
 	Alt-click to define a source point to clone from	Alt+щелчок, чтобы задать точку-источник клонирования
 	Alt-click went to the desktop, which moves windows with Alt-drag. Set its window-move key to Super, or latch Alt in Window › Modifier Keys.	Alt+щелчок перехватило окружение рабочего стола: оно перемещает окна через Alt+перетаскивание. Назначьте для перемещения окон клавишу Super или зафиксируйте Alt в меню Окно › Клавиши-модификаторы.
+	Alternate patterns	Чередовать узоры
+	Alternate {n} of {count}	Вариант {n} из {count}
 	Alternates for Current Selection	Варианты для текущего выделения
 	Alternative	Альтернативный
 	Altitude	Высота
+	Always Show Guides	Всегда показывать направляющие
 	Always create smart objects when placing	Всегда создавать смарт-объекты при помещении
 	Always Show Overlay	Всегда показывать перекрытие
+	Always use Pressure for Opacity. When off, Brush Preset controls pressure	Всегда использовать нажим для непрозрачности. Если выключено, нажимом управляет набор кистей
+	Always use Pressure for Size. When off, Brush Preset controls pressure	Всегда использовать нажим для размера. Если выключено, нажимом управляет набор кистей
 	Always use pressure for opacity	Всегда использовать нажим для непрозрачности
 	Always use pressure for size	Всегда использовать нажим для размера
+	Always use sidecar XMP files	Всегда использовать сопроводительные файлы XMP
 	Ambience	Атмосфера
 	Ambient	Окружающий свет
 	Amount	Эффект
@@ -201,26 +286,49 @@ cameraRaw	Amount	Интенсивность
 	Amount:	Эффект:
 	Amplitude Max	Макс. амплитуда
 	Amplitude Min	Мин. амплитуда
+	An integer between 1 and 5000 is required. Closest value inserted.	Требуется целое число от 1 до 5000. Подставлено ближайшее значение.
+	An integer between 1% and 100% is required. Closest value inserted.	Требуется целое число от 1% до 100%. Подставлено ближайшее значение.
 	Analysis	Анализ
 	Anamorphic 2:1 (2)	Анаморф 2:1 (2)
 	Anchor:	Привязка:
 	Android 1080p	Android 1080p
 	Angle Gradient	Угловой градиент
 	Angle Jitter	Колебание угла
+	Angle and roundness	Угол и округлость
+	Angle from path	Угол от контура
 	Angled Strokes	Наклонные штрихи
+	Animals	Животные
 	Animated zoom	Анимированное масштабирование
 	Animation Options	Параметры анимации
 	Anisotropic	Анизотропный
+	Another file operation is active in this folder. Try again when it finishes.	В этой папке выполняется другая файловая операция. Повторите попытку после её завершения.
+	Answer the layer warning to continue	Чтобы продолжить, ответьте на предупреждение о слое
+	Answer the open question first, then add the tool preset again.	Сначала ответьте на открытый вопрос, а затем снова добавьте набор инструментов.
+	Answer the open question first, then append the default gradients again.	Сначала ответьте на открытый вопрос, а затем снова добавьте стандартные градиенты.
+	Answer the open question first, then convert the smart object again.	Сначала ответьте на открытый вопрос, затем преобразуйте смарт-объект ещё раз.
+	Answer the open question first, then delete the group again.	Сначала ответьте на открытый вопрос, затем удалите группу ещё раз.
+	Answer the open question first, then delete the tool preset again.	Сначала ответьте на открытый вопрос, а затем снова удалите набор инструментов.
+	Answer the open question first, then try again.	Сначала ответьте на открытый вопрос, а затем повторите попытку.
+	Answer the open question first.	Сначала ответьте на открытый вопрос.
 	Answer the unsaved-changes prompt first	Сначала ответьте на запрос о несохранённых изменениях
+	Anti-alias brush application	Сглаживать нанесение кистью
 	Anti-aliased	Сглаживание
 	Anti-aliasing method	Метод сглаживания
 	Any	Любой
+	Any bleed leaves no image inside the trim at this print size. Enter 0 {unit} for no bleed.	При таком формате печати любой вылет не оставляет изображения внутри обрезного формата. Введите 0 {unit}, чтобы убрать вылет.
 	Aperture	Диафрагма
 shape	Appearance	Оформление
 	Appearance (Layer Style)	Внешний вид (стиль слоя)
 	Appearance Mode	Режим оформления
+	Append	Добавить
+	Append Default Gradients	Добавить стандартные градиенты
+	Append Default Gradients…	Добавить стандартные градиенты…
+	Append Default Patterns…	Добавить узоры по умолчанию…
+	Append adds them after the current tool presets.	«Добавить» помещает их после текущих наборов инструментов.
 	Apple RGB	Apple RGB
 	Apple Watch 45mm	Apple Watch 45 мм
+	Application Menu Command	Команда меню приложения
+	Application Menus	Меню приложения
 	Applies at next launch.	Применится при следующем запуске.
 	Applies immediately when saved. Memory is not reserved in advance.	Применяется сразу после сохранения. Память заранее не резервируется.
 	Apply At Canvas Bounds	Применить эффект на границах холста
@@ -239,14 +347,22 @@ shape	Appearance	Оформление
 	Apply the removal ({key})	Применить удаление ({key})
 	Apply to All	Применить ко всем
 	Apply Vanishing Point ({key})	Применить точку схода ({key})
+	Apply to All Commands	Применить ко всем командам
+	Apply to current strokes	Применить к текущим мазкам
+	Apply to object	Применить к объекту
 	Apply {option}: {state}	Применить {option}: {state}
+	Applying abstract profiles is not supported yet: {name} was not applied, the layer keeps its LUT.	Применение абстрактных профилей пока не поддерживается: {name} не применён, в слое остаётся прежняя LUT.
+	Applying device link profiles is not supported yet: {name} was not applied, the layer keeps its LUT.	Применение профилей связи устройств пока не поддерживается: {name} не применён, в слое остаётся прежняя LUT.
 	Aqua	Голубой
 cameraRaw	Aqua	Голубые
+	Arabic	Арабский
+	Arabic-Indic	Арабско-индийские
 	Arbitrary	Произвольный
 	Arbitrary…	Другой угол…
 	Arc Lower	Нижняя дуга
 	Arc Upper	Верхняя дуга
 	Arch	Арочная
+	Are you sure you want to delete all notes?	Вы действительно хотите удалить все заметки?
 	Are you sure you want to quit?	Вы действительно хотите выйти?
 	Are you sure?	Вы уверены?
 	Around Center	Вокруг центра
@@ -254,13 +370,20 @@ cameraRaw	Aqua	Голубые
 	Art & Illustration	Искусство и иллюстрация
 	Art History Brush	Кисть истории искусств
 	Art History Brush Tool	Инструмент «Кисть истории искусств»
+	Art History Brush tool	Инструмент «Кисть истории искусств»
 	Artboard Background Color	Цвет фона монтажной области
+	Artboard Content Only	Только содержимое монтажной области
+	Artboard Names	Имена монтажных областей
 	Artboard from Group	Монтажная область из группы
 	Artboard from Group…	Монтажная область из группы…
 	Artboard from Layers	Монтажная область из слоёв
 	Artboard from Layers…	Монтажная область из слоёв…
 	Artboard Guides	Направляющие монтажной области
 	Artboard Tool	Монтажная область (инструмент)
+	Artboard guide color	Цвет направляющих монтажной области
+	Artboard guide style	Стиль направляющих монтажной области
+	Artboard tool	Инструмент «Монтажная область»
+	Artboards To PDF was successful.	Монтажные области успешно сохранены в PDF.
 	Artboards to Files	Монтажные области в файлы
 	Artboards to Files…	Монтажные области в файлы…
 	Artboards to PDF	Монтажные области в PDF
@@ -268,18 +391,1554 @@ cameraRaw	Aqua	Голубые
 	Artboard…	Монтажная область…
 	ArtCraft Website	Сайт ArtCraft
 	Artist	Автор
+	As Is keeps the original image size, even if the image extends beyond the layer.	«Как есть» сохраняет исходный размер изображения, даже если оно выходит за границы слоя.
+	As Typed	Как набрано
+	As:	Как:
 	Ask	Спрашивать
+	Ask When Opening	Спрашивать при открытии
 	Ask before saving layered tiff	Спрашивать перед сохранением многослойного TIFF
 	Ask Before Saving Saved Embedded	Спрашивать перед сохранением встроенного
 	Ask On Mismatch	Спрашивать при несовпадении
 	Ask On Missing	Спрашивать при отсутствии
 	Ask On Paste	Спрашивать при вставке
 	Ask When Pasting	Спрашивать при вставке
+	Ask where to export each time	Каждый раз спрашивать, куда экспортировать
 	Assign Profile	Назначить профиль
 	Assign working space	Назначить рабочее пространство
 	At	Позиция
 	Attempt to Automatically Align Source Images	Попытаться автоматически выровнять исходные изображения
+	Audio Track	Аудиодорожка
 	Author Title	Имя автора
+	Auto Refresh	Автообновление
+	Auto Scale Image	Автомасштабирование изображения
+	Auto Show Guides	Автопоказ направляющих
+	Auto-Show Hidden Panels	Автопоказ скрытых панелей
+	Average the colors of all visible layers, not just this one	Усреднять цвета всех видимых слоёв, а не только этого
+	Background Eraser tool	Инструмент «Фоновый ластик»
+	Batch completed with errors. See the error log for details.	Пакетная обработка завершена с ошибками. Подробности в журнале ошибок.
+	Batch finished, but the error log could not be saved.	Пакетная обработка завершена, но сохранить журнал ошибок не удалось.
+	Bengali	Бенгальский
+	Bit Depth	Глубина цвета
+	Black and White	Чёрно-белое
+	Bleed	Вылет под обрез
+	Bleed...	Вылет под обрез...
+	Blend Images Together	Смешать изображения
+	Blend Method	Метод наложения
+	Blend Text Colors Using Gamma	Смешивать цвета текста с учётом гаммы
+	Blue Filter	Синий фильтр
+	Blur Layer	Слой размытия
+	Blur More Layer	Слой сильного размытия
+	Blur Pins	Булавки размытия
+	Blur tool	Инструмент «Размытие»
+	Bottom align text	Выровнять текст по нижнему краю
+	Bow	Дуга
+	Box Blur Layer…	Слой размытия по рамке…
+	Brick Fill	Кирпичная кладка
+	Bricks	Кирпичи
+	Bright Highlights	Яркие света
+	Brightness randomness	Случайность яркости
+	Brush Leash	Поводок кисти
+	Brush Leash Color	Цвет поводка кисти
+	Brush Leash Color:	Цвет поводка кисти:
+	Brush Preset	Набор кистей
+	Brush Preview Color	Цвет предпросмотра кисти
+	Brush Tip Outline	Контур кончика кисти
+	Brush group deleted.	Группа кистей удалена.
+	Brush strength follows pen pressure evenly.	Сила кисти равномерно следует нажиму пера.
+	Brush tip preview	Просмотр кончика кисти
+	Brush tip preview unavailable	Просмотр кончика кисти недоступен
+	Brush tips	Кончики кистей
+	Brush tool	Инструмент «Кисть»
+	Brushed area	Закрашенная область
+	Brushes (*.abr)	Кисти (*.abr)
+	Bulgarian	Болгарский
+	Bulleted list	Маркированный список
+	Burn tool	Инструмент «Затемнитель»
+	Byte Order	Порядок байтов
+	Cache Levels and Cache Tile Size changed.	Уровни кэша и размер блока кэша изменены.
+	Cache Levels changed.	Уровни кэша изменены.
+	Cache Tile Size changed.	Размер блока кэша изменён.
+	Calligraphy Flat	Плоская каллиграфическая
+	Camera Raw Defaults	Настройки Camera Raw по умолчанию
+	Camera Raw Filter	Фильтр Camera Raw
+	Cancel any current edits	Отменить все текущие изменения
+	Cancel could not take back the replacements: other changes came after them.	Отмена не смогла вернуть замены: после них были сделаны другие изменения.
+	Cancel current crop operation	Отменить текущее кадрирование
+	Cannot erase to history because the source history state has no matching layer.	Нельзя стереть до состояния истории: в исходном состоянии истории нет соответствующего слоя.
+	Canvas Extension	Расширение холста
+	Canvas Extension Color	Цвет расширения холста
+	Canvas Texture	Текстура холста
+	Canvas menu	Меню холста
+	Catalan	Каталанский
+	Center Content in Frame	Центрировать содержимое в рамке
+	Chalk	Мел
+	Change Text Orientation	Изменить ориентацию текста
+	Change/Find	Заменить и найти
+	Changes all layers below. Click to change only the layer below.	Изменяет все слои ниже. Щёлкните, чтобы изменять только слой ниже.
+	Changes only the layer below. Click to change all layers below.	Изменяет только слой ниже. Щёлкните, чтобы изменять все слои ниже.
+	Changing modes will discard an adjustment layer; change mode anyway?	При смене режима корректирующий слой будет отброшен. Всё равно сменить режим?
+	Channel Options	Параметры канала
+	Character Alignment	Выравнивание символов
+	Chartreuse	Шартрез
+	Check that the device is connected to the computer and switched on.	Проверьте, что устройство подключено к компьютеру и включено.
+	Chinese (Simplified)	Китайский (упрощённый)
+	Chinese (Traditional)	Китайский (традиционный)
+	Choose a Workspace	Выбрать рабочую среду
+	Choose a batch folder…	Выберите папку пакетной обработки…
+	Choose a brush file (.abr).	Выберите файл кистей (.abr).
+	Choose a brush file to save.	Выберите файл кистей для сохранения.
+	Choose a displacement map	Выберите карту смещения
+	Choose a file type that supports this document's colour mode and bit depth.	Выберите тип файла, поддерживающий цветовой режим и глубину цвета этого документа.
+	Choose a folder for the droplet's output...	Выберите папку для результатов дроплета...
+	Choose a format that keeps it, such as PhotoCraft (.pcraft), or save a copy.	Выберите формат, который это сохраняет, например PhotoCraft (.pcraft), или сохраните копию.
+	Choose a gradient file to save.	Выберите файл градиентов для сохранения.
+	Choose a patch mode	Выберите режим заплатки
+	Choose a pattern file (.pat).	Выберите файл узоров (.pat).
+	Choose a pattern first.	Сначала выберите узор.
+	Choose a remix mode	Выберите режим переработки
+	Choose a saved tool preset set from the Tool Presets panel menu.	Выберите сохранённый комплект наборов инструментов в меню панели «Наборы инструментов».
+	Choose a source folder.	Выберите исходную папку.
+	Choose an action to run.	Выберите операцию для запуска.
+	Choose an object and have the adjustment applied to it	Выберите объект, и коррекция будет применена к нему
+	Choose an object rectangle	Выбрать объект прямоугольником
+	Choose an unused filename with Save As while the update is active.	Пока идёт обновление, выберите свободное имя файла через «Сохранить как».
+	Choose artboard guide color	Выберите цвет направляющих монтажной области
+	Choose files for batch lens correction.	Выберите файлы для пакетной коррекции объектива.
+	Choose inactive artboard guide color	Выберите цвет направляющих неактивной монтажной области
+	Choose package destination	Выбрать папку назначения пакета
+	Choose the folder containing source images	Выберите папку с исходными изображениями
+	Choose the layer you're defining this variable for.	Выберите слой, для которого задаётся эта переменная.
+	Choose the pattern to heal with	Выберите узор для восстановления
+	Choose two or more files from a set of exposures to merge and create a High Dynamic Range image.	Выберите два или более файлов из серии экспозиций, чтобы объединить их и создать изображение с расширенным динамическим диапазоном.
+	Choose two or more files to compute the statistics operation on.	Выберите два или более файлов, для которых нужно вычислить статистическую операцию.
+	Choose two or more files to load into an image stack.	Выберите два или более файлов для загрузки в стопку изображений.
+	Choose two or more files to merge	Выберите два или более файлов для объединения
+	Choose where the healing texture comes from	Выберите, откуда берётся восстанавливающая текстура
+	Choose whether the Remove tool can use generative AI. Auto decides depending on the scene	Разрешить ли инструменту «Удаление» использовать генеративный ИИ. «Авто» решает в зависимости от сцены
+	Choose which layers to sample	Выберите, из каких слоёв брать образец
+	Choose...	Выбрать...
+	Chromatic Aberration	Хроматическая аберрация
+	Clarity and dehaze	Чёткость и удаление дымки
+	Clarity and dehaze…	Чёткость и удаление дымки…
+	Classic gradient	Классический градиент
+	Clear Formats	Очистить форматы
+	Clear Tools	Очистить инструменты
+	Click a note to view or edit	Щёлкните заметку, чтобы просмотреть или изменить
+	Click and drag to adjust the satin effect.	Щёлкните и перетащите, чтобы настроить эффект глянца.
+	Click and drag to mark an area with the Selection Brush.	Щёлкните и перетащите, чтобы отметить область кистью выделения.
+	Click and drag to reposition the effect.	Щёлкните и перетащите, чтобы переместить эффект.
+	Click and drag to reposition the gradient.	Щёлкните и перетащите, чтобы переместить градиент.
+	Click and drag to reposition the pattern.	Щёлкните и перетащите, чтобы переместить узор.
+	Click image to choose new color	Щёлкните по изображению, чтобы выбрать новый цвет
+	Click or drag over the image to enlarge it. The options bar sets the zoom direction.	Щёлкните или протяните по изображению, чтобы увеличить его. Направление масштабирования задаётся на панели параметров.
+	Click outside the text to accept it; Escape, or Command and period, discard the edit.	Щёлкните вне текста, чтобы принять его; Escape или Command и точка отменяют правку.
+	Click outside the text to accept it; Escape, or Ctrl and period, discard the edit.	Щёлкните вне текста, чтобы принять его; Escape или Ctrl и точка отменяют правку.
+	Click outside the text, or press Escape, to accept it; Command and period discard the edit.	Щёлкните вне текста или нажмите Escape, чтобы принять его; Command и точка отменяют правку.
+	Click outside the text, or press Escape, to accept it; Ctrl and period discard the edit.	Щёлкните вне текста или нажмите Escape, чтобы принять его; Ctrl и точка отменяют правку.
+	Click to choose a new background color.	Щёлкните, чтобы выбрать новый цвет фона.
+	Click to choose a new foreground color	Щёлкните, чтобы выбрать новый основной цвет
+	Click to choose a new foreground color; Shift, Alt and Ctrl add options.	Щёлкните, чтобы выбрать новый основной цвет; Shift, Alt и Ctrl дают дополнительные возможности.
+	Click to choose a new foreground color; Shift, Option and Command add options.	Щёлкните, чтобы выбрать новый основной цвет; Shift, Option и Command дают дополнительные возможности.
+	Click to delete the color sampler.	Щёлкните, чтобы удалить цветовой эталон.
+	Click to open the Brush Preset picker	Щёлкните, чтобы открыть выбор набора кистей
+	Click to place a new color sampler.	Щёлкните, чтобы поставить новый цветовой эталон.
+	Click to place the selection's points; Shift, Alt and Ctrl add options.	Щёлкайте, чтобы расставить точки выделения; Shift, Alt и Ctrl дают дополнительные возможности.
+	Click to place the selection's points; Shift, Option and Command add options.	Щёлкайте, чтобы расставить точки выделения; Shift, Option и Command дают дополнительные возможности.
+	Click to refresh object finder.	Щёлкните, чтобы обновить поиск объектов.
+	Click to set the first fastening point; Shift, Alt and Ctrl add options.	Щёлкните, чтобы поставить первую точку крепления; Shift, Alt и Ctrl дают дополнительные возможности.
+	Click to set the first fastening point; Shift, Option and Command add options.	Щёлкните, чтобы поставить первую точку крепления; Shift, Option и Command дают дополнительные возможности.
+	Click to zoom in, or drag a marquee to zoom to that area.  Alt and Ctrl give more options.	Щёлкните, чтобы увеличить, или обведите рамкой область для увеличения.  Alt и Ctrl дают дополнительные возможности.
+	Click to zoom in, or drag a marquee to zoom to that area.  Option and Command give more options.	Щёлкните, чтобы увеличить, или обведите рамкой область для увеличения.  Option и Command дают дополнительные возможности.
+	Click to zoom out. Alt and Ctrl give more options.	Щёлкните, чтобы уменьшить. Alt и Ctrl дают дополнительные возможности.
+	Click to zoom out. Option and Command give more options.	Щёлкните, чтобы уменьшить. Option и Command дают дополнительные возможности.
+	Clockwise	По часовой стрелке
+	Clone Stamp tool	Инструмент «Штамп»
+	Clone source	Источник клонирования
+	Clone source overlay	Наложение источника клонирования
+	Close All Other Groups	Закрыть все остальные группы
+	Close This Group	Закрыть эту группу
+	Close the Color Picker first.	Сначала закройте палитру цветов.
+	Close the current confirmation before changing modes.	Перед сменой режима закройте текущее подтверждение.
+	Close the end-of-search message to continue	Чтобы продолжить, закройте сообщение о завершении поиска
+	Close the open dialog before opening a history copy.	Закройте открытый диалог перед открытием копии из истории.
+	Closed document	Закрытый документ
+	Cloud	Облако
+	Collage	Коллаж
+	Color Balance reset. Midtones selected.	Цветовой баланс сброшен. Выбраны средние тона.
+	Color Handling	Обработка цвета
+	Color Picker (Satin Color)	Палитра цветов (цвет глянца)
+	Color Replacement tool	«Замена цвета»
+	Color Sampler tool	Инструмент «Цветовой эталон»
+	Color Swatch Name	Имя образца цвета
+	Color and vibrance	Цвет и красочность
+	Color and vibrance…	Цвет и красочность…
+	Color marks masked areas	Цветом отмечены маскированные области
+	Color marks selected areas	Цветом отмечены выделенные области
+	Color randomness	Случайность цвета
+	Color samplers	Цветовые эталоны
+	Color to use for out of gamut image areas	Цвет для областей изображения вне охвата
+	Colors to use for the transparency background	Цвета фона, обозначающего прозрачность
+	Commit	Принять
+	Commit any current edits	Принять все текущие изменения
+	Commit current crop operation	Принять текущее кадрирование
+	Commit or cancel the transform first	Сначала примите или отмените трансформирование
+	Common	Общие
+	Confetti	Конфетти
+	Confirm or cancel the pending Record Again editor first.	Сначала подтвердите или отмените открытый редактор «Записать снова».
+	Confirm or cancel the pending menu item first.	Сначала подтвердите или отмените ожидающий пункт меню.
+	Confirm this history copy in the editor.	Подтвердите эту копию из истории в редакторе.
+	Conform stretches the image to match the layer's width and height exactly.	«Подогнать» растягивает изображение точно по ширине и высоте слоя.
+	Constrain Within	Ограничить в пределах
+	Content-Aware Fill Transparent Areas	Заливать прозрачные области с учётом содержимого
+	Content-Aware Move Selection	Выделение перемещения с учётом содержимого
+	Content-Aware Move tool	Инструмент «Перемещение с учётом содержимого»
+	Contextual	Контекстные
+	Control	Управление
+	Control Color	Цвет элементов управления
+	Control how closely the patch preserves edges and texture	Насколько точно заплатка сохраняет края и текстуру
+	Control how much the patch color adapts to its surroundings	Насколько цвет заплатки подстраивается под окружение
+	Conversion Options	Параметры преобразования
+	Convert All to Brush Presets…	Преобразовать все в наборы кистей…
+	Convert Point and Paragraph Text	Преобразовать точечный или абзацный текст
+	Convert Point tool	Инструмент «Преобразование узла»
+	Convert Profile to sRGB	Преобразовать профиль в sRGB
+	Convert Tool Presets	Преобразовать наборы инструментов
+	Convert to Brush Preset	Преобразовать в набор кистей
+	Convert to Dynamic Text	Преобразовать в динамический текст
+	Convert to Frame	Преобразовать в рамку
+	Convert to Mockup	Преобразовать в мокап
+	Convert to Normal Layer	Преобразовать в обычный слой
+	Convert to Working CMYK	Преобразовать в рабочий CMYK
+	Convert to Working Gray	Преобразовать в рабочий Gray
+	Convert to Working RGB	Преобразовать в рабочий RGB
+	Converted to a linked Smart Object	Преобразовано в связанный смарт-объект
+	Converted to layers. Smart filters that could not be kept were discarded: {count}	Преобразовано в слои. Смарт-фильтры, которые не удалось сохранить, отброшены: {count}
+	Copy CSS	Копировать CSS
+	Copy SVG	Копировать SVG
+	Copy Shape Attributes	Копировать атрибуты фигуры
+	Correction Options	Параметры коррекции
+	Could not complete your request because its group is locked	Не удалось выполнить запрос, так как группа заблокирована
+	Could not complete your request because the tool does not work with Indexed Color images. Please convert the image to RGB or another supported mode before using.	Не удалось выполнить запрос, так как инструмент не работает с изображениями в режиме «Индексированный цвет». Перед использованием преобразуйте изображение в RGB или другой поддерживаемый режим.
+	Could not complete your request because the tool has an unavailable adjustment type selected for the current image mode.	Не удалось выполнить запрос: для инструмента выбран тип коррекции, недоступный в текущем режиме изображения.
+	Could not create a new sampler because the maximum number of samplers is {max}.	Не удалось создать новый эталон: достигнуто максимальное число эталонов ({max}).
+	Could not define the custom shape because the current path is empty.	Не удалось определить произвольную фигуру, потому что текущий контур пуст.
+	Could not open "{name}" because PhotoCraft does not recognize this type of file.	Не удалось открыть "{name}": PhotoCraft не распознаёт этот тип файла.
+	Could not open the Image Processor settings file.	Не удалось открыть файл настроек обработчика изображений.
+	Could not parse the file contents as a data set.	Не удалось разобрать содержимое файла как набор данных.
+	Could not read Image Processor settings: {error}	Не удалось прочитать настройки обработчика изображений: {error}
+	Could not set the clone source because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	Не удалось задать источник клонирования, так как это не работает с изображениями в режиме «Индексированный цвет» (для редактирования преобразуйте изображение в режим RGB).
+	Could not use Free Transform because the layer has no bounds to transform.	Не удалось использовать «Свободное трансформирование»: у слоя нет границ для трансформирования.
+	Could not use the Content-Aware Move tool because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	Не удалось применить инструмент «Перемещение с учётом содержимого», так как он не работает с изображениями в режиме «Индексированный цвет» (для редактирования преобразуйте изображение в режим RGB).
+	Could not use the Content-Aware Move tool because the layer is locked.	Не удалось применить инструмент «Перемещение с учётом содержимого», так как слой заблокирован.
+	Could not use the Content-Aware Move tool because the selected area is empty.	Не удалось применить инструмент «Перемещение с учётом содержимого», так как выделенная область пуста.
+	Could not use the Content-Aware Move tool because the target layer is hidden.	Не удалось применить инструмент «Перемещение с учётом содержимого», так как целевой слой скрыт.
+	Could not use the background eraser because it does not work with 32 bit per channel images (convert image to 8 or 16 bit per channel to edit).	Не удалось применить фоновый ластик, так как он не работает с изображениями с 32 битами на канал (для редактирования преобразуйте изображение в 8 или 16 бит на канал).
+	Could not use the background eraser because it does not work with Bitmap images (convert image to Grayscale mode to edit).	Не удалось применить фоновый ластик, так как он не работает с изображениями в битовом формате (для редактирования преобразуйте изображение в градации серого).
+	Could not use the brush tool because the target channel is hidden.	Не удалось использовать кисть, потому что целевой канал скрыт.
+	Could not use the clone stamp tool because the area to clone has not been defined (Alt-click to define a source point).	Не удалось использовать инструмент «Штамп»: не задана область для клонирования (щёлкните с Alt, чтобы задать точку-источник).
+	Could not use the clone stamp tool because the area to clone has not been defined (Option-click to define a source point).	Не удалось использовать инструмент «Штамп»: не задана область для клонирования (щёлкните с Option, чтобы задать точку-источник).
+	Could not use the gradient tool because the pixels in a type layer cannot be edited without first rasterizing the layer.	Не удалось применить инструмент «Градиент»: пиксели текстового слоя нельзя редактировать без предварительной растеризации слоя.
+	Could not use the gradient tool because the smart object is not directly editable.	Не удалось применить инструмент «Градиент»: смарт-объект нельзя редактировать напрямую.
+	Could not use the magic eraser because it does not work with Bitmap images (convert image to Grayscale mode to edit).	Не удалось применить волшебный ластик, так как он не работает с изображениями в битовом формате (для редактирования преобразуйте изображение в градации серого).
+	Could not use the magic eraser because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	Не удалось применить волшебный ластик, так как он не работает с изображениями в режиме «Индексированный цвет» (для редактирования преобразуйте изображение в режим RGB).
+	Could not use the patch tool because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	Не удалось применить инструмент «Заплатка», так как он не работает с изображениями в режиме «Индексированный цвет» (для редактирования преобразуйте изображение в режим RGB).
+	Could not use the patch tool because the layer is locked.	Не удалось применить инструмент «Заплатка», так как слой заблокирован.
+	Could not use the patch tool because the selected area is empty.	Не удалось применить инструмент «Заплатка», так как выделенная область пуста.
+	Could not use the patch tool because the target layer is hidden.	Не удалось использовать инструмент «Заплатка», потому что целевой слой скрыт.
+	Could not use the perspective crop tool because it does not work with Bitmap images (convert image to Grayscale mode to edit).	Не удалось использовать инструмент «Рамка с перспективой»: он не работает с битовыми изображениями (для правки преобразуйте изображение в режим «Градации серого»).
+	Could not use the perspective crop tool because the center point is not correctly placed or the corners are not properly selected.	Не удалось использовать инструмент «Рамка с перспективой»: неверно расположена центральная точка или неправильно выбраны углы.
+	Could not use the perspective crop tool because the image contains unsupported layers types.	Не удалось использовать инструмент «Рамка с перспективой»: изображение содержит неподдерживаемые типы слоёв.
+	Could not use the spot healing brush because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	Не удалось применить точечную восстанавливающую кисть, так как она не работает с изображениями в режиме «Индексированный цвет» (для редактирования преобразуйте изображение в режим RGB).
+	Could not use the type tool because the layer is locked.	Не удалось использовать инструмент «Текст», потому что слой заблокирован.
+	Could not use the {tool} because the target layer is a group.	Не удалось применить {tool}: целевой слой является группой.
+	Couldn't find an object to select. There might not be enough edge contrast, or the object might be too small.	Не удалось найти объект для выделения. Возможно, контраст краёв недостаточен или объект слишком мал.
+	Couldn't find the text	Не удалось найти текст
+	Count Color	Цвет счёта
+	Count Group	Группа счёта
+	Count Group Name	Имя группы счёта
+	Count Group Name:	Имя группы счёта:
+	Count group color	Цвет группы счёта
+	Count markers	Маркеры счёта
+	Count tool	Инструмент «Счёт»
+	Counter clockwise	Против часовой стрелки
+	Create a new set based on the current set of menus	Создать новый набор на основе текущего набора меню
+	Create mask from selection	Создать маску из выделения
+	Create new layer with results	Создать новый слой с результатом
+	Croatian	Хорватский
+	Crop Preview	Предпросмотр кадрирования
+	Crop presets	Наборы кадрирования
+	Crop the image before closing?	Кадрировать изображение перед закрытием?
+	Crop the image?	Кадрировать изображение?
+	Crop tool	Инструмент «Рамка»
+	Crops a four-cornered area and straightens its perspective.	Кадрирует четырёхугольную область и исправляет её перспективу.
+	Cross Weave	Перекрёстное плетение
+	Curvature Pen tool	Инструмент «Перо кривизны»
+	Custom Grid Size	Заказной размер сетки
+	Custom Shape tool	Инструмент «Произвольная фигура»
+	Customize Save Dialog File Formats	Настройка форматов файлов в диалоге сохранения
+	Customize Save Dialog File Formats…	Настроить форматы файлов в окне сохранения…
+	Customize Toolbar	Настройка панели инструментов
+	Cuts the image into slices for export.	Разрезает изображение на фрагменты для экспорта.
+	Cylindrical	Цилиндрическая
+	Czech	Чешский
+	Danish	Датский
+	Darken Amount:	Степень затемнения:
+	Darkens the area you paint over.	Затемняет область, по которой вы проводите кистью.
+	Darker	Темнее
+	Dashed Lines	Пунктирные линии
+	Data Order	Порядок данных
+	Data Point Selection	Выбор точек данных
+	Data Points	Точки данных
+	Data Points:	Точки данных:
+	Data Set:	Набор данных:
+	Data Sets as Files stopped at “{name}”	«Наборы данных в файлы» остановлено на «{name}»
+	Data Sets as Files stopped at “{name}”. Data sets not exported (replacement file not found): {names}	«Наборы данных в файлы» остановлено на «{name}». Не экспортированные наборы данных (не найден файл замены): {names}
+	Data Sets as Files stopped: another question is open	«Наборы данных в файлы» остановлено: открыт другой вопрос
+	Data Sets as Files stopped: the document changed while the question was open	«Наборы данных в файлы» остановлено: документ изменился, пока был открыт вопрос
+	Data points must be set before measurements can be recorded.	Перед записью измерений нужно задать точки данных.
+	Data set {set} was incomplete.	Набор данных {set} неполный.
+	Data sets not exported (replacement file not found): {names}	Не экспортированные наборы данных (не найден файл замены): {names}
+	Decide how the frame and its content fit in relation to each other	Выберите, как рамка и её содержимое вписываются друг в друга
+	Deep Shadows	Глубокие тени
+	Default / Photos	По умолчанию / Фотографии
+	Delete Anchor Point	Удалить опорную точку
+	Delete Anchor Point tool	Инструмент «Удалить узел»
+	Delete Crop Preset	Удалить набор кадрирования
+	Delete Gradient…	Удалить градиент…
+	Delete Note	Удалить заметку
+	Delete Pattern…	Удалить узор…
+	Delete Pin	Удалить булавку
+	Delete Pixel Aspect Ratio	Удалить пиксельное соотношение сторон
+	Delete Pixel Aspect Ratio…	Удалить пиксельное соотношение сторон…
+	Delete the current set of menus	Удалить текущий набор меню
+	Delete the currently selected count group	Удалить выбранную группу счёта
+	Delete the group “{group}” and its brushes?	Удалить группу «{group}» и её кисти?
+	Delete the group “{group}” and its contents or delete only the group?	Удалить группу «{group}» с содержимым или только группу?
+	Delete the tool preset "{name}"?	Удалить набор инструментов «{name}»?
+	Delete this adjustment layer.	Удалить этот корректирующий слой.
+	Delete this note?	Удалить эту заметку?
+	Describe "{name}": ({bytes} bytes)	Описание "{name}": ({bytes} байт)
+	Despeckle Layer	Слой удаления пятен
+	Destination Folder	Папка назначения
+	Destination does not exist.	Место назначения не существует.
+	Determines the spread of replaced color	Определяет, как далеко распространяется замена цвета
+	Devanagari	Деванагари
+	Device	Устройство
+	Device Link	Связь устройств
+	Device Link Profile	Профиль связи устройств
+	Diagonal Lines	Диагональные линии
+	Digits:	Цифры:
+	Dir	Папка
+	Direct Selection tool	Инструмент «Выделение узла»
+	Disable Format	Отключить формат
+	Disable Layer Effects	Отключить эффекты слоя
+	Disable Shortcuts for Hidden Toolbar Extras	Отключить сочетания клавиш для скрытых дополнительных инструментов
+	Disable Vector Mask	Отключить векторную маску
+	Disable mask	Отключить маску
+	Disabled File Formats	Отключённые форматы файлов
+	Distance from path	Расстояние от контура
+	Distribute Spacing:	Распределить интервалы:
+	Distribute:	Распределить:
+	Do not erase the foreground swatch color	Не стирать цвет образца основного цвета
+	Document Per Artboard	Отдельный документ для каждой монтажной области
+	Document Tab	Вкладка документа
+	Documents must be saved before they can be merged.	Перед объединением документы необходимо сохранить.
+	Documents saved: {saved}	Сохранено документов: {saved}
+	Documents saved: {saved}. Not saved: {unsaved}	Сохранено документов: {saved}. Не сохранено: {unsaved}
+	Dodge tool	Инструмент «Осветлитель»
+	Don't Crop	Не кадрировать
+	Don't Enlarge	Не увеличивать
+	Don't Flatten	Не выполнять сведение
+	Don't Replace	Не заменять
+	Double click to change Quick Mask Mode options	Дважды щёлкните, чтобы изменить параметры режима быстрой маски
+	Drag and drop file formats to customize the saved lists. Save As and Save a Copy still use their standard lists.	Перетаскивайте форматы файлов, чтобы настроить сохранённые списки. «Сохранить как» и «Сохранить копию» по-прежнему используют стандартные списки.
+	Drag to fill with a gradient.	Перетащите, чтобы залить градиентом.
+	Drag to move the color sampler.	Перетащите, чтобы переместить цветовой эталон.
+	Drag to move the color sampler; Alt deletes it.	Перетащите, чтобы переместить цветовой эталон; с Alt он удаляется.
+	Drag to move the color sampler; Option deletes it.	Перетащите, чтобы переместить цветовой эталон; с Option он удаляется.
+	Drag to move the layer or a copy of the selection.	Перетаскивайте, чтобы переместить слой или копию выделения.
+	Drag to move the layer or selection in 45 degree steps.	Перетаскивайте, чтобы переместить слой или выделение с шагом 45 градусов.
+	Drag to move the layer or selection.	Перетащите, чтобы переместить слой или выделение.
+	Drag to paint with the foreground color. Shift, Alt and Ctrl change the brush options.	Рисуйте основным цветом, перетаскивая указатель. Shift, Alt и Ctrl меняют параметры кисти.
+	Drag to paint with the foreground color. Shift, Option and Command change the brush options.	Рисуйте основным цветом, перетаскивая указатель. Shift, Option и Command меняют параметры кисти.
+	Drag to rotate the box. Enter applies the transform; Escape cancels it.	Перетаскивайте, чтобы повернуть рамку. Enter применяет трансформацию, Escape отменяет.
+	Drag to rotate the box. Return applies the transform; Escape cancels it.	Перетаскивайте, чтобы повернуть рамку. Return применяет трансформацию, Escape отменяет.
+	Drag to scale the box from its corner. Enter applies the transform; Escape cancels it.	Перетаскивайте, чтобы масштабировать рамку от угла. Enter применяет трансформацию, Escape отменяет.
+	Drag to scale the box from its corner. Return applies the transform; Escape cancels it.	Перетаскивайте, чтобы масштабировать рамку от угла. Return применяет трансформацию, Escape отменяет.
+	Drag to scroll the image in any direction.  Alt and Ctrl give more options	Перетаскивайте, чтобы прокручивать изображение в любом направлении.  Alt и Ctrl дают дополнительные возможности
+	Drag to scroll the image in any direction.  Option and Command give more options	Перетаскивайте, чтобы прокручивать изображение в любом направлении.  Option и Command дают дополнительные возможности
+	Drag to skew the box. Enter applies the transform; Escape cancels it.	Перетаскивайте, чтобы наклонить рамку. Enter применяет трансформацию, Escape отменяет.
+	Drag to skew the box. Return applies the transform; Escape cancels it.	Перетаскивайте, чтобы наклонить рамку. Return применяет трансформацию, Escape отменяет.
+	Drag to turn the view in the direction you move.  Hold Alt or Ctrl for more options.	Перетаскивайте, чтобы повернуть вид в направлении движения.  Удерживайте Alt или Ctrl для дополнительных возможностей.
+	Drag to turn the view in the direction you move.  Hold Option or Command for more options.	Перетаскивайте, чтобы повернуть вид в направлении движения.  Удерживайте Option или Command для дополнительных возможностей.
+	Dragged tools	Перетаскиваемые инструменты
+	Drags layers and selected pixels to a new place.	Перетаскивает слои и выделенные пиксели на новое место.
+	Draw the outline freehand, or drag a rectangle or an ellipse	Нарисуйте контур от руки или растяните прямоугольник или эллипс
+	Draws a crosshair at the center of the brush outline.	Рисует перекрестье в центре контура кисти.
+	Draws a frame that holds and masks an image.	Рисует рамку, которая вмещает и маскирует изображение.
+	Draws a path that follows the pointer.	Рисует контур вслед за указателем.
+	Draws a shape from the shape library.	Рисует фигуру из библиотеки фигур.
+	Draws ellipses and circles.	Рисует эллипсы и круги.
+	Draws paths and shapes from anchor points and curves.	Рисует контуры и фигуры из узлов и кривых.
+	Draws rectangles and rounded rectangles.	Рисует прямоугольники, в том числе со скруглёнными углами.
+	Draws shapes with as many sides as you set.	Рисует фигуры с заданным числом сторон.
+	Draws smooth paths from the points you click.	Рисует плавные контуры по точкам, которые вы отмечаете щелчком.
+	Draws stars with as many points as you set.	Рисует звёзды с заданным числом лучей.
+	Draws straight lines and arrows.	Рисует прямые линии и стрелки.
+	Draws triangles.	Рисует треугольники.
+	Drop files to open them	Перетащите файлы, чтобы открыть их
+	Dry Bristle	Сухая щетина
+	Dry Media Brushes	Кисти для сухих материалов
+	Dual Grain	Двойное зерно
+	Duplicate Artboard	Дублировать монтажную область
+	Duplicate Group	Дублировать группу
+	Duplicate Group…	Дублировать группу…
+	Duplicate layer	Дублировать слой
+	Duplicate:	Дублировать:
+	Dust & Scratches Layer…	Слой «Пыль и царапины»…
+	Dynamic Text	Динамический текст
+	Dynamic fit	Динамическое заполнение
+	Edit Adjustment…	Изменить коррекцию…
+	Edit Artboards	Изменить монтажные области
+	Ellipse tool	Инструмент «Эллипс»
+	Elliptical Marquee tool	Инструмент «Овальная область»
+	Embedded the linked Smart Object	Связанный смарт-объект встроен
+	Emboss Layer…	Слой тиснения…
+	Enable Format	Включить формат
+	Enable Layer Effects	Включить эффекты слоя
+	Enable mask	Включить маску
+	Enable quiet mode	Включить тихий режим
+	Enable to remix all layers	Включите, чтобы перерабатывать все слои
+	Encoding	Кодирование
+	Encoding:	Кодировка:
+	English (Canada)	Английский (Канада)
+	English (UK)	Английский (Великобритания)
+	English (US)	Английский (США)
+	Enhance edge	Улучшить край
+	Enter Select and Mask	Перейти в «Выделение и маска»
+	Enter a name for the gradient	Введите имя градиента
+	Enter a name for the swatch.	Введите имя образца.
+	Enter a name for the tool preset	Введите имя набора инструментов
+	Enter a pixel value between {low} and {high}. The previous value was kept.	Введите значение в пикселях от {low} до {high}. Сохранено предыдущее значение.
+	Enter applies the transform; Escape cancels it.	Enter применяет трансформацию, Escape отменяет.
+	Enter text to find	Введите текст для поиска
+	Entire Image	Всё изображение
+	Equalize Histogram	Выровнять гистограмму
+	Erase only contiguous pixels	Стирать только смежные пиксели
+	Erase range of similar colors	Диапазон стирания похожих цветов
+	Erase to History is unavailable because the canvas and history source have different sizes.	Стирание по истории недоступно: у холста и источника истории разные размеры.
+	Eraser tool	Инструмент «Ластик»
+	Erases pixels of a similar color with one click.	Стирает пиксели похожего цвета одним щелчком.
+	Erases pixels to transparency or the background color.	Стирает пиксели до прозрачности или цвета фона.
+	Erases the color under the brush center and keeps edges.	Стирает цвет под центром кисти и сохраняет края.
+	Estonian	Эстонский
+	Even Color Weights	Равные веса цветов
+	Event	Событие
+	Exit Quick Mask Mode	Выйти из режима быстрой маски
+	Export Data Sets as Files	Экспорт наборов данных в файлы
+	Export Layers To Files	Экспорт слоёв в файлы
+	Export Paths to File	Экспортировать контуры в файл
+	Export Selected Artboards	Экспортировать выбранные монтажные области
+	Export Selected Brushes…	Экспортировать выбранные кисти…
+	Export Selected Gradients…	Экспортировать выбранные градиенты…
+	Export Selected Patterns…	Экспортировать выбранные узоры…
+	Export files to an assets folder next to the current document	Экспортировать файлы в папку ресурсов рядом с текущим документом
+	Export the mockup to a different file to preserve the editable original.	Экспортируйте мокап в другой файл, чтобы сохранить редактируемый оригинал.
+	Exported the lookup table	Таблица поиска экспортирована
+	Exported to {file}	Экспортировано в {file}
+@plural	Exported {n} brush to {file}|Exported {n} brushes to {file}	{n} кисть экспортирована в {file}|{n} кисти экспортированы в {file}|{n} кистей экспортировано в {file}
+@plural	Exported {n} gradient to {file}|Exported {n} gradients to {file}	{n} градиент экспортирован в {file}|{n} градиента экспортированы в {file}|{n} градиентов экспортировано в {file}
+	Exposure Time, f-Stop and ISO	Выдержка, диафрагма и ISO
+	Exposure Time:	Выдержка:
+	Exposure needs an RGB or Grayscale document (this one is {mode})	Для экспозиции нужен документ RGB или в градациях серого (у этого режим {mode})
+	Eyedropper tool	Инструмент «Пипетка»
+	Eyedroppers	Пипетки
+	Favorite	Избранное
+	Feather Radius:	Радиус растушёвки:
+	File Extension	Расширение файла
+	File Info Categories	Категории сведений о файле
+	File Info Page	Страница сведений о файле
+	File Name Prefix	Префикс имени файла
+	File Name Prefix:	Префикс имени файла:
+	File Picker	Выбор файла
+	File Type	Тип файла
+	File Type:	Тип файла:
+	Fill & Stroke	Заливка и обводка
+	Fill Frame Proportionally	Заполнить рамку пропорционально
+	Fill Mode	Режим заливки
+	Fill Subpaths…	Залить подконтуры…
+	Fill Subpath…	Залить подконтур…
+	Fill Type	Тип заливки
+	Fill background with color	Залить фон цветом
+	Fill composite image	Заливать по сведённому изображению
+	Fill only contiguous pixels	Заливать только смежные пиксели
+	Fill scales the image proportionally to cover the layer. Extra pixels may extend beyond its edges.	«Заполнить» пропорционально масштабирует изображение так, чтобы оно покрыло слой. Лишние пиксели могут выходить за его края.
+	Fill the outline, stroke it, or both (Fill & Stroke strokes in the background color)	Залить контур, обвести его или и то и другое («Заливка и обводка» обводит цветом фона)
+	Fill with neutral color	Залить нейтральным цветом
+	Fill with the foreground color, or with the average color inside the outline	Заливать основным цветом или средним цветом внутри контура
+	Fills or strokes an outline you draw.	Заливает или обводит нарисованный вами контур.
+	Fills pixels of a similar color with the foreground color.	Заливает пиксели похожего цвета основным цветом.
+	Fills with a blend between colors along a line you drag.	Заливает плавным переходом цветов вдоль проведённой линии.
+	Find Edges Layer	Слой выделения краёв
+	Find What:	Найти:
+	Find a match before changing it	Прежде чем заменять, найдите совпадение
+	Find and Replace Text is not available right now	Поиск и замена текста сейчас недоступны
+	Finish the pending editor operation before opening a copy.	Завершите незаконченную операцию в редакторе перед открытием копии.
+	Finnish	Финский
+	First transparency background color	Первый цвет фона прозрачности
+	Fit each line of text to the width of its box	Подгонять каждую строку текста по ширине рамки
+	Fit scales the whole image inside the layer without changing its proportions.	«Вписать» масштабирует всё изображение внутри слоя без изменения пропорций.
+	Flame can't draw on this layer because the layer is locked.	Пламя не может рисовать на этом слое: слой заблокирован.
+	Flatten All Layers	Выполнить сведение всех слоёв
+	Foliage	Листва
+	Fractional Widths	Дробная ширина
+	Frame Rate	Частота кадров
+	Frame tool	Инструмент «Рамка»
+	Free Transform Points	Свободно трансформировать точки
+	Free Transform is open; apply or cancel it before closing this view.	Открыто свободное трансформирование; примените или отмените его перед закрытием этого вида.
+	Free Transform is unavailable for an artboard. Select a layer inside it to transform its contents.	Свободное трансформирование недоступно для монтажной области. Чтобы трансформировать её содержимое, выберите слой внутри неё.
+	Freeform Pen tool	Инструмент «Свободное перо»
+	Freehand	От руки
+	French (Canada)	Французский (Канада)
+	Full Size Brush Tip	Полный размер кончика кисти
+	GPS Data	Данные GPS
+	Gaussian Blur Layer…	Слой размытия по Гауссу…
+	Generative AI mode	Режим генеративного ИИ
+	Generative AI off	Генеративный ИИ выключен
+	Generative AI on	Генеративный ИИ включён
+	Generative AI processing	Обработка генеративным ИИ
+	Geometric	Геометрические
+	Geometric Distortion	Геометрическая дисторсия
+	Geometric Distortion Correction	Коррекция геометрической дисторсии
+	Georgian	Грузинский
+	German (Switzerland)	Немецкий (Швейцария)
+	German (Switzerland, Traditional Spelling)	Немецкий (Швейцария, традиционная орфография)
+	German (Traditional Spelling)	Немецкий (традиционная орфография)
+	Glossy Paper	Глянцевая бумага
+	Glyph alternates	Варианты глифа
+	Gouache Flat	Плоская гуашь
+	Gradient Name	Имя градиента
+	Gradient mode	Режим градиента
+	Gradient preset	Набор градиента
+	Gradient preset: the layer's gradient; click to choose a preset	Набор градиента: градиент слоя; щёлкните, чтобы выбрать набор
+	Gradient presets	Наборы градиентов
+	Gradient presets: choose a gradient preset	Наборы градиентов: выбор набора градиента
+	Gradient style	Стиль градиента
+	Gradient style: how the gradient runs from its start	Стиль градиента: как градиент идёт от начальной точки
+	Gradient tool	Инструмент «Градиент»
+	Gradients (*.GRD)	Градиенты (*.GRD)
+	Grain…	Зерно…
+	Grass	Трава
+	Gray, White	Серый, белый
+	Green Filter	Зелёный фильтр
+	Grid Colors	Цвета сетки
+	Grid Size	Размер сетки
+	Grid colors is now Custom.	Для цветов сетки теперь выбрано «Заказные».
+	Gridline Every	Линия сетки через каждые
+	Group Images by Folder	Группировать изображения по папкам
+	Group Only	Только группу
+	Group and Contents	Группу и содержимое
+	Grows a selection over similar areas as you paint.	Расширяет выделение на похожие области по мере рисования.
+	Gujarati	Гуджарати
+	Gurmukhi	Гурмукхи
+	HSL Color	Цвет HSL
+	Halftone Dots	Растровые точки
+	Hand tool	Инструмент «Рука»
+	Hard Edge	Жёсткий край
+	Hard Elliptical	Жёсткая эллиптическая
+	Hard Pencil	Жёсткий карандаш
+	Hard Round	Жёсткая круглая
+	Hard Round Fine	Жёсткая круглая тонкая
+	Hard Round Pressure Opacity	Жёсткая круглая: непрозрачность по нажиму
+	Hard Round Pressure Opacity and Flow	Жёсткая круглая: непрозрачность и поток по нажиму
+	Hard Round Pressure Size	Жёсткая круглая: размер по нажиму
+	Header	Заголовок
+	Healing Brush tool	Инструмент «Восстанавливающая кисть»
+	Hebrew	Иврит
+	Height (pixels)	Высота (пиксели)
+	Hide Contextual Task Bar	Скрыть контекстную панель задач
+	Hide Group	Скрыть группу
+	Hide Mesh	Скрыть сетку
+	Hide count group	Скрыть группу счёта
+	Hides the cursor during a stroke, which keeps large brushes responsive.	Скрывает курсор во время мазка, чтобы большие кисти не тормозили.
+	High Pass Layer…	Слой цветового контраста…
+	History Brush tool	Инструмент «Кисть истории»
+	History Options	Параметры истории
+	History state	Состояние истории
+	Hold to see the image without this layer's latest changes.	Удерживайте, чтобы увидеть изображение без последних изменений этого слоя.
+	Horizontal Type Mask tool	Инструмент «Горизонтальный текст-маска»
+	Horizontal Type tool	Инструмент «Горизонтальный текст»
+	Hovering a tool in the toolbar shows a card with its name, its shortcut and what it does.	При наведении на инструмент на панели инструментов появляется карточка с его названием, сочетанием клавиш и назначением.
+	How far the Histogram panel may scale a large document down before counting it: higher is faster, lower is more exact. Applies at once.	Насколько панель «Гистограмма» может уменьшить большой документ перед подсчётом: чем выше, тем быстрее, чем ниже, тем точнее. Применяется сразу.
+	How far to let the erasing spread	Насколько далеко распространяется стирание
+	How hard you press the pen maps to how strongly the brush paints. Drag the points to reshape the curve.	Сила нажима на перо определяет насыщенность мазка. Перетаскивайте точки, чтобы изменить форму кривой.
+	How many of the fonts you used last the font menu lists at its top.	Сколько недавно использованных шрифтов показывать вверху меню шрифтов.
+	How many undo steps each document keeps in the History panel. Applies at once.	Сколько шагов отмены каждый документ хранит на панели «История». Применяется сразу.
+	How thick the brush outline is drawn on the canvas.	Толщина контура кисти на холсте.
+	Huge Pixel Dimensions	Огромные размеры в пикселях
+	Hungarian	Венгерский
+	ICC Profile	ICC-профиль
+	Icelandic	Исландский
+	If you can't see the system file picker, you can continue in PhotoCraft. Its file picker shows only folders PhotoCraft already has access to.	Если системное окно выбора файлов не видно, можно продолжить в PhotoCraft. Его окно выбора файлов показывает только те папки, к которым у PhotoCraft уже есть доступ.
+	If you continue, you will change these shortcuts already in use:	Если продолжить, изменятся следующие уже занятые сочетания клавиш:
+	Ignore Accents	Игнорировать диакритические знаки
+	Ignore adjustment layers	Игнорировать корректирующие слои
+	Ignore sidecar XMP files	Игнорировать сопроводительные файлы XMP
+	Image Processor settings contain an unescaped ampersand.	В настройках обработчика изображений есть неэкранированный амперсанд.
+	Image Processor settings must be UTF-8.	Настройки обработчика изображений должны быть в UTF-8.
+	Image Statistics	Статистика изображений
+	Image source	Источник изображения
+	Image {n} of {m}	Изображение {n} из {m}
+	Images in subfolders will start on a new Contact Sheet	Изображения из подпапок начинаются с нового контактного листа
+	Images saved: {written}	Сохранено изображений: {written}
+	Images saved: {written} of {count}. Could not be saved: {failed}	Сохранено изображений: {written} из {count}. Не удалось сохранить: {failed}
+	Import Data Set	Импорт набора данных
+	Import Data Set is not open.	Окно «Импорт набора данных» не открыто.
+	Import Gradients	Импортировать градиенты
+	Import Gradients…	Импортировать градиенты…
+	Import Patterns…	Импортировать узоры…
+	Imported {profile}. It cannot be selected as a working space in Color Settings.	Профиль {profile} импортирован. Его нельзя выбрать в качестве рабочего пространства в настройках цвета.
+	Inactive Artboard	Неактивная монтажная область
+	Inactive artboard guide color	Цвет направляющих неактивной монтажной области
+	Inactive artboard guide style	Стиль направляющих неактивной монтажной области
+	Include All sub-folders	Включать все подпапки
+	Include Artboard Name	Включать имя монтажной области
+	Include Background in Export	Включать фон в экспорт
+	Include Overlapping Areas	Включать перекрывающиеся области
+	Include Subfolders	Включать подпапки
+	Indonesian	Индонезийский
+	Infrared Foliage	Инфракрасная листва
+	Ink Pen	Тушевое перо
+	Ink Wash Sponge	Губка для размывки туши
+	Insert Menu Item	Вставить пункт меню
+	Insert Menu Item…	Вставить пункт меню…
+	Insert Path	Вставить контур
+	Insert Stop	Вставить остановку
+	Interface Options…	Параметры интерфейса…
+	Interleaved	С чередованием
+	Intersect Mask With Selection	Пересечь маску с выделением
+	Intersect Path with Selection	Пересечь контур с выделением
+	Intersect Selection	Пересечь выделение
+	Intersect Transparency Mask	Пересечь с маской прозрачности
+	Invalid Image Processor setting: {setting}	Недопустимая настройка обработчика изображений: {setting}
+	Invalid Zoom	Недопустимый масштаб
+	Invalid numeric entry. A number between {low} and {high} is required. Restored last valid value.	Недопустимое число. Требуется значение от {low} до {high}. Восстановлено последнее допустимое значение.
+	Invalid numeric entry. A value between {low} and {high} is required. Previous value inserted.	Недопустимое числовое значение. Требуется значение от {low} до {high}. Вставлено предыдущее значение.
+	Invalid numeric entry. An integer between {low} and {high} is required. Restored last valid value.	Недопустимое число. Требуется целое число от {low} до {high}. Восстановлено последнее допустимое значение.
+	Invalid panel layout	Недопустимое расположение панелей
+	Invert properties	Инвертировать свойства
+	Invert selection	Инвертировать выделение
+	It takes a firm press to paint at full strength.	Для полной силы нужен сильный нажим.
+	Its saves are left out of the action being recorded. Record File › Save on each document instead.	Его сохранения не попадают в записываемую операцию. Вместо этого запишите «Файл › Сохранить» для каждого документа.
+	Japanese 78	Японский 78
+	Japanese Expert	Японский экспертный
+	Japanese Traditional	Японский традиционный
+	Jitter	Колебание
+	Justification Alternates	Альтернативы выключки
+	Kana	Кана
+	Kannada	Каннада
+	Keep	Оставить
+	Keep Waiting	Ждать дальше
+	Keep pattern upright	Не поворачивать узор
+	Keep the same source offset between strokes	Сохранять одно и то же смещение источника между мазками
+	Keep the smart filters? Yes applies them to the pixels of the converted layers; No discards them.	Сохранить смарт-фильтры? «Да» применит их к пикселям преобразованных слоёв, «Нет» отбросит их.
+	Keep the smart object's transform on the converted layers?	Сохранить трансформацию смарт-объекта на преобразованных слоях?
+	Keeping existing data sets during import is not supported yet.	Сохранение существующих наборов данных при импорте пока не поддерживается.
+	Kept {name}: it could not be moved to the trash ({error})	Файл {name} сохранён: не удалось переместить его в корзину ({error})
+	Keyboard Shortcut	Сочетание клавиш
+	Keyboard Shortcuts & Menus…	Сочетания клавиш и меню…
+	LZW Compression	Сжатие LZW
+	Language: {name}	Язык: {name}
+	Large List	Крупный список
+	Large Thumbnail	Крупная миниатюра
+	Lasso tool	Инструмент «Лассо»
+	Last Channel is Transparency	Последний канал содержит прозрачность
+	Latvian	Латышский
+	Layer Cleanup	Очистка слоёв
+	Layer Comps To Files was successful.	Варианты слоя успешно сохранены в файлы.
+	Layer Mask Display Options	Параметры отображения маски слоя
+	Layer from Background was cancelled	Создание слоя из фона отменено
+	Layer marquee	Рамка слоя
+	Layer rollover	Подсветка слоя при наведении
+	Layer visibility	Видимость слоя
+	Layers to Files needs a document with multiple layers.	Для «Слои в файлы» нужен документ с несколькими слоями.
+	Lens Correction Profile	Профиль коррекции объектива
+	Lens Correction needs a lens profile: Match Best Profile or a profile file	Для коррекции объектива нужен профиль объектива: «Подобрать лучший профиль» или файл профиля
+	Lens Correction needs at least one source file	Для коррекции объектива нужен хотя бы один исходный файл
+	Let Agents Connect	Разрешить подключение агентов
+	Lightens the area you paint over.	Осветляет область, по которой вы проводите кистью.
+	Lighter	Светлее
+	Limits	Пределы
+	Line Color	Цвет линии
+	Line preview	Предпросмотр линии
+	Line thickness to use for Path display	Толщина линии для отображения контура
+	Line tool	Инструмент «Линия»
+	Liquify belongs to a different document	«Пластичность» относится к другому документу
+	Liquify was canceled before it was applied.	«Пластичность» отменена до применения.
+	Lithuanian	Литовский
+	Little memory would be left after opening this file. Close other apps first, or PhotoCraft may run out of memory.	После открытия этого файла останется мало памяти. Сначала закройте другие приложения, иначе PhotoCraft может не хватить памяти.
+	Load Abstract Profile…	Загрузить абстрактный профиль…
+	Load Contact Sheet Settings	Загрузить настройки контактного листа
+	Load DeviceLink Profile…	Загрузить профиль DeviceLink…
+	Load Layers	Загрузить слои
+	Load Multiple DICOM Files…	Загрузить несколько файлов DICOM…
+	Load Preset…	Загрузить набор…
+	Load Tool Presets…	Загрузить наборы инструментов…
+	Load a settings file from disk	Загрузить файл настроек с диска
+	Load as selection	Загрузить как выделение
+	Loaded tool presets from {file}	Наборы инструментов загружены из {file}
+	Local Adaptation	Локальная адаптация
+	Lock Group	Заблокировать группу
+	Locked by group	Заблокировано группой
+	Log (*.TXT)	Журнал (*.TXT)
+	Log Errors to File	Записывать ошибки в файл
+	Lookup	Поиск по таблице
+	Magic Eraser tool	Инструмент «Волшебный ластик»
+	Magic Wand tool	Инструмент «Волшебная палочка»
+	Magnetic Lasso tool	Инструмент «Магнитное лассо»
+	Make a brush preset instead?	Создать вместо этого набор кистей?
+	Make brush presets from the tool presets that can become one?	Создать наборы кистей из тех наборов инструментов, из которых это возможно?
+	Make:	Создать:
+	Makes a selection in the shape of horizontal text.	Создаёт выделение в форме горизонтального текста.
+	Makes a selection in the shape of vertical text.	Создаёт выделение в форме вертикального текста.
+	Malayalam	Малаялам
+	Manage	Управление
+	Manage Missing Fonts	Управление отсутствующими шрифтами
+	Mandala Symmetry	Симметрия мандалы
+	Manual Refresh	Обновить вручную
+	Manually Set EV	Задать EV вручную
+	Marathi	Маратхи
+	Mask Color	Цвет маски
+	Mask mode	Режим маски
+	Mask properties	Свойства маски
+	Mask view	Вид маски
+	Mask…	Маска…
+	Match Best Profile	Подобрать лучший профиль
+	Match Case	Учитывать регистр
+	Match Font	Подобрать шрифт
+	Match Font is not available right now	Подбор шрифта сейчас недоступен
+	Match Font…	Подобрать шрифт…
+	Matte Color	Цвет матовой подложки
+	Matte Paper	Матовая бумага
+	Max distance from path	Макс. расстояние от контура
+	Maximize Compatibility	Максимальная совместимость
+	Maximum Layer…	Слой максимума…
+	Maximum scale factor	Максимальный коэффициент масштаба
+	May use generative AI	Может использовать генеративный ИИ
+	Measures distances and angles in the image.	Измеряет расстояния и углы на изображении.
+	Median Layer…	Слой медианы…
+	Menu For	Меню для
+	Merge Channels	Объединить каналы
+	Merge Clipping Mask	Объединить обтравочную маску
+	Merge to HDR Pro is unavailable	«Объединить в HDR Pro» недоступно
+	Merged	Объединённый
+	Minimizes clipping in shadows and highlights, and keeps colors from shifting hue	Уменьшает отсечение в тенях и светах и не даёт цветам сдвигаться по тону
+	Minimum Layer…	Слой минимума…
+	Minimum scale factor	Минимальный коэффициент масштаба
+	Minimum: 0%, Maximum: 100%	Минимум: 0%, максимум: 100%
+	Minimum: 0, Maximum: 100	Минимум: 0, максимум: 100
+	Missing Profiles:	Отсутствующие профили:
+	Mixer Brush tool	«Смешивающая кисть»
+	Mockup Settings	Параметры мокапа
+	Modify selection	Изменить выделение
+	Monitor Color	Цвет монитора
+	More Properties	Другие свойства
+	More properties	Другие свойства
+	More text options	Другие параметры текста
+	Mosaic Layer…	Слой мозаики…
+	Motion Blur Layer…	Слой размытия в движении…
+	Move Layer Mask	Переместить маску слоя
+	Move selected Scratch Disk down	Переместить выбранный рабочий диск вниз
+	Move selected Scratch Disk up	Переместить выбранный рабочий диск вверх
+	Move tool	Инструмент «Перемещение»
+	Moved {files} to the trash	Перемещено в корзину: {files}
+	Moves a selection and fills the hole it leaves.	Перемещает выделенное и заполняет оставшееся на его месте отверстие.
+	Multi-Page Document	Многостраничный документ
+	Name Options	Параметры имени
+	Name a new variable or rename an existing variable. The name links this layer to a value in each data set.	Дайте имя новой переменной или переименуйте существующую. Имя связывает этот слой со значением в каждом наборе данных.
+	Native (CJK)	Системная (CJK)
+ 	Nature	Природа
+	Needs Japanese text in a font that has this feature	Нужен японский текст в шрифте с этой функцией
+	Neutral color	Нейтральный цвет
+	Neutral color: {color}	Нейтральный цвет: {color}
+	Never Show Guides	Никогда не показывать направляющие
+	New Artboard	Новая монтажная область
+	New Artboard from Layers	Новая монтажная область из слоёв
+	New Crop Preset	Новый набор кадрирования
+	New Filter Layer	Новый слой-фильтр
+	New Gradient Preset…	Новый набор градиента…
+	New Group from Layers	Новая группа из слоёв
+	New Pattern…	Новый узор…
+	New Set	Новый набор
+	New Spot Channel	Новый цветовой канал
+	New Tool Preset…	Новый набор инструментов…
+	New Workflow Preset	Новый набор настроек обработки
+	New Workflow Preset…	Новый набор настроек обработки…
+	New adjustment layer	Новый корректирующий слой
+	Next Data Set	Следующий набор данных
+	No Break	Без разрыва
+	No Cursor While Painting	Без курсора во время рисования
+	No Set	Без набора
+	No Tool Presets Defined for Current Tool.	Для текущего инструмента не задано наборов инструментов.
+	No WIA-compatible device was found.	Устройства, совместимые с WIA, не найдены.
+	No active type edit	Нет активной правки текста
+	No anchor to delete	Нет узла для удаления
+	No brushed area to subtract from. Turn off Remove after each stroke to brush one first.	Нет закрашенной области для вычитания. Отключите «Удалять после каждого мазка», чтобы сначала закрасить её.
+	No characters are selected	Символы не выделены
+	No document is open.	Нет открытых документов.
+	No document.	Нет документа.
+	No file has been selected	Файл не выбран
+	No images have been selected	Изображения не выбраны
+	No layer comp is selected or applied, so nothing was exported.	Ни один вариант слоя не выбран и не применён, поэтому ничего не экспортировано.
+	No layers match the filter.	Нет слоёв, соответствующих фильтру.
+	No menu item belongs to this chooser.	Этому окну выбора не соответствует ни один пункт меню.
+	No more found, one replacement made.	Больше ничего не найдено, выполнена одна замена.
+	No more found, {count} replacements made.	Больше ничего не найдено, выполнено замен: {count}.
+	No options for Invert	У команды «Инвертировать» нет параметров
+	No options for the Add Anchor Point Tool.	У инструмента «Добавить узел» нет параметров.
+	No options for the Delete Anchor Point Tool.	У инструмента «Удалить узел» нет параметров.
+	No path to make a mask from: draw one with the Pen tool or select one in the Paths panel.	Нет контура для создания маски: нарисуйте его инструментом «Перо» или выберите на панели «Контуры».
+	No path to make a shape from: draw one with the Pen tool or select one in the Paths panel.	Нет контура для создания фигуры: нарисуйте его инструментом «Перо» или выберите на панели «Контуры».
+	No pattern to preview	Нет узора для просмотра
+	No pixels are more than 50% selected. The selection edges will not be visible.	Нет пикселей, выделенных более чем на 50%. Границы выделения не будут видны.
+	No pixels are selected.	Нет выделенных пикселей.
+	No recorded step belongs to this editor.	Этому редактору не соответствует ни один записанный шаг.
+	No sky was detected	Небо не обнаружено
+	No slices are selected. Click a slice in the preview to select it.	Фрагменты не выделены. Щёлкните фрагмент в окне просмотра, чтобы выделить его.
+	No step is waiting.	Нет ожидающего шага.
+	No text is being edited	Текст сейчас не редактируется
+	No tool presets are defined for the current tool.	Для текущего инструмента не задано наборов инструментов.
+	No type styles were loaded: the document already has styles with these names	Стили текста не загружены: в документе уже есть стили с такими именами
+	No type styles were loaded: the document has no type layer	Стили текста не загружены: в документе нет текстового слоя
+	No type styles were loaded: there are no saved default type styles	Стили текста не загружены: нет сохранённых стилей текста по умолчанию
+	None found, no replacements made.	Ничего не найдено, замен не выполнено.
+	Normal Brush Tip	Обычный кончик кисти
+	Norwegian (Bokmål)	Норвежский (букмол)
+	Norwegian (Nynorsk)	Норвежский (нюнорск)
+	Not available yet	Пока недоступно
+	Note deleted, but the preference could not be saved: {error}	Заметка удалена, но настройку не удалось сохранить: {error}
+	Notifications…	Уведомления…
+	Nudge	Сдвиг
+	Number Layers	Нумеровать слои
+	Numbered list	Нумерованный список
+	Numbers the things you click on, to count them.	Нумерует объекты, по которым вы щёлкаете, чтобы сосчитать их.
+	Object Selection tool	Инструмент «Выделение объектов»
+	Object Subtract	Вычитание объекта
+	Odia	Ория
+	Offset between rows	Смещение между рядами
+	Oil Bristle	Масляная щетина
+	On layers	На слоях
+	Only 8 bits can be read so far	Пока можно читать только 8 бит
+	Only Square Pixels is left.	Остались только квадратные пиксели.
+	Only presets of the brush tools convert to brush presets.	В наборы кистей преобразуются только наборы инструментов рисования кистью.
+	Opacity for the out of gamut colored areas	Непрозрачность областей, окрашенных как вышедшие за охват
+	Opacity stops	Точки непрозрачности
+	Opacity stops: edit the gradient's opacity stops instead of its colour stops	Точки непрозрачности: редактировать точки непрозрачности градиента вместо цветовых
+	Open AI Integrations	Открыть интеграции с ИИ
+	Open Copy	Открыть копию
+	Open Other Groups	Открыть другие группы
+	Open This Group	Открыть эту группу
+	Open a document or choose a source folder.	Откройте документ или выберите исходную папку.
+	Open an Unsaved History Copy	Открыть несохранённую копию из истории
+	Open as Smart Object…	Открыть как смарт-объект…
+	Open the history copy in the editor.	Откройте копию из истории в редакторе.
+	Opened Files	Открытые файлы
+	Optimize Cache Levels and Tile Size for:	Оптимизировать уровни кэша и размер блока для:
+	Other Cursor	Другой курсор
+	Other Cursors	Другие курсоры
+	Other tools show a crosshair as the pointer.	Остальные инструменты показывают перекрестье вместо указателя.
+	Other tools show their tool icon as the pointer.	Остальные инструменты показывают свой значок вместо указателя.
+	Other...	Другое...
+	Outline Fill tool	Инструмент «Заливка по контуру»
+	Output Folder	Папка вывода
+	Output Medium	Носитель вывода
+	Overlay Options	Параметры наложения
+	Overlay options	Параметры наложения
+	Override Action "Open" Commands	Переопределять команды «Открыть» в операции
+	Override Action "Save As" Commands	Переопределять команды «Сохранить как» в операции
+	Paint Bucket tool	Инструмент «Заливка»
+	Paint each outline on a new layer above this one	Рисовать каждый контур на новом слое над этим
+	Painting Cursor	Курсор рисования
+	Painting Cursors	Курсоры рисования
+	Painting Mode	Режим рисования
+	Painting area diameter	Диаметр области рисования
+	Painting tolerance	Допуск рисования
+	Painting tools show a crosshair as the pointer.	Инструменты рисования показывают перекрестье вместо указателя.
+	Painting tools show their tool icon as the pointer.	Инструменты рисования показывают свой значок вместо указателя.
+	Paints a copy of the image from a source point you pick.	Рисует копией изображения из выбранной вами точки-источника.
+	Paints a new color over the colors under the brush.	Перекрашивает цвета под кистью в новый цвет.
+	Paints a selection on or off with a brush.	Добавляет или снимает выделение кистью.
+	Paints an adjustment onto part of the image.	Наносит коррекцию кистью на часть изображения.
+	Paints an earlier state back in with stylized strokes.	Восстанавливает кистью прежнее состояние стилизованными мазками.
+	Paints an earlier state of the image back in.	Восстанавливает кистью прежнее состояние изображения.
+	Paints hard-edged strokes with no smoothing.	Рисует мазки с жёстким краем без сглаживания.
+	Paints out spots and blemishes from the area around them.	Закрашивает пятна и дефекты по окружающей их области.
+	Paints over an object to remove it and fill in what was behind.	Закрасьте объект, чтобы удалить его и заполнить то, что было за ним.
+	Paints strokes in the foreground color with the current brush.	Рисует текущей кистью мазки основным цветом.
+	Paints with a pattern.	Рисует узором.
+	Paints with wet color that blends with the image.	Рисует влажной краской, которая смешивается с изображением.
+	Palette	Палитра
+	Panel Color	Цвет панелей
+	Panel Menu Command	Команда меню панели
+	Panel Menus	Меню панелей
+	Paper Noise	Бумажный шум
+	Paragraph Text Size	Размер абзацного текста
+	Paste Shape Attributes	Вставить атрибуты фигуры
+	Paste without Formatting	Вставить без форматирования
+	Pastel	Пастель
+	Patch destination from source	Залатать назначение из источника
+	Patch source from destination	Залатать источник из назначения
+	Patch tool	Инструмент «Заплатка»
+	Path Options	Параметры контура
+	Path Selection tool	Инструмент «Выделение контура»
+	Path alignment	Выравнивание контуров
+	Path arrangement	Порядок контуров
+	Path preview: {color}, {width}	Предпросмотр контура: {color}, {width}
+	Pattern Angle	Угол узора
+	Pattern Name	Имя узора
+	Pattern Options	Параметры узора
+	Pattern Preview Tile Bounds	Границы плитки при просмотре узора
+	Pattern Scale	Масштаб узора
+	Pattern Stamp tool	Инструмент «Узорный штамп»
+	Pattern preview	Просмотр узора
+	Pattern rotate angle	Угол поворота узора
+	Pattern spacing	Интервал узора
+	Pattern translation along height	Сдвиг узора по высоте
+	Pattern translation along width	Сдвиг узора по ширине
+	Pause For takes a whole number of seconds	Для паузы нужно целое число секунд
+	Pen tool	Инструмент «Перо»
+	Pencil tool	Инструмент «Карандаш»
+	Persian	Персидский
+	Perspective Crop tool	Инструмент «Рамка с перспективой»
+	PhotoCraft can't import theme files yet.	PhotoCraft пока не умеет импортировать файлы тем.
+	PhotoCraft can't keep an appearance of its own yet: these settings apply to all Craft apps.	PhotoCraft пока не может хранить собственное оформление: эти настройки действуют во всех приложениях Craft.
+	PhotoCraft can't remove theme files yet.	PhotoCraft пока не умеет удалять файлы тем.
+	PhotoCraft cannot search for WIA devices yet.	PhotoCraft пока не умеет искать устройства WIA.
+	PhotoCraft could not confirm the saved file: {error}. Use Save As to choose an unused filename.	PhotoCraft не удалось подтвердить сохранённый файл: {error}. Выберите свободное имя файла через «Сохранить как».
+	PhotoCraft could not save your unsaved work for recovery after a graphics error; save it yourself.	После графической ошибки PhotoCraft не смог сохранить несохранённую работу для восстановления; сохраните её самостоятельно.
+	PhotoCraft doesn't follow Contrast and Motion yet.	PhotoCraft пока не учитывает «Контраст» и «Движение».
+	PhotoCraft sets every type layer with one text engine: it shapes complex scripts and mixes right-to-left with left-to-right text on the same line.	PhotoCraft набирает все текстовые слои одним текстовым движком: он поддерживает сложные письменности и сочетает в одной строке текст справа налево и слева направо.
+	PhotoCraft tutorials	Учебные материалы PhotoCraft
+	Pick a source folder	Выберите исходную папку
+	Pick an XML file to load	Выберите XML-файл для загрузки
+	Pick an XML file to save	Выберите XML-файл для сохранения
+	Picks a color from the image as the foreground color.	Берёт цвет с изображения в качестве основного.
+	Picks and moves single anchor points and segments.	Выделяет и перемещает отдельные узлы и сегменты.
+	Picks and moves whole paths and shapes.	Выделяет и перемещает контуры и фигуры целиком.
+	Picks, moves and resizes slices.	Выделяет, перемещает и меняет размер фрагментов.
+	Picture Frame can't draw on this layer because the layer is locked.	Рамка не может рисовать на этом слое: слой заблокирован.
+	Pin menu	Меню булавки
+	Pins a text note to the image.	Прикрепляет к изображению текстовую заметку.
+	Pixel Replacement loads the image from the file path stored in each data set.	«Замена пикселов» загружает изображение по пути к файлу, который хранится в каждом наборе данных.
+	Place	Поместить
+	Place Along Path	Расположить вдоль контура
+	Places points whose color values the Info panel shows.	Расставляет точки, значения цвета в которых показывает панель «Инфо».
+	Placing is not available for Indexed Color documents.	Помещение недоступно для документов в режиме «Индексированный цвет».
+	Playhead	Индикатор времени
+	Please select the lens profile (LCP) to apply.	Выберите профиль объектива (LCP) для применения.
+	Please specify destination.	Укажите место назначения.
+	Please specify the format and location for saving each layer as a file.	Укажите формат и расположение для сохранения каждого слоя в отдельный файл.
+	Please specify the format and location for saving each layer comp as a file.	Укажите формат и расположение для сохранения каждого варианта слоя в отдельный файл.
+	Polish	Польский
+	Polygon tool	Инструмент «Многоугольник»
+	Polygonal Lasso tool	Инструмент «Многоугольное лассо»
+	Portuguese (Brazil)	Португальский (Бразилия)
+	Portuguese (Portugal)	Португальский (Португалия)
+	Preferences weren't saved: {error}	Настройки не сохранены: {error}
+	Preparing Free Transform	Подготовка свободного трансформирования
+	Preserve Artboard	Сохранять монтажную область
+	Preserve Embedded Profiles	Сохранять встроенные профили
+	Preset options	Параметры набора
+	Press F or Escape to return to Standard Screen Mode.	Нажмите F или Escape, чтобы вернуться в стандартный режим экрана.
+	Press Tab to show or hide the panels. Move the pointer to a screen edge to reveal a hidden panel.	Нажмите Tab, чтобы показать или скрыть панели. Подведите указатель к краю экрана, чтобы показать скрытую панель.
+	Pressure Curve	Кривая нажима
+	Preview (Alt+P)	Просмотр (Alt+P)
+	Preview off	Просмотр выключен
+	Preview on	Просмотр включён
+	Previous Data Set	Предыдущий набор данных
+	Print Size Presets	Наборы размеров печати
+	Printer Profile	Профиль принтера
+	Printer Properties needs an open PhotoCraft window.	Для свойств принтера нужно открытое окно PhotoCraft.
+	Profile Mismatches:	Несовпадения профилей:
+	Projection	Проекция
+	Proof Color	Цвет пробы
+	Properties: show the layer's settings in the Properties panel	Свойства: показать параметры слоя на панели «Свойства»
+	Proportional Metrics	Пропорциональные метрики
+	Proportional Metrics is always on	Пропорциональные метрики всегда включены
+	Punjabi	Панджаби
+	Pupil Size:	Размер зрачка:
+	Pushes color around like a finger in wet paint.	Размазывает цвет, как палец по сырой краске.
+	Quick Mask Options	Параметры быстрой маски
+	Quick Mask requires channels, and Bitmap documents have none.	Для быстрой маски нужны каналы, а в документах в битовом формате их нет.
+	Quick Selection tool	Инструмент «Быстрое выделение»
+	RAW Defaults is set to ignore sidecars. Choose Open to apply your edits.	Настройки RAW по умолчанию игнорируют сопроводительные файлы. Чтобы применить свои правки, выберите «Открыть».
+	RAW Develop is already open	Обработка RAW уже открыта
+	RAW color profile unavailable	Цветовой профиль RAW недоступен
+	Radial Symmetry	Радиальная симметрия
+	Rake	Грабли
+	Random Fill	Случайная заливка
+	Range of colors to fill	Диапазон заливаемых цветов
+	Rasterize Vector Mask	Растрировать векторную маску
+	Raw Options	Параметры Raw
+	Raw Options is already open	Параметры Raw уже открыты
+	Record Again	Записать снова
+	Rectangle tool	Инструмент «Прямоугольник»
+	Rectangular Marquee tool	Инструмент «Прямоугольная область»
+	Red Eye tool	Инструмент «Красные глаза»
+	Red Filter	Красный фильтр
+	Relinked Smart Object	Смарт-объект связан заново
+	Remember to disable the printer's color management in the print settings dialog box.	Не забудьте отключить управление цветом принтера в окне настроек печати.
+	Remember to enable the printer's color management in the print settings dialog box.	Не забудьте включить управление цветом принтера в окне настроек печати.
+	Remove Ghosts	Удалить «призраки»
+	Remove Tool Presets After Conversion	Удалить наборы инструментов после преобразования
+	Remove Variable	Удалить переменную
+	Remove area after a single stroke	Удалять область после одного мазка
+	Remove background	Удалить фон
+	Remove existing scale markers?	Удалить имеющиеся масштабные метки?
+	Remove tool	Инструмент «Удаление»
+	Removes an anchor point from a path.	Убирает узел с контура.
+	Removes red eye from flash photos with a click.	Убирает эффект красных глаз на снимках со вспышкой одним щелчком.
+	Rename Gradient…	Переименовать градиент…
+	Rename Layers	Переименовать слои
+	Rename Pattern…	Переименовать узор…
+	Render the pattern as paint dabs for an impressionist effect	Выводить узор мазками краски для эффекта импрессионизма
+	Rendering	Рендеринг
+	Rendering Intent	Метод рендеринга
+	Repairs an area with pixels from a source point you pick.	Восстанавливает область пикселями из выбранной вами точки-источника.
+	Replace Adjustment	Заменить коррекцию
+	Replace Existing Data Sets	Заменить существующие наборы данных
+	Replace Layer Mask?	Заменить маску слоя?
+	Replace Tool Presets…	Заменить наборы инструментов…
+	Replace Vector Mask?	Заменить векторную маску?
+	Replace all missing fonts with the default font	Заменить все отсутствующие шрифты шрифтом по умолчанию
+	Replace current pixel aspect ratios with the default values?	Заменить текущие пиксельные соотношения сторон значениями по умолчанию?
+	Replace sets them in the default font so you can edit now. Manage handles the missing fonts of the whole document.	«Заменить» набирает их стандартным шрифтом, чтобы можно было редактировать сразу. «Управление» решает вопрос с отсутствующими шрифтами всего документа.
+	Replace the Shape's Path?	Заменить контур фигуры?
+	Replace the current tool presets with the default tool presets?	Заменить текущие наборы инструментов стандартными?
+	Replace the current tool presets with the {set} set?	Заменить текущие наборы инструментов комплектом {set}?
+	Replaced Smart Object contents	Содержимое смарт-объекта заменено
+	Replaces a selected area with pixels from another area.	Заменяет выделенную область пикселями из другой области.
+	Report a problem	Сообщить о проблеме
+	Reposition	Изменение положения
+	Reset All Warning Dialogs	Сбросить все диалоги предупреждений
+	Reset Character	Сбросить параметры символов
+	Reset Depth	Сбросить глубину
+	Reset Pixel Aspect Ratios…	Сбросить пиксельные соотношения сторон…
+	Reset Preferences On Quit	Сбросить настройки при выходе
+	Reset Tool Presets…	Сбросить наборы инструментов…
+	Reset all strokes	Сбросить все мазки
+	Reset layer mask	Сбросить маску слоя
+	Reset {}	Сбросить {}
+	Resize to Fit	Изменить размер по области
+	Resolution Unit	Единица разрешения
+	Restore default settings?	Восстановить настройки по умолчанию?
+	Restore the defaults for every tool?	Восстановить стандартные параметры всех инструментов?
+	Results for similar fonts:	Результаты для похожих шрифтов:
+	Retain When Saving	Сохранять при записи
+	Return applies the transform; Escape cancels it.	Return применяет трансформацию, Escape отменяет.
+	Return this adjustment to its default settings.	Вернуть коррекцию к настройкам по умолчанию.
+	Reverse Page Order	Обратный порядок страниц
+	Reverse the order of the gradient's colours	Обратить порядок цветов градиента
+	Rich Tooltips	Подробные подсказки
+	Rich Tooltips is back to its own setting.	Для «Подробных подсказок» восстановлено их собственное значение.
+	Rich Tooltips is off while quiet mode is on.	Подробные подсказки отключены, пока включён тихий режим.
+	Ring spacing	Интервал колец
+	Roman Italics	Курсив латиницы
+	Romanian	Румынский
+	Rotate Canvas	Повернуть холст
+	Rotate For Best Fit	Поворачивать для лучшего размещения
+	Rotate View tool	Инструмент «Поворот вида»
+	Rotate pattern	Поворачивать узор
+	Round Corners…	Скруглить углы…
+	Ruler tool	Инструмент «Линейка»
+	Run	Запустить
+	Run Action	Запустить операцию
+	Same as Source	Та же, что у источника
+	Sample	Образец
+	Sample all layers	Образец со всех слоёв
+	Sample content from all visible layers	Брать образец содержимого из всех видимых слоёв
+	Sample the background color	Взять цвет фона
+	Sample the foreground color	Взять основной цвет
+	Sampled	Образец
+	Sampled Brush	Кисть из образца
+	Sampling	Взятие образца
+	Save All	Сохранить все
+	Save All is already saving the open documents	Команда «Сохранить все» уже сохраняет открытые документы
+	Save All is not recorded	Команда «Сохранить все» не записывается
+	Save Contact Sheet Settings	Сохранить настройки контактного листа
+	Save Dialog File Format Options	Параметры форматов файлов в диалоге сохранения
+	Save Droplet In	Сохранить дроплет в
+	Save Images failed: {error}	Не удалось сохранить изображения: {error}
+	Save Images stopped. Images saved: {written} of {count}	Сохранение изображений остановлено. Сохранено изображений: {written} из {count}
+	Save Images stopped; the images saved before are kept	Сохранение изображений остановлено; уже сохранённые изображения остаются
+	Save Tool Presets…	Сохранить наборы инструментов…
+	Save a Copy will stop adding "copy" to the suggested file name. If the copy has the same file name and folder as another document, saving it can accidentally overwrite that document and cause loss of work.	Команда «Сохранить копию» перестанет добавлять "copy" к предлагаемому имени файла. Если имя файла и папка копии совпадают с другим документом, при сохранении его можно случайно перезаписать и потерять результаты работы.
+	Save all changes to the current set of menus	Сохранить все изменения в текущем наборе меню
+	Save and Close	Сохранить и закрыть
+	Save as JPEG	Сохранить как JPEG
+	Save as PSD	Сохранить как PSD
+	Save as TIFF	Сохранить как TIFF
+	Save droplet in (*.pcdroplet)	Сохранить дроплет в (*.pcdroplet)
+	Save the current dialog settings to disk	Сохранить на диск текущие настройки диалога
+	Save the current tool presets before they are replaced?	Сохранить текущие наборы инструментов перед заменой?
+	Save this document to apply your changes to the smart object in "{name}".	Сохраните этот документ, чтобы применить изменения к смарт-объекту в «{name}».
+	Saved Tool Preset Set	Сохранённый комплект наборов инструментов
+	Saved the Smart Object contents	Содержимое смарт-объекта сохранено
+	Saved tool presets to {file}	Наборы инструментов сохранены в {file}
+	Saved with notes	Сохранено с примечаниями
+	Saving	Сохранение
+	Saving Image Processor settings is unavailable.	Сохранение настроек обработчика изображений недоступно.
+	Saving {count} images	Сохранение изображений: {count}
+	Scale (%)	Масштаб (%)
+	Scale Layer Effects	Масштабировать эффекты слоя
+	Scale progression	Прогрессия масштаба
+	Scratch disk order	Порядок рабочих дисков
+	Script Alert	Предупреждение сценария
+	Script Files	Файлы сценариев
+	Scrolls the view by dragging.	Прокручивает вид перетаскиванием.
+	Seamless Tones and Colors	Бесшовные тона и цвета
+	Search All Layers	Искать во всех слоях
+	Search All Layers is not available while editing type	Поиск во всех слоях недоступен во время редактирования текста
+	Search for similar fonts first	Сначала выполните поиск похожих шрифтов
+	Search for tools, help, and more	Поиск инструментов, справки и другого
+	Search in Application Menus	Поиск в меню приложения
+	Search in Panel Menus	Поиск в меню панелей
+	Search in Taskspaces	Поиск в режимах задач
+	Search in Tools	Поиск в инструментах
+	Searching fonts...	Поиск шрифтов...
+	Second transparency background color	Второй цвет фона прозрачности
+	Segment Count:	Число сегментов:
+	Select All Pins	Выделить все булавки
+	Select File…	Выбрать файл…
+	Select Pixels	Выделить пиксели
+	Select a data set to apply.	Выберите набор данных для применения.
+	Select a tool preset shown in the list first.	Сначала выберите в списке набор инструментов.
+	Select an action first.	Сначала выберите операцию.
+	Select characters within one line	Выделите символы в пределах одной строки
+	Select folder	Выбрать папку
+	Select the Mixer Brush to change its settings.	Выберите смешивающую кисть, чтобы изменить её настройки.
+	Select the font style	Выберите начертание шрифта
+	Selected Adjustments	Выбранные коррекции
+	Selected Layer	Выбранный слой
+	Selected Layer Comps Only	Только выбранные варианты слоя
+	Selection Brush tool	Инструмент «Выделяющая кисть»
+	Selection mode	Режим выделения
+	Selection…	Выделение…
+	Selects a freehand shape you draw.	Выделяет нарисованную от руки фигуру.
+	Selects a rectangle; hold Shift for a square.	Выделяет прямоугольник; удерживайте Shift для квадрата.
+	Selects a shape made of straight edges, one click per corner.	Выделяет фигуру из прямых отрезков: по щелчку на каждый угол.
+	Selects along the edges the pointer follows.	Выделяет вдоль краёв, по которым движется указатель.
+	Selects an ellipse; hold Shift for a circle.	Выделяет эллипс; удерживайте Shift для круга.
+	Selects one column of pixels down the image.	Выделяет один столбец пикселей по всей высоте изображения.
+	Selects one row of pixels across the image.	Выделяет одну строку пикселей по всей ширине изображения.
+	Selects pixels of a similar color with one click.	Выделяет пиксели похожего цвета одним щелчком.
+	Selects the object inside a box or lasso you draw.	Выделяет объект внутри нарисованной рамки или лассо.
+	Separations	Цветоделение
+	Serbian	Сербский
+	Set Auto Rotation	Задать автоповорот
+	Set Data Points…	Задать точки данных…
+	Set Frame stroke type	Задать тип обводки рамки
+	Set Frame stroke width	Задать толщину обводки рамки
+	Set additional options	Задать дополнительные параметры
+	Set additional pen and path options	Задать дополнительные параметры пера и контуров
+	Set align type for stroke	Задать тип выравнивания обводки
+	Set an exposure for every image	Задайте экспозицию для каждого изображения
+	Set control colors	Задать цвета элементов управления
+	Set exposure for stroke	Задать экспозицию мазка
+	Set flow rate for stroke	Задать нажим для мазка
+	Set opacity for fill	Задать непрозрачность заливки
+	Set opacity for stroke	Задать непрозрачность мазка
+	Set radius of rounded corners	Задать радиус скруглённых углов
+	Set selection preview overlay opacity.	Задать непрозрачность наложения предпросмотра выделения.
+	Set source for fill area	Задать источник для области заливки
+	Set text color	Задать цвет текста
+	Set the brush angle	Задать угол кисти
+	Set the brush size	Задать размер кисти
+	Set the non-printing, on-screen display for paths	Настройка отображения контуров на экране (не выводится на печать)
+	Set warp guide line display options	Задать отображение направляющих деформации
+	Set your notification preferences.	Настройте параметры уведомлений.
+	Sets few cache levels and small tiles, for small images with many layers.	Задаёт мало уровней кэша и мелкие блоки: для небольших изображений с множеством слоёв.
+	Sets many cache levels and large tiles, for very large images.	Задаёт много уровней кэша и крупные блоки: для очень больших изображений.
+	Sets the cache levels and tile size of a new install, for images of ordinary size.	Задаёт уровни кэша и размер блока, как при новой установке: для изображений обычного размера.
+	Shape Burst	Из центра формы
+	Shape Name	Имя фигуры
+	Shape preview	Просмотр фигуры
+	Shape properties	Свойства фигуры
+	Sharpen Edges Layer	Слой резкости краёв
+	Sharpen For	Резкость для
+	Sharpen Layer	Слой резкости
+	Sharpen More Layer	Слой усиленной резкости
+	Sharpen tool	Инструмент «Резкость»
+	Shift adds to the selection; with the button up it constrains a straight segment.	Shift добавляет к выделению; при отпущенной кнопке ограничивает угол прямого отрезка.
+	Shift and Alt change the move options.	Shift и Alt меняют параметры перемещения.
+	Shift and Option change the move options.	Shift и Option меняют параметры перемещения.
+	Shift constrains it to 45 degree steps.	Shift ограничивает шагом 45 градусов.
+	Shift, Alt and Ctrl change the selection options.	Shift, Alt и Ctrl меняют параметры выделения.
+	Shift, Option and Command change the selection options.	Shift, Option и Command меняют параметры выделения.
+	Shortcuts For:	Сочетания клавиш для:
+	Show All Tool Presets	Показать все наборы инструментов
+	Show Brush Leash While Smoothing	Показывать поводок кисти при сглаживании
+	Show Contextual Task Bar	Показать контекстную панель задач
+	Show Crosshair in Brush Tip	Показывать перекрестье в кончике кисти
+	Show Current Tool Presets	Показать наборы текущего инструмента
+	Show Group	Показать группу
+	Show Inactive Artboard Guides	Показывать направляющие неактивных монтажных областей
+	Show Only Crosshair While Painting	Только перекрестье во время рисования
+	Show all objects	Показать все объекты
+	Show all objects (hold N to toggle preview mode)	Показать все объекты (удерживайте N, чтобы переключить режим предпросмотра)
+	Show count group	Показать группу счёта
+	Show guides	Показать направляющие
+	Show or hide the painted mask areas	Показать или скрыть закрашенные области маски
+	Show or hide this adjustment layer.	Показать или скрыть этот корректирующий слой.
+	Show overlay	Показать наложение
+	Show previously dismissed warning dialogs again?	Снова показывать ранее закрытые предупреждения?
+	Shows just a crosshair during a stroke, which keeps large brushes responsive.	Во время мазка показывает только перекрестье, чтобы большие кисти не тормозили.
+	Sidecars	Сопроводительные файлы
+	Single Column Marquee tool	Инструмент «Область (вертикальная строка)»
+	Single Row Marquee tool	Инструмент «Область (горизонтальная строка)»
+	Size (bytes)	Размер (байты)
+	Size (pt)	Размер (pt)
+	Skip All	Пропустить все
+	Skip symbol rotation	Пропускать поворот символов
+	Slice Select tool	Инструмент «Выделение фрагмента»
+	Slice tool	Инструмент «Фрагмент»
+	Slovak	Словацкий
+	Slovenian	Словенский
+	Small List	Мелкий список
+	Small Thumbnail	Мелкая миниатюра
+	Smart Sharpen Layer…	Слой «Умная резкость»…
+	Smoothes edge transition	Сглаживает переход на краях
+	Smudge tool	Инструмент «Палец»
+	Snapped to 45°	Привязано к 45°
+	Soft Elliptical	Мягкая эллиптическая
+	Soft Pencil	Мягкий карандаш
+	Soft Round	Мягкая круглая
+	Soft Round Large	Мягкая круглая большая
+	Soft Round Pressure Opacity	Мягкая круглая: непрозрачность по нажиму
+	Soft Round Pressure Opacity and Flow	Мягкая круглая: непрозрачность и поток по нажиму
+	Soft Round Pressure Size	Мягкая круглая: размер по нажиму
+	Soften the edge of the fill and the stroke	Смягчать край заливки и обводки
+	Softens the area you paint over.	Смягчает область, по которой вы проводите кистью.
+	Solarize Layer	Слой соляризации
+	Some documents were not saved	Некоторые документы не сохранены
+	Some file formats cannot be disabled	Некоторые форматы файлов отключить нельзя
+	Some fonts in this document are missing. Replace each one with the default font or with a font this document already uses, or replace all of them with the default font. Changes apply to the whole document.	Некоторые шрифты этого документа отсутствуют. Замените каждый из них шрифтом по умолчанию или шрифтом, который уже используется в документе, либо замените все шрифтом по умолчанию. Изменения применяются ко всему документу.
+	Some notes are placed outside the canvas.	Некоторые заметки находятся за пределами холста.
+	Some of the text does not fit in its box and will be deleted if you convert to point text. Continue?	Часть текста не помещается в рамку и будет удалена при преобразовании в точечный текст. Продолжить?
+	Sort by Tool	Сортировать по инструменту
+	Source 1	Источник 1
+	Source 2	Источник 2
+	Source Folder	Исходная папка
+	Source Images	Исходные изображения
+	Source Mode	Исходный режим
+	Source: document closed	Источник: документ закрыт
+	Special Effects Brushes	Кисти спецэффектов
+	Specify name and choose location for error log file	Укажите имя и расположение файла журнала ошибок
+	Speech Bubbles	Речевые пузыри
+	Spherical	Сферическая
+	Spiral	Спираль
+	Sponge Texture	Текстура губки
+	Sponge tool	Инструмент «Губка»
+	Spot Healing Brush tool	Инструмент «Точечная восстанавливающая кисть»
+	Square Pixels	Квадратные пиксели
+	Square Pixels cannot be deleted.	Квадратные пиксели удалить нельзя.
+	Standard Vertical Roman Alignment	Стандартное вертикальное выравнивание латиницы
+	Star Ratio	Соотношение лучей звезды
+	Star tool	Инструмент «Звезда»
+	Start At:	Начать с:
+	Starting Serial Number	Начальный порядковый номер
+	Stipple	Точечная
+	Stop color	Цвет точки
+	Stop color: the selected colour stop's colour; click to pick another	Цвет точки: цвет выбранной цветовой точки; щёлкните, чтобы выбрать другой
+	Stop for Errors	Останавливаться при ошибках
+	Stop opacity	Непрозрачность точки
+	Stop opacity: the selected opacity stop's opacity as grey, black for opaque; click to change it	Непрозрачность точки: непрозрачность выбранной точки в виде серого, чёрный означает полную непрозрачность; щёлкните, чтобы изменить
+	Stop recording or playback before changing the Actions library.	Перед изменением библиотеки операций остановите запись или воспроизведение.
+	Stop recording the action before opening a history copy.	Остановите запись операции перед открытием копии из истории.
+	Stroke Subpaths…	Обвести подконтуры…
+	Stroke Subpath…	Обвести подконтур…
+	Stroke footprint	След мазка
+	Stroke inside, centered on or outside the outline	Обводка внутри контура, по центру или снаружи
+	Stroke preview	Образец штриха
+	Stroke width	Толщина обводки
+	Strong Blue Filter	Сильный синий фильтр
+	Strong Red Filter	Сильный красный фильтр
+	Structure	Структура
+	Style Library	Библиотека стилей
+	Subtract From Selection	Вычесть из выделения
+	Subtract Mask From Selection	Вычесть маску из выделения
+	Subtract Transparency Mask	Вычесть маску прозрачности
+	Subtract from brushed area	Вычесть из закрашенной области
+	Subtract from mask	Вычесть из маски
+	Subtract from mask areas to remove adjustment from areas of the image	Вычитайте из областей маски, чтобы убрать коррекцию с участков изображения
+	Suppress Color Profile Warnings	Не показывать предупреждения о цветовых профилях
+	Suppress File Open Options Dialogs	Не показывать диалоги параметров открытия файлов
+	Surface Blur Layer…	Слой размытия по поверхности…
+	Swatch color	Цвет образца
+	Swedish	Шведский
+	Switches an anchor point between a corner and a curve.	Переключает узел между угловым и гладким.
+	Symmetry Fill	Симметричная заливка
+	Symmetry type	Тип симметрии
+	System Layout	Системная компоновка
+	System alerts (always active)	Системные оповещения (всегда включены)
+	System temp folder: {path}	Системная временная папка: {path}
+	Tab Group	Группа вкладок
+	Table Order	Порядок таблицы
+	Tamil	Тамильский
+	Target Mode	Целевой режим
+	Taskspace Command	Команда режима задач
+	Taskspaces	Режимы задач
+	Tate-chu-yoko	Татэ-тю-ёко
+	Telugu	Телугу
+	Template Folder	Папка шаблонов
+	Text Anti-aliasing	Сглаживание текста
+	Text Engine	Текстовый движок
+	Text File (*.TXT)	Текстовый файл (*.TXT)
+	Text Only	Только текст
+	Text Orientation	Ориентация текста
+	Text frame	Текстовая рамка
+	Text on path	Текст по контуру
+	Text outline	Контур текста
+	Textures	Текстуры
+	Thai	Тайский
+	That alternate is not offered	Такой вариант не предлагается
+	The Actions file is too large.	Файл операций слишком большой.
+	The Actions library changed. Choose the command again.	Библиотека операций изменилась. Выберите команду ещё раз.
+	The Background layer changed. Drag it again to convert it.	Фоновый слой изменился. Перетащите его ещё раз, чтобы преобразовать.
+	The Color Picker's document is no longer active.	Документ, для которого открыта палитра цветов, больше не активен.
+	The Eraser cannot edit this adjustment layer's content directly.	«Ластик» не может напрямую редактировать содержимое этого корректирующего слоя.
+	The Image Processor settings file is too large.	Файл настроек обработчика изображений слишком большой.
+	The New Tool Preset dialog is already open for another tool. Close it first.	Диалог «Новый набор инструментов» уже открыт для другого инструмента. Сначала закройте его.
+	The PDF has {count} pages in the page range; pages {first} to {last} are placed (the page limit is {limit})	В PDF в диапазоне страниц: {count}; помещаются страницы с {first} по {last} (предел: {limit})
+	The Record Again command changed.	Команда «Записать снова» изменилась.
+	The Ruler tool has been activated while this dialog is open. You may use it to measure the pixel length for use in your scale.	При открытом диалоге активирован инструмент «Линейка». С его помощью можно измерить длину в пикселях для вашего масштаба.
+	The Spot Healing Brush Tool automatically samples pixels to correct a spot with one step. To manually set the source, use the Healing Brush Tool.	Инструмент «Точечная восстанавливающая кисть» сам берёт пиксели, чтобы исправить пятно за один шаг. Чтобы задать источник вручную, используйте инструмент «Восстанавливающая кисть».
+	The Type editor could not paste	Редактор текста не смог выполнить вставку
+	The action or insertion command changed. Request Insert Menu Item again.	Операция или команда вставки изменились. Запросите «Вставить пункт меню» ещё раз.
+	The actions changed. Request Record Again again.	Операции изменились. Запросите «Записать снова» ещё раз.
+	The actions changed. Request Replace Actions again.	Операции изменились. Запросите замену операций ещё раз.
+	The active document changed while Check Spelling was open	Пока была открыта проверка орфографии, активный документ изменился
+	The active document changed. Return to the original document or reopen the dialog.	Активный документ изменился. Вернитесь в исходный документ или откройте диалог заново.
+	The adjustment target is missing or unavailable.	Объект коррекции отсутствует или недоступен.
+	The brush outline marks the whole area the brush covers.	Контур кисти обозначает всю область, которую она покрывает.
+	The brush outline marks where the brush paints at half strength.	Контур кисти показывает, где она рисует вполсилы.
+	The brush presets changed. Please request deletion again.	Наборы кистей изменились. Запросите удаление ещё раз.
+	The color of the line that joins a smoothed stroke to the pointer.	Цвет линии, соединяющей сглаженный мазок с указателем.
+	The color of the preview shown while you edit a brush.	Цвет предпросмотра, который виден при редактировании кисти.
+	The command "Color Balance" is not currently available.	Команда «Цветовой баланс» сейчас недоступна.
+	The command 'Select' is not currently available	Команда 'Select' сейчас недоступна
+	The command permissions changed. Choose the command again.	Разрешения команд изменились. Выберите команду ещё раз.
+	The command permissions changed. Request Insert Menu Item again.	Разрешения команд изменились. Запросите «Вставить пункт меню» ещё раз.
+	The command permissions changed. Request Record Again again.	Разрешения команд изменились. Запросите «Записать снова» ещё раз.
+	The current scratch directory ({path}) doesn't report its free space, so PhotoCraft can't stop before it fills up, and large files get no extra room from it without a Scratch Size Limit. This warning applies to the current configuration; changes above take effect on Apply or OK. Set a limit or use a local disk.	Текущая папка рабочего диска ({path}) не сообщает о свободном месте, поэтому PhotoCraft не сможет остановиться до его заполнения, а большие файлы не получат на нём дополнительного места без предела размера рабочего диска. Это предупреждение относится к текущей конфигурации; изменения выше вступят в силу после нажатия «Применить» или «ОК». Задайте предел или используйте локальный диск.
+	The destination document is no longer open. Choose another one.	Документ назначения больше не открыт. Выберите другой.
+	The dialog names no action	В диалоге не указана операция
+	The document changed. Choose Convert to Point Text again.	Документ изменился. Выберите «Преобразовать в точечный текст» ещё раз.
+	The document changed. Choose the image mode again.	Документ изменился. Выберите режим изображения ещё раз.
+	The document changed. Drag the mask again to replace it.	Документ изменился. Перетащите маску ещё раз, чтобы заменить её.
+	The document changed. Open Count Group Name again.	Документ изменился. Откройте «Имя группы счёта» ещё раз.
+	The document changed. Open New Layer again.	Документ изменился. Откройте «Новый слой» ещё раз.
+	The document changed. Open Rename Layers again.	Документ изменился. Откройте «Переименовать слои» ещё раз.
+	The document changed. Place the scale marker again.	Документ изменился. Поставьте масштабную метку заново.
+	The document changed. Please choose Clear All again.	Документ изменился. Выберите «Удалить все» ещё раз.
+	The document changed. Please convert the smart object again.	Документ изменился. Преобразуйте смарт-объект ещё раз.
+	The document changed. Request Record Again again.	Документ изменился. Запросите «Записать снова» ещё раз.
+	The document name must be text.	Имя документа должно быть текстом.
+	The document or active layer changed. Open Fill again.	Документ или активный слой изменились. Откройте «Заливку» ещё раз.
+	The document or active layer changed. Open Stroke again.	Документ или активный слой изменились. Откройте «Обводку» ещё раз.
+	The document or filter layer changed. Reopen its dialog.	Документ или слой-фильтр изменились. Откройте его диалог заново.
+	The document or its notes changed. Please delete the note again.	Документ или его заметки изменились. Удалите заметку ещё раз.
+	The document or selected layers changed. Choose Duplicate Layer again.	Документ или выделенные слои изменились. Выберите «Дублировать слой» ещё раз.
+	The document this question was about is no longer the active document, so nothing was cropped.	Документ, к которому относился этот вопрос, больше не активен, поэтому ничего не кадрировано.
+	The estimate is above 8 GiB and the available memory is unknown, so this process or browser tab may run out of memory. You can still try to open it.	Оценка превышает 8 GiB, а объём доступной памяти неизвестен, поэтому этому процессу или вкладке браузера может не хватить памяти. Вы всё равно можете попробовать открыть файл.
+	The exported brush data could not be read.	Не удалось прочитать экспортированные данные кистей.
+	The exported gradient data could not be read.	Не удалось прочитать экспортированные данные градиентов.
+	The file is empty: it has no first line of variable names.	Файл пуст: в нём нет первой строки с именами переменных.
+	The file is reserved by another editor.	Файл зарезервирован другим редактором.
+	The file was written. PhotoCraft could not renew its update claim: {error}	Файл записан. PhotoCraft не удалось продлить заявку на его обновление: {error}
+	The filter layer's dialog lost its target. Reopen its dialog.	Диалог слоя-фильтра потерял свой объект. Откройте диалог заново.
+	The gradients could not be exported.	Не удалось экспортировать градиенты.
+	The graphics interface PhotoCraft draws through; Auto picks one that works here. Applies at next launch.	Графический интерфейс, через который рисует PhotoCraft; «Авто» выбирает работающий в этой системе. Применяется при следующем запуске.
+	The keyboard shortcuts were not saved: {error}	Сочетания клавиш не сохранены: {error}
+	The layer is not a filter layer.	Этот слой не является слоем-фильтром.
+	The layers don't overlap enough to find an alignment. Images meant to be aligned should overlap by about 40%.	Слои перекрываются недостаточно, чтобы найти выравнивание. Выравниваемые изображения должны перекрываться примерно на 40%.
+	The measurement scale changed. Place the scale marker again.	Масштаб измерения изменился. Поставьте масштабную метку заново.
+	The menu set was not deleted: {error}	Набор меню не удалён: {error}
+	The menu set was not saved: {error}	Набор меню не сохранён: {error}
+	The menus were not saved: {error}	Меню не сохранены: {error}
+	The most memory each open document may use for its pixels and History, in MB. Applies at once.	Наибольший объём памяти в МБ, который каждый открытый документ может занять под пиксели и историю. Применяется сразу.
+	The name '{name}' is not a variable in the current document.	Имя '{name}' не является переменной в текущем документе.
+	The object 'Layer "{name}"' is not currently available	Объект 'Слой "{name}"' сейчас недоступен
+	The options bar cannot be undocked while the workspace is locked.	Панель параметров нельзя открепить, пока рабочая среда заблокирована.
+	The path changed, so the transform wasn't applied.	Контур изменился, поэтому трансформация не применена.
+	The picker did not return a data file.	Окно выбора не вернуло файл данных.
+	The plug-in {id} is not installed.	Плагин {id} не установлен.
+	The preference could not be saved: {error}	Не удалось сохранить настройку: {error}
+	The saved RAW color profile is unavailable. The image opened in Display P3.	Сохранённый цветовой профиль RAW недоступен. Изображение открыто в Display P3.
+	The selected character has no alternates in its font	У выбранного символа нет вариантов в его шрифте
+	The selected components have no width or height to resize	У выбранных компонентов нет ширины или высоты для изменения размера
+	The selected file must be a path or file name.	Выбранный путь должен быть путём или именем файла.
+	The selected path is not valid Unicode.	Выбранный путь содержит недопустимые символы Unicode.
+	The settings file name is not valid text.	Имя файла настроек не является допустимым текстом.
+	The shortcut '{letter}' is already in use by {command}.	Сочетание «{letter}» уже используется: {command}.
+	The smart object changed before it could be converted.	Смарт-объект изменился до преобразования.
+	The source document or its history changed. Cancel and open the history copy again.	Исходный документ или его история изменились. Отмените и откройте копию из истории ещё раз.
+	The spacebar switches to the navigation tools.	Пробел переключает на инструменты навигации.
+	The system color picker could not open, so the built-in Color Picker is shown.	Не удалось открыть системный выбор цвета, поэтому показана встроенная палитра цветов.
+	The text layer “{name}” is hidden and cannot be searched.  Skip hidden layer and continue searching?	Текстовый слой «{name}» скрыт, поиск в нём невозможен.  Пропустить скрытый слой и продолжить поиск?
+	The text layer “{name}” is locked and cannot be searched.  Skip locked layer and continue searching?	Текстовый слой «{name}» заблокирован, поиск в нём невозможен.  Пропустить заблокированный слой и продолжить поиск?
+	The text was selected but not painted: the image layer is hidden or locked, or there is more than one.	Текст выделен, но не закрашен: слой изображения скрыт или заблокирован, или таких слоёв несколько.
+	The tool preset changed. Select it again to delete it.	Набор инструментов изменился. Выберите его ещё раз, чтобы удалить.
+	The tool preset list is full. Delete some presets first.	Список наборов инструментов заполнен. Сначала удалите несколько наборов.
+	The tool presets could not be saved.	Не удалось сохранить наборы инструментов.
+	The type layer “{name}” is hidden, so its spelling cannot be checked. Skip this hidden layer and go on checking?	Текстовый слой «{name}» скрыт, поэтому проверить орфографию в нём нельзя. Пропустить этот скрытый слой и продолжить проверку?
+	The type layer “{name}” is locked, so its spelling cannot be checked. Skip this locked layer and go on checking?	Текстовый слой «{name}» заблокирован, поэтому проверить орфографию в нём нельзя. Пропустить этот заблокированный слой и продолжить проверку?
+	The value entered is not a valid number.	Введённое значение не является допустимым числом.
+	The video layer changed before it could be converted.	Видеослой изменился до преобразования.
+	The warp changed before its grid could be changed.	Деформация изменилась до того, как удалось изменить её сетку.
+	There are no measurement data points currently enabled for the {source}.	Сейчас не включена ни одна точка данных измерения для: {source}.
+	There are no options for this HDR Toning method	У этого метода тонирования HDR нет параметров
+	There is no color to sample at this point in this tile.	В этой точке этой плитки нет цвета для образца.
+	There is no history state to copy.	Нет состояния истории для копирования.
+	There is no selection to measure.	Нет выделения для измерения.
+	There were not enough variable names in the first line of the text file.	В первой строке текстового файла недостаточно имён переменных.
+	There were too many variable names in the first line of the text file.	В первой строке текстового файла слишком много имён переменных.
+	These tool shortcuts were ignored, because tools can only use A-Z: {keys}	Эти сочетания для инструментов проигнорированы, так как для инструментов можно использовать только A-Z: {keys}
+	This RAW Develop layer can't be edited in the RAW Develop window yet. Its settings can be changed through automation (layer.setAdjustment).	Этот слой «Обработка RAW» пока нельзя редактировать в окне «Обработка RAW». Его настройки можно менять через автоматизацию (layer.setAdjustment).
+	This bleed does not fit the print layout.	Этот вылет не помещается в макет печати.
+	This command is unavailable because the target layer is hidden.	Команда недоступна, так как целевой слой скрыт.
+	This command is unavailable while a Perspective Crop is pending.	Команда недоступна, пока не завершено кадрирование перспективы.
+	This custom shape can't be added to a shape layer with a path operation: choose New Layer	Эту произвольную фигуру нельзя добавить в слой-фигуру с операцией над контурами: выберите «Новый слой»
+	This file does not contain Image Processor settings.	В этом файле нет настроек обработчика изображений.
+	This filter has no settings to change.	У этого фильтра нет настроек для изменения.
+	This filter's record names no plug-in.	В записи этого фильтра не указан плагин.
+	This key is free, but an action can be given it too, and then the action runs instead of this command.	Эта клавиша свободна, но её можно назначить и операции, и тогда вместо этой команды будет выполняться операция.
+	This layer uses a font that is not installed.	В этом слое используется неустановленный шрифт.
+	This line can't be intersected with the shape layer as one piece: choose New Layer	Эту линию нельзя пересечь со слоем-фигурой как одно целое: выберите «Новый слой»
+	This operation will turn a live shape into a regular path. Continue?	Эта операция превратит живую фигуру в обычный контур. Продолжить?
+	This selection isn't available in Quick Mask mode. Leave Quick Mask first.	Это выделение недоступно в режиме быстрой маски. Сначала выйдите из быстрой маски.
+	This shape can't be created	Эту фигуру нельзя создать
+	This step plays with the remembered Content-Aware Fill settings, and their Custom sampling area isn't remembered. Fill once with Auto or Rectangular sampling in Content-Aware Fill, then play it again.	Этот шаг воспроизводится с запомненными настройками заливки с учётом содержимого, а пользовательская область выборки не запоминается. Выполните заливку с учётом содержимого один раз с выборкой «Авто» или «Прямоугольник», затем воспроизведите шаг снова.
+	This tool has no options.	У этого инструмента нет параметров.
+	This type layer uses fonts that are not installed:	В этом текстовом слое используются неустановленные шрифты:
+	Timing Sensitivity	Чувствительность к задержке
+	Tip	Кончик
+	Tip cell	Ячейка кончика кисти
+	To change a shortcut: choose the set to change, or make a copy with New Set. Click the command's shortcut, press the keys, then press Accept or Enter. OK saves the set.	Чтобы изменить сочетание клавиш, выберите набор или создайте копию кнопкой «Новый набор». Щёлкните сочетание у команды, нажмите клавиши, затем «Принять» или Enter. Кнопка «ОК» сохраняет набор.
+	To turn off menu colors, go to the Interface Preference panel and uncheck Show Menu Colors.	Чтобы отключить цвета меню, откройте настройки интерфейса и снимите флажок «Цвета пунктов меню».
+	Toggle the Clone Source panel	Показать или скрыть панель «Источник клонирования»
+	Toggle visibility of count group	Вкл/выкл видимость группы счёта
+	Tolerance for choosing related colors	Допуск при выборе близких цветов
+	Too many values were listed for data set {set}.	Для набора данных {set} указано слишком много значений.
+	Tool Panel Command	Команда панели инструментов
+	Tool Preset Name	Имя набора инструментов
+	Tool Preset Options	Параметры наборов инструментов
+	Tool Preset Picker	Выбор набора инструментов
+	Tool preset selection cleared.	Выбор набора инструментов отменён.
+	Tools in Extra Tools do not answer their shortcut keys	Инструменты в разделе «Дополнительные инструменты» не реагируют на свои клавиши
+	Top align text	Выровнять текст по верхнему краю
+	Transforming a video layer requires converting it to a smart object layer.	Для трансформирования видеослоя его нужно преобразовать в слой смарт-объекта.
+	Transparency Grid Color	Цвет сетки прозрачности
+	Transparency preview	Предпросмотр прозрачности
+	Transport	Управление воспроизведением
+	Tree can't draw on this layer because the layer is locked.	Дерево не может рисовать на этом слое: слой заблокирован.
+	Triangle tool	Инструмент «Треугольник»
+	Trim Layers	Обрезать слои
+	Trims or extends the canvas and can straighten it.	Обрезает или расширяет холст и может выровнять его.
+	Turkish	Турецкий
+	Turn on to ignore adjustment layers when healing	Включите, чтобы игнорировать корректирующие слои при восстановлении
+	Turns the view without changing the image.	Поворачивает вид, не изменяя изображение.
+	Type Option	Параметр текста
+	Type Size Presets	Наборы размеров шрифта
+	Type editor	Редактор текста
+	Type mask	Текстовая маска
+	Type transform	Трансформирование текста
+	Ukrainian	Украинский
+	Ungrouped Actions	Операции без группы
+	Unicode (UTF-16)	Юникод (UTF-16)
+	Unicode (UTF-8)	Юникод (UTF-8)
+	Unsharp Mask Layer…	Слой нерезкого маскирования…
+	Updated linked smart objects changed on disk	Обновлены связанные смарт-объекты, изменённые на диске
+	Updated the Smart Object contents	Содержимое смарт-объекта обновлено
+	Urdu	Урду
+	Use Auto-Spacing	Автоматические интервалы
+	Use Black Point Compensation	Компенсация чёрной точки
+	Use Dither (8-bit/channel images)	Дизеринг (изображения с 8 битами на канал)
+	Use Filename as Caption	Имя файла как подпись
+	Use First Column For Data Set Names	Использовать первый столбец для имён наборов данных
+	Use Legacy Channel Shortcuts	Использовать старые сочетания клавиш для каналов
+	Use Legacy Undo Shortcuts	Использовать старые сочетания клавиш отмены
+	Use Open Documents	Использовать открытые документы
+	Use Open Images	Использовать открытые изображения
+	Use Pattern	Использовать узор
+	Use PhotoCraft File Picker	Выбрать файл в PhotoCraft
+	Use Selection in Source to Calculate Colors	Вычислять цвета по выделению в источнике
+	Use Selection in Target to Calculate Adjustment	Вычислять коррекцию по выделению в целевом изображении
+	Use a folder	Использовать папку
+	Use merged data to determine areas to erase	Определять стираемые области по сведённым данным
+	Use pattern to fill the selected area and patch it	Заполнить выделенную область узором и залатать её
+	Use previous layer to create clipping mask	Использовать предыдущий слой для создания обтравочной маски
+	Use same offset for each stroke	Одно смещение для всех мазков
+	Use the brush export command with an automation workspace destination.	Используйте команду экспорта кистей с назначением в рабочей области автоматизации.
+	Use the gradient export command with an automation workspace destination.	Используйте команду экспорта градиентов с назначением в рабочей области автоматизации.
+	Use the mouse to create a new custom Frame	Мышью создайте новую произвольную рамку
+	Use the mouse to create a new elliptical Frame	Мышью создайте новую эллиптическую рамку
+	Use the mouse to create a new polygonal Frame	Мышью создайте новую многоугольную рамку
+	Use the mouse to create a new rectangular Frame	Мышью создайте новую прямоугольную рамку
+	Use the mouse to create a new triangular Frame	Мышью создайте новую треугольную рамку
+	Use transparency when blending patch	Использовать прозрачность при смешивании заплатки
+	Uses the Action's PDF settings, with spot plates	Использует настройки PDF из операции, с плашечными формами
+	Uses the Action's PDF settings, without spot plates	Использует настройки PDF из операции, без плашечных форм
+	Uses the Action's recorded PDF save settings	Использует записанные в операции настройки сохранения PDF
+	Using the current document from loaded settings.	Используется текущий документ из загруженных настроек.
+	Using the first column for data set names is not supported yet.	Использование первого столбца для имён наборов данных пока не поддерживается.
+	Variables let each data set control a layer's visibility, text or replacement pixels.	С помощью переменных каждый набор данных управляет видимостью слоя, его текстом или заменяющими пикселями.
+	Vertical Type Mask tool	Инструмент «Вертикальный текст-маска»
+	Vertical Type tool	Инструмент «Вертикальный текст»
+	Vietnamese	Вьетнамский
+	View Mask Properties	Показать свойства маски
+	View previous state	Посмотреть предыдущее состояние
+	Vignette	Виньетка
+	Vignette Removal	Удаление виньетирования
+	Visibility uses the value stored in each data set to show or hide the layer.	«Видимость» показывает или скрывает слой по значению, которое хранится в каждом наборе данных.
+	Visible Layers Only	Только видимые слои
+	Wait for the Actions library to load.	Дождитесь загрузки библиотеки операций.
+	Waiting removals	Ожидающие удаления
+	Warp guide lines	Направляющие деформации
+	Watercolor Detail	Акварельная детализация
+	Watercolor Salt	Акварель с солью
+	Watercolor Wash	Акварельная размывка
+	Watercolor Wet Edges	Акварель с мокрыми краями
+	Wax Crayon	Восковой мелок
+	Weave	Плетение
+	Web / UI Design	Дизайн веба и интерфейсов
+	Western	Западные
+	Western (ISO Latin 1)	Западная (ISO Latin 1)
+	Western (Mac OS Roman)	Западная (Mac OS Roman)
+	Wet Media Brushes	Кисти для жидких материалов
+	What should double-clicking a layer mask do?	Что должен делать двойной щелчок по маске слоя?
+	When this option is on, source files will be opened from the source folder only by open steps in the action. If there are no open steps, no files will be opened.	Когда этот параметр включён, исходные файлы из исходной папки открываются только шагами открытия в операции. Если шагов открытия нет, никакие файлы не открываются.
+	Whether to show inactive Artboard guides	Показывать ли направляющие неактивных монтажных областей
+	Which graphics card draws the window and the canvas on a computer with more than one. Applies at next launch.	Какая видеокарта отрисовывает окно и холст на компьютере с несколькими видеокартами. Применяется при следующем запуске.
+	While smoothing makes the stroke trail behind the pointer, a line joins the stroke to the pointer.	Когда из-за сглаживания мазок отстаёт от указателя, их соединяет линия.
+	White balance	Баланс белого
+	Whole Word Only	Только слово целиком
+	Width (pixels)	Ширина (пиксели)
+	Word spacing	Межсловный интервал
+	XML Files (*.xml)	XML-файлы (*.xml)
+	Yellow Filter	Жёлтый фильтр
+	You can change this choice in Tools preferences.	Этот выбор можно изменить в настройках инструментов.
+	You must choose a destination folder.	Необходимо выбрать папку назначения.
+	You must choose a source folder.	Необходимо выбрать исходную папку.
+	You must save to at least one file type.	Необходимо сохранить хотя бы в один тип файла.
+	You must specify a name for the shape.	Необходимо указать имя фигуры.
+	Zoom tool	Инструмент «Масштаб»
+	Zooms the view in or out where you click.	Увеличивает или уменьшает вид там, где вы щёлкаете.
+	[Select Image Folder]	[Выберите папку с изображениями]
+	a Type Path takes no pasted components	в текст по контуру нельзя вставить скопированные компоненты
+	a menu set named {name} already exists	набор меню с именем {name} уже существует
+	a smart object's contents are open for editing; close the contents document (save it first to keep its edits) before converting it	содержимое смарт-объекта открыто для редактирования; перед преобразованием закройте документ с содержимым (сначала сохраните его, чтобы не потерять правки)
+	art history brush	«Кисть истории искусств»
 	auto	авто
 	Auto Add/Delete	Автодобавление/удаление
 	Auto Adjust Opacity	Автоматически настраивать непрозрачность
@@ -393,6 +2052,7 @@ cameraRaw	Blending	Смешивание
 	Blending Options…	Параметры наложения…
 	Bloat	Вздутие
 cameraRaw	Blue	Синие
+	black	чёрный
 	blue	синий
 	Blue Primary	Синий основной
 	Blue Yellow	Синий–жёлтый
@@ -450,6 +2110,8 @@ fontWeight	Bold	Жирный
 	Brush Tool	Кисть
 	Brush Tool Options	Параметры кисти
 	Brush Type	Тип кисти
+	blur tool	инструмент «Размытие»
+	brush tool	«Кисть»
 	brushes	кисти
 	Build-up	Наслоение
 	Bundle Arrow-Key Nudges	Объединять сдвиги стрелками
@@ -684,6 +2346,8 @@ cameraRaw	Color Mixer	Смеситель цветов
 	Combine Shapes	Комбинировать фигуры
 	Comic Book	Комикс
 	Command	Command
+	burn tool	инструмент «Затемнитель»
+	clone stamp tool	«Штамп»
 	command or shortcut	команда или комбинация клавиш
 	Commit any current edits ({key})	Принять все текущие правки ({key})
 	Commit any current edits (⌘↩)	Применить текущие изменения (⌘↩)
@@ -865,6 +2529,7 @@ cameraRaw	Contrast	Контраст
 	Cross Process	Кросс-процесс
 	Crosswise	Перекрёстно
 	Currency	Валюта
+	couldn't read the file	не удалось прочитать файл
 	current	текущая
 	Current & Below	Текущий и ниже
 	Current & Below No Adjustments	Текущий и ниже без коррекции
@@ -1167,6 +2832,7 @@ cameraRaw	Detail	Детализация
 	Edit Type	Редактировать текст
 	Edit › Keyboard Shortcuts › Reset All to Defaults undoes an import.	Редактирование › Сочетания клавиш › «Сбросить всё к значениям по умолчанию» отменяет импорт.
 	Edit › Paste	Редактирование › Вставить
+	dodge tool	инструмент «Осветлитель»
 @id	edit.clear	Очистить
 @id	edit.purge.undo	Данные отмены
 @id	edit.stroke	Обвести…
@@ -1294,6 +2960,8 @@ cameraData	F-Stop	Диафрагма
 	Failed	Не удалось
 	Failed to open file	Не удалось открыть файл
 	Failed to save file	Не удалось сохранить файл
+	eraser	«Ластик»
+	f-Stop:	Диафрагма:
 	fallback	резерв
 	Fallback: {reason}	Резерв: {reason}
 	Faux Bold	Псевдополужирный
@@ -1529,6 +3197,7 @@ cameraRaw	Global	Общее
 	Gradient stops	Точки градиента
 	Gradient Tool	Градиент
 	Gradient-corrected interpolation: sharp and fast, with some color fringing on fine detail.	Интерполяция с коррекцией градиента: резкая и быстрая, с небольшой цветной каймой на мелких деталях.
+	gradient tool	«Градиент»
 	gradients	градиенты
 	Gradient…	Градиент…
 	Grain Amount	Величина зерна
@@ -1682,6 +3351,7 @@ cameraRaw	Hue	Тон
 	Image Balance	Баланс изображения
 	Image compositor: {processor}	Компоновщик изображения: {processor}
 	Image Compression	Сжатие изображения
+	healing brush	«Восстанавливающая кисть»
 	image file path	путь к файлу изображения
 	Image interpolation	Интерполяция изображения
 	Image Options	Параметры изображения
@@ -1869,6 +3539,9 @@ fontWeight	Italic	Курсив
 	Layer from Background…	Слой из фона…
 	Layer Knocks Out Drop Shadow	Слой выбивает тень
 	Layer Mask	Маска слоя
+	in	дюйм.
+	it is a folder, not a file; drop the files inside it instead	это папка, а не файл; перетащите сюда файлы из неё
+	it was not opened from a file	он не был открыт из файла
 	layer mask	маска слоя
 	Layer Mask Display Options…	Параметры отображения маски слоя…
 	Layer Mask Hides Effects	Маска слоя скрывает эффекты
@@ -2054,6 +3727,7 @@ cameraData	Make	Производитель
 	Malvar–He–Cutler	Malvar–He–Cutler
 	Manage submitted jobs in the system print queue	Управляйте отправленными заданиями в системной очереди печати
 	Manual	Вручную
+	magic eraser	«Волшебный ластик»
 	manual	вручную
 	Map Document	Документ карты
 	Map Layer	Слой карты
@@ -2149,6 +3823,7 @@ cameraRaw	Midtones	Средние тона
 	Mixer Brush Tool	Инструмент «Смешивающая кисть»
 cameraData	Model	Модель
 	Modern	Современный
+	milliseconds	миллисекунды
 	modified	изменён
 	Modifier Keys	Клавиши-модификаторы
 	Modify	Модифицировать
@@ -2301,6 +3976,9 @@ layerLabel	No Color	Без цвета
 	Noise Luminance	Яркостный шум
 	Noise Luminance Detail	Яркостная детализация шума
 	Noise Reduction	Шумоподавление
+	no destination document	нет документа назначения
+	no document open	нет открытого документа
+	no path components are selected	не выбраны компоненты контура
 	none	нет
 	Nonlinear History	Нелинейная история
 	Normal	Обычная
@@ -2333,6 +4011,7 @@ layerLabel	No Color	Без цвета
 	Object Selection Tool	Выделение объектов
 	Ocean Ripple	Океанские волны
 	Off	Выкл
+	not a Contact Sheet II settings file	это не файл настроек «Контактный лист II»
 	off	выключено
 	Off: the speed of the pointer sets the spacing	Выкл: скорость курсора задаёт интервалы
 	Offset…	Сдвиг…
@@ -2607,6 +4286,16 @@ document	Orientation	Ориентация
 	Previous Document	Предыдущий документ
 	Previous frame	Предыдущий кадр
 	Previous note	Предыдущая заметка
+	paint bucket	«Заливка»
+	pattern stamp	«Узорный штамп»
+	pen tool	«Перо»
+	pencil	карандаш
+	pixels	пиксели
+	pixels/cm	пикселей/см
+	pixels/inch	пикселей/дюйм
+	position and transparency are locked; its pixels can still be painted. Unlocking makes it a normal layer.	положение и прозрачность заблокированы, но на пикселях всё равно можно рисовать. Разблокировка делает его обычным слоем.
+	position and transparency are locked; the image is in the channels, so target a channel to edit it. Unlocking makes it a normal layer.	положение и прозрачность заблокированы; изображение находится в каналах, поэтому для правки выберите целевой канал. Разблокировка делает его обычным слоем.
+	position, transparency and pixels are locked. Unlocking makes it a normal layer.	положение, прозрачность и пиксели заблокированы. Разблокировка делает его обычным слоем.
 	previous reading kept; the last re-read failed: {reason}	сохранено предыдущее значение; последнее повторное чтение не удалось: {reason}
 	Prime105	Prime 105
 	Prime35	Prime 35
@@ -3015,6 +4704,7 @@ cameraRaw	Saturation	Насыщенность
 	Search settings…	Поиск настроек…
 	Search…	Найти…
 	Second Color Readout	Вторая цветовая проба
+	red eye removal tool	«Красные глаза»
 	seconds	с
 	Seed	Зерно
 	Select a preset aspect ratio or crop size	Выберите предустановленное соотношение сторон или размер кадрирования
@@ -3131,6 +4821,7 @@ cameraRaw	Shadows	Тени
 	Shell Upper	Панцирь сверху
 	Shift Edge	Сместить край
 	Shine	Блеск
+	sharpen tool	инструмент «Резкость»
 	shortcut	комбинация
 	Shortcut removed.	Комбинация клавиш удалена.
 	Show All	Показать все
@@ -3591,6 +5282,16 @@ cameraRaw	Tint	Оттенок
 	Units & Rulers	Единицы и линейки
 	Units & Rulers…	Единицы и линейки…
 	Unix	Unix
+	smudge tool	инструмент «Палец»
+	sponge tool	инструмент «Губка»
+	spot healing brush	«Точечная восстанавливающая кисть»
+	the active layer's path is locked or hidden	контур активного слоя заблокирован или скрыт
+	the document has only the Background layer	в документе есть только фоновый слой
+	the layer is locked	слой заблокирован
+	the layer is locked, so Content-Aware Fill cannot fill it	слой заблокирован, поэтому заливка с учётом содержимого не может его заполнить
+	the layer's group is locked, so Content-Aware Fill cannot add a layer to it	группа слоя заблокирована, поэтому заливка с учётом содержимого не может добавить в неё слой
+	this system has no trash	в этой системе нет корзины
+	too large	слишком большой
 	unknown	неизвестно
 	unknown type	неизвестный тип
 	Unlink	Разъединить
@@ -3760,6 +5461,8 @@ cameraRaw	Whites	Белые точки
 	X11	X11
 	XOR	XOR
 cameraRaw	Yellow	Жёлтые
+	white	белый
+	width	ширина
 	yellow	жёлтый
 	Yellow  ·  Blue	Жёлтый  ·  Синий
 	Yellows	Жёлтые тона
@@ -3777,8 +5480,15 @@ navigator	Zoom	Масштаб
 	Zoom with scroll wheel	Масштаб колесом мыши
 	Zoom with trackpad pinch	Масштаб щипком на трекпаде
 	{added}, {removed} subtracted	{added}, вычтено {removed}
+	{char} is an invalid shortcut.  You can only use A-Z for tool shortcuts.	{char}: недопустимое сочетание.  Для инструментов можно использовать только A-Z.
+	{count} stored slices past the first {max} were ignored	Пропущено сохранённых фрагментов сверх первых {max}: {count}
+	{error} and {n} more	{error} и ещё {n}
+	{file} is not a gradient library (.grd)	{file} не является библиотекой градиентов (.grd)
 	{file} is not a style library (.asl)	{file} не является библиотекой стилей (.asl)
+	{file} is not a tool preset file.	{file} не является файлом наборов инструментов.
 	{index} of {total}	{index} из {total}
+	{key} is an invalid shortcut.  Menu commands must include Ctrl and/or an F-key in their shortcuts.	{key}: недопустимое сочетание.  Сочетания для команд меню должны включать Ctrl и/или F-клавишу.
+	{key} is an invalid shortcut.  You can only use A-Z for tool shortcuts.	{key}: недопустимое сочетание.  Для инструментов можно использовать только A-Z.
 	{key} to subtract	{key} — вычесть
 	{key}-click to set the source	{key}-клик, чтобы задать источник
 	{label} is not available: {reason}	{label} недоступно: {reason}
@@ -3788,7 +5498,15 @@ navigator	Zoom	Масштаб
 	{mode} Color · {bits} bit	{mode}, {bits} бит
 	{name} (Photoshop)	{name} (Photoshop)
 	{name} ({width} × {height})	{name} ({width} × {height})
+	{name} ({w} by {h} pixels)	{name} ({w} на {h} пикселей)
+	{name} ({w} by {h} pixels, {mode} mode)	{name} ({w} на {h} пикселей, режим {mode})
+	{name} Folder	Папка {name}
 	{name} can't keep everything in this document	{name} не может сохранить все содержимое этого документа
+	{name} could not be read as an ICC profile: {error}	Не удалось прочитать {name} как ICC-профиль: {error}
+	{name} is not a device link profile.	{name} не является профилем связи устройств.
+	{name} is not an abstract profile.	{name} не является абстрактным профилем.
+	{name} moved to {group}, position {position}.	{name}: перемещено в группу {group}, позиция {position}.
+	{name} moved to {list}, position {position}.	{name}: перемещено в список {list}, позиция {position}.
 	{name} options	Параметры: {name}
 	{name} Properties	Свойства: {name}
 	{name} was changed by another app after it was opened or saved here.	Файл {name} был изменён другим приложением после того, как его открыли или сохранили здесь.
@@ -3807,21 +5525,27 @@ navigator	Zoom	Масштаб
 @plural	{n} slice|{n} slices	{n} фрагмент|{n} фрагмента|{n} фрагментов
 @plural	{n} step has no PhotoCraft equivalent yet|{n} steps have no PhotoCraft equivalent yet	{n} шаг пока не имеет эквивалента в PhotoCraft|{n} шага пока не имеют эквивалента в PhotoCraft|{n} шагов пока не имеют эквивалента в PhotoCraft
 @plural	{n} step with no Photoshop equivalent left out|{n} steps with no Photoshop equivalent left out	Пропущен {n} шаг без эквивалента в Photoshop|Пропущены {n} шага без эквивалента в Photoshop|Пропущено {n} шагов без эквивалента в Photoshop
+@plural	{n} type style loaded|{n} type styles loaded	{n} стиль текста загружен|{n} стиля текста загружены|{n} стилей текста загружено
+@plural	{n} was kept as the document has it|{n} were kept as the document has them	{n} оставлен как в документе|{n} оставлены как в документе|{n} оставлено как в документе
 	{path}: the path is not valid Unicode; rename the file and open it again.	{path}: путь не является допустимым Unicode; переименуйте файл и откройте его снова.
 	{path}: the path is not valid Unicode; save under another name.	{path}: путь не является допустимым Unicode; сохраните под другим именем.
+	{position}. {name} (Current)	{position}. {name} (текущее)
 	{set} (modified)	{set} (изменён)
 	{set} from {file} replaced the one from {earlier}	Набор {set} из {file} заменил набор из {earlier}
 	{shortcut} assigned.	{shortcut} назначено.
 	{shortcut} is already in use by {commands} and will be removed from it when you click OK.	{shortcut} уже используется командой {commands} и будет удалено из неё при нажатии «ОК».
 	{shortcut} is reserved by the system and can't be assigned.	Комбинация {shortcut} зарезервирована системой и не может быть назначена.
 	{size} (was {old})	{size} (было {old})
+@plural	{size} byte on disk|{size} bytes on disk	{size} байт на диске|{size} байта на диске|{size} байт на диске
 	{verb} {mask} {layer}	{verb} {mask} {layer}
 @plural	{warning} (+{n} more brush preset warning)|{warning} (+{n} more brush preset warnings)	{warning} (и ещё {n} предупреждение о наборах кистей)|{warning} (и ещё {n} предупреждения о наборах кистей)|{warning} (и ещё {n} предупреждений о наборах кистей)
 @plural	{what} with {n} warning|{what} with {n} warnings	{what}: {n} предупреждение|{what}: {n} предупреждения|{what}: {n} предупреждений
+@plural	{what}: {n} file failed|{what}: {n} files failed	{what}: ошибка в {n} файле|{what}: ошибка в {n} файлах|{what}: ошибка в {n} файлах
 	{w} px x {h} px ({ppi} ppi)	{w} px × {h} px ({ppi} ppi)
 	{w} {unit} x {h} {unit} ({ppi} ppi)	{w} {unit} × {h} {unit} ({ppi} ppi)
 	{zoom}%	{zoom}%
 	“{name}” already exists. Replace it?	«{name}» уже существует. Заменить?
+	“{name}” was not exported: its replacement file was not found. Export the remaining data sets?	«{name}» не экспортирован: его файл замены не найден. Экспортировать остальные наборы данных?
 	…and {n} more	…и ещё {n}
 	↑↓ navigate   {key} run   esc close	↑↓ переход   {key} выполнить   esc закрыть
 	↑↓ navigate   ↵ run   esc close	↑↓ навигация   ↵ выполнить   esc закрыть
