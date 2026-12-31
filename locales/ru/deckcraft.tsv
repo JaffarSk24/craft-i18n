@@ -247,7 +247,7 @@
 	Message	Сообщение
 	Minus	Минус
 	Missing source presentation	Исходная презентация не указана
-	Miter	Прямой
+	Miter	Острый
 	Moon	Луна
 	Move Insertion Point	Переместить точку вставки
 	Multidirectional Cycle	Разнонаправленный цикл
@@ -293,7 +293,7 @@ file type	Outline	Структура
 	Play/Pause GIF	Воспроизвести/приостановить GIF
 	Presentation	Презентация
 	Presentation Views	Режимы просмотра презентации
-	Presenter popup was blocked. Use Open presenter window to retry.	Всплывающее окно докладчика заблокировано. Чтобы повторить попытку, нажмите «Открыть окно докладчика».
+	Presenter popup was blocked. Use Open presenter window to retry.	Всплывающее окно докладчика заблокировано. Чтобы повторить попытку, нажмите «Open presenter window».
 	Presenter window is closed.	Окно докладчика закрыто.
 	Presenter window is unavailable.	Окно докладчика недоступно.
 	Presenter window update exceeds the message size limit.	Обновление окна докладчика превышает предельный размер сообщения.
@@ -382,7 +382,7 @@ file type	Outline	Структура
 	Text/Background - Light 1	Текст/фон - светлый 1
 	Text/Background - Light 2	Текст/фон - светлый 2
 	Text: {text}	Текст: {text}
-	The Replace Fonts dialog is no longer open.	Диалоговое окно «Замена шрифтов» уже закрыто.
+	The Replace Fonts dialog is no longer open.	Диалоговое окно «Заменить шрифты» уже закрыто.
 	The file path is not valid Unicode; rename the file and open it again.	Путь к файлу содержит символы вне Юникода. Переименуйте файл и откройте его снова.
 	The file picker did not return an open file	Диалог выбора файла не вернул открытый файл
 	The file was not saved	Файл не сохранён
@@ -399,7 +399,7 @@ file type	Outline	Структура
 	Trapezoid List	Список с трапециями
 	Trellis	Решётка
 	Trend	Тренд
-	Triple	Тройная
+	Triple	Тройной
 	Unlock {row}	Разблокировать {row}
 	Unsupported hyperlink action	Неподдерживаемое действие гиперссылки
 	Unsupported hyperlink target	Неподдерживаемое назначение гиперссылки
