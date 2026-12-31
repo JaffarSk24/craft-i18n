@@ -45,7 +45,7 @@
 	A group name can't be empty	Имя группы не может быть пустым
 	A group name can't contain "/"	Имя группы не может содержать «/»
 	A linked text file can't be relinked in the browser	Связь со связанным текстовым файлом нельзя восстановить в браузере
-	A lower Step traps smaller color differences. A lower Trap Color Reduction makes lighter traps.	Чем меньше «Шаг», тем меньшие различия цветов получают треппинг. Чем меньше «Уменьшение цвета треппинга», тем светлее треппинг.
+	A lower Step traps smaller color differences. A lower Trap Color Reduction makes lighter traps.	Чем меньше «Шаг», тем меньшие различия цветов получают треппинг. Чем меньше «Ослабление цвета треппинга», тем светлее треппинг.
 	A page number or name, +n for an absolute position, or a parent prefix.	Номер или имя страницы, +n для абсолютной позиции или префикс шаблона.
 	A rendering intent applies to the RGB and CMYK images only; the grayscale, bitmap and indexed images keep theirs.	Метод преобразования применяется только к изображениям RGB и CMYK; изображения в градациях серого, битовые и индексированные сохраняют свой.
 	Above	Выше
@@ -267,7 +267,7 @@
 	Capitals	Прописные
 	Caps to Small Caps	Прописные в капители
 	Caption Paragraphs	Абзацы подписи
-	Capture	Захват
+	Capture	Сохранять
 	Caret Character	Знак ^
 	Case Modifiers	Модификаторы регистра
 	Case-Insensitive Off	Без учёта регистра: выкл.
@@ -522,7 +522,7 @@
 	Diagonal Lines	Диагональные линии
 	Diagonal Lines…	Диагональные линии…
 	Diffused	Рассеянный
-	Digits:	Цифр:
+	Digits:	Цифры:
 	Dir	Напр.
 	Discard (use current working space)	Отбросить (использовать текущее рабочее пространство)
 	Discard Changes	Отменить изменения
@@ -651,8 +651,8 @@
 	Exported {count} image file(s)	Экспортировано файлов изображений: {count}
 	Exported {name} to {file}.	Экспортировано: {name} в {file}.
 	Exported {n} files	Экспортировано файлов: {n}
-	Extra Large	Очень крупные
-	Extra Small	Очень мелкие
+	Extra Large	Очень большой
+	Extra Small	Очень малый
 	Extract Color Theme	Извлечь цветовую тему
 	Fancy	Причудливый
 	Favorite	Избранное
@@ -844,7 +844,7 @@
 	Insert Columns	Вставить столбцы
 	Insert Field	Вставить поле
 	Insert Rows	Вставить строки
-	Inset	Внутрь
+	Inset	Отступ внутрь
 	Inset Spacing	Внутренние отступы
 	Inside Gutter:	Внутренний межколонник:
 	Inside:	Внутри:
@@ -871,7 +871,7 @@
 	Join Path	Соединить контур
 	Join Style shapes the corners of a trap, End Style the point where three traps meet.	Стиль соединения задаёт форму углов треппинга, стиль окончания задаёт точку схождения трёх треппингов.
 	Join Style:	Стиль соединения:
-	Jumbo	Огромные
+	Jumbo	Огромный
 	Justification Alternates	Варианты для выключки
 	Justification…	Выключка…
 	Justify All	По ширине, все строки
@@ -894,8 +894,8 @@
 	Kerning/Tracking Step	Шаг кернинга/трекинга
 	Kerning/Tracking:	Кернинг/трекинг:
 	Key Object	Ключевой объект
-	Kinsoku Set:	Набор kinsoku:
-	Kinsoku Type:	Тип kinsoku:
+	Kinsoku Set:	Набор кинсоку:
+	Kinsoku Type:	Тип кинсоку:
 	Knockout Group	Группа выбивания
 	Korean Kinsoku	Корейское кинсоку
 	Label:	Метка:
@@ -1012,7 +1012,7 @@
 	Mobile 390 × 844	Мобильный 390 × 844
 	Modifiers	Модификаторы
 	Modify Trap Preset Options	Изменение параметров набора треппинга
-	Mojikumi Set:	Набор mojikumi:
+	Mojikumi Set:	Набор модзикуми:
 	Monospaced	Моноширинный
 	Most Recent Folder	Последняя использованная папка
 	Move Element	Переместить элемент
@@ -1202,7 +1202,7 @@
 	Pages on Top	Страницы сверху
 	Pages redistributed: {n} spreads changed.	Страницы перераспределены, изменено разворотов: {n}.
 	Panel Layout	Макет панели
-	Panel Locations	Расположение панели
+	Panel Locations	Расположение панелей
 	Panel Options	Параметры панели
 	Paper Size:	Формат бумаги:
 	Paper unknown	Бумага неизвестна
@@ -1323,7 +1323,7 @@
 	Profile: {name}	Профиль: {name}
 	Profile: {name}; the document's profile {own} can't be read	Профиль: {name}; профиль документа {own} не читается
 	Proof of the plates	Цветопроба форм
-	Proportional	Пропорциональные
+	Proportional	Пропорционально
 	Proportional Metrics	Пропорциональные метрики
 	Proxy	Прокси
 	Punjabi	Панджаби
@@ -1347,7 +1347,7 @@
 	Redefine Document Style	Переопределить стиль документа
 	Redefine Paragraph Style	Переопределить стиль абзаца
 	Redefined {name}	Стиль {name} переопределён
-	Reference Point	Опорная точка
+	Reference Point	Точка отсчёта
 	Reflowable EPUB	EPUB с переформатируемым макетом
 	Refresh Table of Contents	Обновить оглавление
 	Refresh Table of Contents needs an Entire Book table of contents: generate one in a Book document first.	Для обновления оглавления нужно оглавление всей книги: сначала создайте его в документе книги.
@@ -1478,7 +1478,7 @@
 	Ruby Overhang:	Свисание руби:
 	Ruby Placement and Spacing	Размещение и интервалы руби
 	Ruby Type:	Тип руби:
-	Rule:	Линейка:
+	Rule:	Линия:
 	Ruler Zero Point	Нулевая точка линеек
 	Ruler guides are locked. Turn off View > Lock Guides to select or move them.	Направляющие заблокированы. Чтобы выделять и перемещать их, отключите «Просмотр» > «Заблокировать направляющие».
 	Run {row}	Выполнить {row}
@@ -1558,7 +1558,7 @@
 	Sequence:	Последовательность:
 	Serif	С засечками
 	Sesame Dot	Точка «кунжут»
-	Set Anchor	Задать привязку
+	Set Anchor	Изменить опорную точку
 	Set Attribute	Задать атрибут
 	Set Composite Font	Задать составной шрифт
 	Set Font Size Limits	Задать пределы размера шрифта
@@ -1610,10 +1610,10 @@
 	Single-Line On	Однострочный режим: вкл.
 	Size {n}	Размер {n}
 	Skip	Пропустить
-	Skip First	Пропустить первый
+	Skip First	Пропустить в начале
 	Skip First Columns	Пропустить первые столбцы
 	Skip First Rows	Пропустить первые строки
-	Skip Last	Пропустить последний
+	Skip Last	Пропустить в конце
 	Skip Last Columns	Пропустить последние столбцы
 	Skip Last Rows	Пропустить последние строки
 	Skip Loaded Image	Пропустить загруженное изображение
@@ -1676,7 +1676,7 @@ paragraphLayout	Split Column	Разделить колонку
 	Start Opacity:	Начальная непрозрачность:
 	Start Page Numbering at:	Начинать нумерацию страниц с:
 	Start Paragraph:	Начинать абзац:
-	Start Row	Начальная строка
+	Start Row	Начинать строку
 	Start Section	Начать раздел
 	State	Состояние
 	Step:	Шаг:
