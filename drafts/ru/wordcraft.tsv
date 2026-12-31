@@ -102,3 +102,126 @@
 	{n} pt and above
 	{status} (not compared: {items})
 @plural	…and {n} more|…and {n} more
+	Couldn't copy the picture: {e}
+	No file dialog can open: {cause}
+	An export is still in progress. Try again when it finishes.
+	Applies to new and opened documents. Saved document zoom takes priority unless you override it.
+	Built-in language data: {languages}
+	Choose a paper size from the selected printer.
+	Comment on: {text}
+	Copied the document path
+	Copy path
+	Could not open printer properties: {error}
+	Couldn't copy the document path.
+	Default document zoom:
+	Defaults were kept. Choose a date format to save new defaults.
+	Edit Chart Title
+	Edit Title…
+	File not found
+	Glow opacity
+	Glow size
+	Invalid date format. Default was not changed.
+	Only you can change these settings: a click or key an automation client sends doesn't count.
+	Opening embedded files isn't available on this system yet. Save a copy instead.
+	Override zoom saved in documents
+	Printer Properties…
+	Shadow angle
+	Shadow blur
+	Shadow distance
+	Shadow opacity
+	Skip blank paragraphs
+	Sort Paragraphs
+	Text Width
+	The document is no longer on the recent list.
+	The driver did not return settings for the selected printer.
+	The selection changed while this dialog was open. Cancel, select the paragraphs and sort again.
+	The selection changed while this dialog was open. Cancel, then choose Edit Title again.
+	Update ready. Choose Restart to Update on the status bar.
+	Use document zoom
+	Alphabetic Presentation Forms
+	Block Elements
+	Booklet (left binding)
+	Booklet (right binding)
+	Box Drawing
+	Braille Patterns
+	CJK Symbols and Punctuation
+	CJK Unified Ideographs
+	Combining Diacritical Marks
+	Comments from the document properties
+	Complex-script bold
+	Complex-script font
+	Complex-script italic
+	Complex-script size
+	Currency Symbols
+	Cyrillic
+	Dash
+	Dash Dot
+	Devanagari
+	Dingbats
+	East Asian font
+	Emoji and Pictographs
+	Enclosed Alphanumerics
+	First capital
+	First, Second, Third, …
+	Flat
+	Flat OpenDocument Text
+	General Punctuation
+	Geometric Shapes
+	Greek Extended
+	Greek and Coptic
+	Halfwidth and Fullwidth Forms
+	Hangul Jamo
+	Hangul Syllables
+	Highlight Colors
+	Hiragana
+	How many characters the document holds
+	How many times the document has been saved
+	IPA Extensions
+	Katakana
+	Keywords from the document properties
+	Latin Extended Additional
+	Latin Extended-A
+	Latin Extended-B
+	Latin-1 Supplement
+	Letterlike Symbols
+	Long Dash
+	Long Dash Dot
+	Long Dash Dot Dot
+	Lowercase
+	Mathematical Alphanumeric Symbols
+	Mathematical Operators
+	Miscellaneous Symbols
+	Miscellaneous Technical
+	Number Forms
+	One, Two, Three, …
+	OpenDocument Text
+	OpenDocument Text Template
+	PNG Image
+	Personal templates
+	Phonetic Extensions
+	Plain Text
+	Private Use Area
+	Rich Text Format
+	Round
+	Round Dot
+	Solid
+	Spacing Modifier Letters
+	Specials
+	Square Dot
+	Subject from the document properties
+	Superscripts and Subscripts
+	Supplemental Arrows
+	Supplemental Mathematical Operators
+	System Dash
+	System Dash Dot
+	System Dash Dot Dot
+	Title case
+	Updates for WordCraft Nightly are managed by ArtCraft Launcher. Open ArtCraft Launcher to update it.
+	Uppercase
+	Web Page
+	Who last saved the document
+	Word Document
+	Word Macro-Enabled Document
+	Word Macro-Enabled Template
+	Word Template
+	WordCraft document
