@@ -248,6 +248,8 @@
 	No tagged figures were found in the first {n} tags. This document has more tags than PdfCraft reads, so later figures are not listed.	Среди первых тегов ({n}) размеченных фигур не найдено. В этом документе тегов больше, чем читает PdfCraft, поэтому последующие фигуры не показаны.
 	Nothing was numbered: {reason}	Ничего не пронумеровано: {reason}
 	Numbered copies are written; the original files are not changed.	Создаются пронумерованные копии; исходные файлы не изменяются.
+	OCR dictionary exceeds 4 MiB	размер словаря превышает 4 МиБ
+	OCR dictionary exceeds 65536 words	в словаре больше 65536 слов
 	OCR dictionary: {why}	Словарь OCR: {why}
 	OCR options	Параметры OCR
 	Only text fields and check boxes with one export value can be copied into a grid	В сетку можно скопировать только текстовые поля и флажки с одним значением экспорта
@@ -1417,6 +1419,7 @@ key	Delete	Delete
 	couldn't number {name}: {e}	не удалось пронумеровать {name}: {e}
 	couldn't open {name}: {e}	не удалось открыть {name}: {e}
 	couldn't read {name}: {e}	не удалось прочитать {name}: {e}
+	dictionary words must be nonempty single lines of at most 1024 bytes	слово словаря должно быть непустой строкой без переносов длиной не более 1024 байт
 	document security store	хранилище безопасности документа
 	document structure	структура документа
 	Document structure provides a logical reading order	Структура документа обеспечивает логический порядок чтения
@@ -1993,6 +1996,7 @@ certificate	Intended usage	Назначение
 	Inverted text	Инвертированный текст
 	Invisible Rectangle	Невидимый прямоугольник
 	Irregular tables confuse cell navigation. Give every row the same number of cells (counting spans).	Нерегулярные таблицы запутывают навигацию по ячейкам. Дайте каждой строке одинаковое число ячеек (с учётом диапазонов).
+	invalid OCR dictionary language	недопустимый язык словаря OCR
 	is available	доступно
 	is not available yet	пока недоступно
 	Issued by	Выдан
@@ -2433,6 +2437,7 @@ scroll speed	Normal	Обычная
 	Not allowed	Не разрешено
 	Not checked	Не проверено
 	Not confirmed by the printer	Не подтверждено принтером
+	normalized dictionary words must be at most 1024 bytes	слово словаря после приведения к нижнему регистру должно занимать не более 1024 байт
 	not editable text	нередактируемый текст
 	Not evaluated: {list}	Не проверено: {list}
 	not in a Table, THead, TBody or TFoot	не внутри Table, THead, TBody или TFoot

@@ -436,3 +436,8 @@ animation effects	Reduced
 	Type a document open password.
 	Type a permissions password.
 	Unembed fonts a reader can substitute
+	OCR dictionary exceeds 4 MiB
+	OCR dictionary exceeds 65536 words
+	dictionary words must be nonempty single lines of at most 1024 bytes
+	invalid OCR dictionary language
+	normalized dictionary words must be at most 1024 bytes
