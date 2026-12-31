@@ -24,6 +24,7 @@
 	+ New Slide	+ Создать слайд
 	+ Row	+ Строка
 	+ Series	+ Ряд
+	1 Spoke	1 спица
 	1 picture	1 рисунок
 	1 picture with title	1 рисунок с заголовком
 	1 slide per page	1 слайд на странице
@@ -44,6 +45,168 @@
 	6 slides per page	6 слайдов на странице
 	8 Point Star	8-конечная звезда
 	9 slides per page	9 слайдов на странице
+	A save of this presentation is still waiting	Сохранение этой презентации ещё не завершено
+	Accessibility issues	Проблемы доступности
+	Add Font	Добавить шрифт
+	Advanced Animation	Расширенная анимация
+	Alert	Оповещение
+	Align or Distribute	Выровнять или распределить
+	Animation Gallery	Галерея анимаций
+	Animations on Slide	Анимации на слайде
+	Arrow down	Стрелка вниз
+	Arrow left	Стрелка влево
+	Arrow right	Стрелка вправо
+	Arrow up	Стрелка вверх
+	Attachment	Вложение
+	AutoCorrect Options	Параметры автозамены
+	Award	Награда
+	Bar chart	Линейчатая диаграмма
+	Before you share it, check the presentation for things people with disabilities might find hard to read.	Прежде чем делиться презентацией, проверьте, нет ли в ней того, что людям с инвалидностью может быть трудно прочитать.
+	Bell	Колокольчик
+	Bolt	Молния
+	Bookmark	Закладка
+	Bottom shadow	Тень снизу
+	Briefcase	Портфель
+	Building	Здание
+	Calendar	Календарь
+	Categories	Категории
+	Centered shadow	Тень по центру
+	Chart Layouts	Макеты диаграммы
+	Charts	Диаграммы
+	Check	Галочка
+	Check circle	Галочка в круге
+	Chevron	Шеврон
+	Clapperboard	Хлопушка
+	Cloud	Облако
+	Color At	Цвет в точке
+	Column chart	Гистограмма
+	Commit Composition	Подтвердить ввод
+	Communication	Общение
+	Compass	Компас
+	Connection Sites	Точки соединения
+	Couldn't save {name}: {error}	Не удалось сохранить {name}: {error}
+	Create Graphic	Создание схемы
+	Credits	Авторы
+	Customize	Настройка
+	Decorative Text Styles	Декоративные стили текста
+	Designer	Дизайнер
+	Discard Recovered Presentations	Удалить восстановленные презентации
+	Draw Borders	Рисование границ
+	Edit Master	Изменение образца
+	Every slide as its own compressed picture	Каждый слайд как отдельный сжатый рисунок
+	Every slide as its own picture	Каждый слайд как отдельный рисунок
+	Flag	Флаг
+	Fonts in Presentation	Шрифты в презентации
+	Formatting State	Состояние форматирования
+	Freeform: Scribble	Полилиния: рисованная кривая
+	Freeform: Shape	Полилиния: фигура
+	From Bottom-Right	Снизу справа
+	From Top-Left	Сверху слева
+	From Top-Right	Сверху справа
+	Get Text	Получить текст
+	Globe	Глобус
+	Go to Slide	Перейти к слайду
+	Header	Верхний колонтитул
+	Horizontal In	Горизонтально внутрь
+	Horizontal Out	Горизонтально наружу
+	Hourglass	Песочные часы
+	Icon Gallery	Галерея значков
+	Illustrations	Иллюстрации
+	Inner shadow	Внутренняя тень
+	Insert Shapes	Вставка фигур
+	Inserted {n} slide	Вставлен {n} слайд
+	Inserted {n} slides	Вставлено слайдов: {n}
+	Inspect Shape	Сведения о фигуре
+	Inspect Slide	Сведения о слайде
+	Inspect Slide Actions	Сведения о действиях слайда
+	Isosceles Triangle	Равнобедренный треугольник
+	JPEG Pictures, all slides (*.jpg)	Рисунки JPEG, все слайды (*.jpg)
+	Key	Ключ
+	Left Down	Влево вниз
+	Left Up	Влево вверх
+	Legal (8.5 × 14 in)	Legal (8,5 × 14 дюймов)
+	Letter (8.5 × 11 in)	Letter (8,5 × 11 дюймов)
+	List Commands	Список команд
+	List Documents	Список документов
+	List Slides to Reuse	Список слайдов для повторного использования
+	Look up	Найти
+	Mail	Почта
+	Marks	Метки
+	Master Layout	Макет образца
+	Master Views	Режимы образцов
+	Media Info	Сведения о медиафайле
+	Megaphone	Мегафон
+	Mention	Упоминание
+	Message	Сообщение
+	Minus	Минус
+	Moon	Луна
+	Move Insertion Point	Переместить точку вставки
+	Music	Музыка
+	Next Comment	Следующий комментарий
+	Next Window	Следующее окно
+	No shadow	Без тени
+	No sound: {err}	Нет звука: {err}
+	Open Data	Открыть данные
+	Open Recovered Presentations	Открыть восстановленные презентации
+	Outer shadow	Внешняя тень
+	PNG Pictures, all slides (*.png)	Рисунки PNG, все слайды (*.png)
+	Pasted image.png	Вставленное изображение.png
+	People	Люди
+	Perspective shadow	Тень с перспективой
+	Phone	Телефон
+	Picture Style Gallery	Галерея стилей рисунка
+	Pie chart	Круговая диаграмма
+	Pin	Метка на карте
+	Placeholders	Заполнители
+	Places	Места
+	Play/Pause	Воспроизвести/приостановить
+	Play/Pause GIF	Воспроизвести/приостановить GIF
+	Presentation	Презентация
+	Previous Comment	Предыдущий комментарий
+	Proofing	Правописание
+	Recolor Gallery	Галерея перекрашивания
+	Recovered Presentations	Восстановленные презентации
+	Reject Revision	Отклонить исправление
+	Render Slide	Отрисовать слайд
+	Right Down	Вправо вниз
+	Right Up	Вправо вверх
+	Rotate or Flip	Повернуть или отразить
+	Rows & Columns	Строки и столбцы
+	Save AutoRecover Information	Сохранить данные автовосстановления
+	Save to Data	Сохранить в данные
+	Seek	Перейти к моменту
+	Select All Text	Выделить весь текст
+	Select Cells	Выбрать ячейки
+	Select Paragraph	Выделить абзац
+	Select Slide Range	Выбрать диапазон слайдов
+	Select Slides	Выбрать слайды
+	Select Text	Выделить текст
+	Select Word	Выделить слово
+	Set Guides	Задать направляющие
+	Set Up	Настройка
+	Shape Gallery	Галерея фигур
+	Shape {}	Фигура {}
+	Slide {}	Слайд {}
+	Slides From	Слайды из
+	Spelling Dictionary	Орфографический словарь
+	Start Slide Show	Начать показ слайдов
+	Starter Templates	Начальные шаблоны
+	Stop Editing Text	Завершить правку текста
+	Sun	Солнце
+	Table Layout	Макет таблицы
+	Tags	Теги
+	Text: {text}	Текст: {text}
+	The people and models who built DeckCraft.	Люди и модели, создавшие DeckCraft.
+	Theme Gallery	Галерея тем
+	There are no slides to export	Нет слайдов для экспорта
+	Thumbs up	Большой палец вверх
+	Transition Gallery	Галерея переходов
+	Transition to This Slide	Переход к этому слайду
+	Trend	Тренд
+	Users	Пользователи
+	Variant Gallery	Галерея вариантов
+	Vertical Out	Вертикально наружу
+	Video Format	Формат видео
 	[No Sound]	[Нет звука]
 	[Stop Previous Sound]	[Остановить предыдущий звук]
 	a dictionaries folder	папка словарей
@@ -1257,6 +1420,7 @@
 	{label} value	Значение: {label}
 	{name} options	{name}: параметры
 @plural	{n} presentation|{n} presentations	{n} презентация|{n} презентации|{n} презентаций
+	{r} pt glow	Свечение {r} пт
 	“{name}”	«{name}»
 	■ Stop	■ Стоп
 	▶ Play All	▶ Воспроизвести все

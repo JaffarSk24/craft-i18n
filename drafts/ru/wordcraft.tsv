@@ -1,3 +1,104 @@
+# Draft rows in locales/ru/wordcraft.tsv. Not read by the apps.
 	Last Modified
 @plural	{n} h ago|{n} h ago
 @plural	{n} min ago|{n} min ago
+	AI apps on this computer connect through `wordcraft-cli mcp` given WordCraft's agent folders as its roots (Documents/ArtCraft/Agents/WordCraft, unless WordCraft's settings file names others), and open and save files only there.
+	Adjust right indent for document grid
+	Adjust spaces when pasting after punctuation
+	Agents can't open or save files: there is no agent folder. Choose one below.
+	Agents can't open or save files: {error}
+	Automatic space after
+	Automatic space before
+	Booklets: duplex on the short edge. Blank pages are added at the end.
+	Break Latin words at line end
+	Character border
+	Check your browser for the font download page.
+	Choose an app to open the file with.
+	Circle above
+	Comma above
+	Complex script
+	Complex-script language
+	Compress punctuation at line start
+	Contextual
+	Could not save the preferences: {error}
+	Couldn't make a copy to open: {error}
+	Couldn't show the app chooser ({error}). Use Save As instead.
+	Discretionary
+	Don't check spelling or grammar
+	Dot above
+	Dot below
+	Downloading {name}
+	East Asian language
+	East Asian theme font
+	East Asian typography
+	Embedded file
+	Emphasis mark
+	Equation options
+	Expand Selection
+	Export copy
+	Export radio choices
+	First line (characters)
+	Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you.
+	Hanging punctuation
+	Hidden in web view
+	Highlighter off
+	Highlighter off: {error}
+	Historical
+	Its licence limits who may use it: read the terms first.
+	Kerning for fonts
+	Kinsoku line breaking
+	Left indent (characters)
+	Let AI agents use this window
+	Ligatures
+	Linked style
+	List item level
+	Not installed — shown as
+	On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied.
+	Open With shows your system's list of apps to choose from. Save As saves a copy.
+	Open With…
+	Opening embedded files isn't available on this system yet. You can save a copy.
+	Or install it for every app: copy the font files to the .local/share/fonts folder in your home folder, then restart WordCraft.
+	Or install it for every app: double-click each font file and choose Install in Font Book, then restart WordCraft.
+	Or install it for every app: select the font files, right-click and choose Install, then restart WordCraft.
+	Picture right-click menu
+	Radio choice
+	Radio choices will become locked labels in the Word copy.
+	Reclaim
+	Reclaim temporary save backups
+	Reclaim temporary save backups?
+	Refreshes generated caption lists for Figures, Tables, and Equations, plus the Bibliography, Index, and Table of Authorities. Heading-based Tables of Contents are updated separately.
+	Right indent (characters)
+	Right-to-left text
+	Save Embedded File As
+	Save as ODT to keep the radio groups editable.
+	Saved {path}
+	Snap to grid
+	Space after (lines)
+	Space before (lines)
+	Space between East Asian and Latin text
+	Space between East Asian text and numbers
+	Symbol font
+	Text alignment
+	Text effects
+	That is an open document. Choose another name for the embedded file.
+	The document changed. Choose Export again to confirm the current document.
+	The picture on the clipboard couldn't be read: {error}
+	The selection changed before the embedded file could be saved. Select the object and try again.
+	This kind of file can only be saved, not opened from the document.
+	This link is not a valid web or email address
+	This object holds {name}.
+	Update Generated Lists
+	Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it.
+	no name on the session bus
+	select an embedded object first
+	the app chooser reported an error
+	the app chooser's service stopped
+	the first section has no section before it to link to
+	the portal closed without answering
+	{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched.
+	{name} (embedded)
+	{n} characters
+@plural	{n} font not installed|{n} fonts not installed
+	{n} pt and above
+	{status} (not compared: {items})
+@plural	…and {n} more|…and {n} more

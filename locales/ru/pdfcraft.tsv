@@ -53,13 +53,284 @@
 	; {n} pages skipped	; пропущено страниц: {n}
 	? of {n}	? из {n}
 	@{login}: {prs} PRs, {commits} commits, +{added} / −{deleted} lines (Δ {delta}), +{bin_added} / −{bin_deleted} binary assets, {first} – {last}	@{login}: PR: {prs}, коммитов: {commits}, строк: +{added} / −{deleted} (Δ {delta}), двоичных ресурсов: +{bin_added} / −{bin_deleted}, с {first} по {last}
+	A CMap maps a character code to a CID above 65535	CMap сопоставляет коду символа CID больше 65535
+	A document script couldn't run: {detail}	Не удалось выполнить скрипт документа: {detail}
+	A graphics state has a halftone phase (HTP)	В графическом состоянии задана фаза полутонового растра (HTP)
+	A graphics state has a rendering intent that isn't a name	В графическом состоянии метод рендеринга не является именем
+	A graphics state has a transfer function (TR)	В графическом состоянии задана передаточная функция (TR)
+	A graphics state has a transfer function (TR2) other than Default	В графическом состоянии задана передаточная функция (TR2), отличная от Default
+	A graphics state has the rendering intent {}, which isn't a standard one	В графическом состоянии задан метод рендеринга {}, который не является стандартным
+	A graphics state uses the blend mode {}, which ISO 32000-1 doesn't define	В графическом состоянии используется режим наложения {}, не определённый в ISO 32000-1
+	A halftone has a HalftoneName	В полутоновом растре задан HalftoneName
+	A halftone has a transfer function, which only a non-primary colorant's halftone may have	В полутоновом растре задана передаточная функция, а она допустима только в растре неосновного красителя
+	A halftone has type {}: only types 1 and 5 are allowed	Полутоновый растр имеет тип {}: допускаются только типы 1 и 5
+	A halftone's HalftoneType is missing or isn't an integer	HalftoneType полутонового растра отсутствует или не является целым числом
+	A name is longer than 127 bytes	Имя длиннее 127 байт
+	A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸	Вещественное число вне диапазона ±3,403 × 10³⁸ или не равно нулю, но находится в пределах ±1,175 × 10⁻³⁸
+	A run numbers at most {n} files.	За один запуск можно пронумеровать не больше файлов, чем {n}.
+	A script edited here can be at most 256 KiB long; that change wasn't made.	Скрипт, редактируемый здесь, не может быть длиннее 256 КиБ; это изменение не внесено.
+	A string is longer than 32767 bytes	Строка длиннее 32767 байт
+	AI	ИИ
+	Accept or reject the OCR review of the other document before running OCR here	Примите или отклоните результаты проверки OCR в другом документе, прежде чем запускать OCR здесь
+	Accessibility results	Результаты проверки доступности
+	Action	Действие
+	Action name	Имя действия
+	Add 3D model	Добавить 3D-модель
+	Add Bates Numbering to Files	Добавление нумерации Бейтса в файлы
+	Add Bates numbering to files…	Добавить нумерацию Бейтса в файлы…
+	Add tab to group	Добавить вкладку в группу
+	Add tab to new group	Добавить вкладку в новую группу
+	Added text frame	Добавленный текстовый блок
+	An integer is outside the 32-bit range	Целое число вне 32-битного диапазона
+	Answer	Ответ
+	Are you Sure you want to delete these {n} pages?	Вы уверены, что хотите удалить эти страницы ({n})?
+	Are you Sure you want to delete this page?	Вы уверены, что хотите удалить эту страницу?
+	Beside each original	Рядом с каждым оригиналом
+	Bold is determined by the selected document font	Полужирное начертание определяется выбранным шрифтом документа
+	Bookmark	Закладка
+	Bottom margin	Нижнее поле
+	Box edge marks: bleed has one tick, trim has two, and art has three.	Метки на краях рамок: у выпуска за обрез одна засечка, у обрезки две, у иллюстрации три.
+	By name at time, date	Имя, время, дата
+	Calculation	Вычисление
+	Calculation order links	Связи порядка вычислений
+	Calendar	Календарь
+	Camera image	Снимок с камеры
+	Cancel re-read	Отменить повторное распознавание
+	Card size	Размер карточек
+	Certificate chain	Цепочка сертификатов
+	Certificate details	Сведения о сертификате
+	Change marked text	Изменить помеченный текст
+	Check for updates when PdfCraft starts	Проверять обновления при запуске PdfCraft
+	Checking Options ({on} of {all} in all categories)	Параметры проверки ({on} из {all} по всем категориям)
+	Choices	Варианты
+	Choose a folder for the numbered copies	Выберите папку для пронумерованных копий
+	Choose a photo	Выбрать фото
+	Choose where the number goes.	Выберите, где разместить номер.
+	Cleaning up scans	Очистка сканов
+	Close group	Закрыть группу
+	Code set	Набор кодов
+	Columns and rows must each be 1 to 99.	Количество столбцов и строк должно быть от 1 до 99.
+	Comb characters:	Число ячеек:
+	Comment under the pointer	Комментарий под указателем
+	Comments of this kind have no tool to set defaults for	Для комментариев этого типа нет инструмента, которому можно задать значения по умолчанию
+	Copies beside the originals need a name ending, so they don't replace them.	Копиям рядом с оригиналами нужно окончание имени, чтобы они не заменили оригиналы.
+	Copy field into grid	Копировать поле в сетку
+	Copy into Grid	Копирование в сетку
+	Copy into Grid…	Копировать в сетку…
+	Copy name ending	Окончание имени копии
+	Corrected text	Исправленный текст
+	Create PDF from Images	Создание PDF из изображений
+	Creep:	Сдвиг к сгибу:
+	Custom calculation script:	Пользовательский скрипт вычисления:
+	Custom properties	Пользовательские свойства
+	Custom stamp	Свой штамп
+	Custom stamps	Свои штампы
+	Custom text	Свой текст
+	Custom zoom (%)	Свой масштаб (%)
+	Delete page?	Удалить страницу?
+	Detecting paper…	Определение бумаги…
+	Differences	Различия
+	Digital IDs	Цифровые идентификаторы
+	Discard embedded search index	Удалить встроенный поисковый индекс
+	Discard external cross-references	Удалить внешние перекрёстные ссылки
+	Document view	Просмотр документа
+	Downloaded measurements.	Измерения скачаны.
+	Drop to add the files	Отпустите, чтобы добавить файлы
+	Drop to open the files	Отпустите, чтобы открыть файлы
+	Duplicate tab	Дублировать вкладку
+	Edit attachment description	Изменить описание вложения
+	Edit description	Изменить описание
+	Edit toolbar	Редактировать панель инструментов
+	Enter valid page numbers	Введите допустимые номера страниц
+	Esc leaves full screen	Esc закрывает полноэкранный режим
+	Exporting	Экспорт
+	Figure	Фигура
+	Files, numbered in this order	Файлы, нумеруются в этом порядке
+	Form mode	Режим формы
+	From page	Со страницы
+	Full screen fills the screen with one page at a time	В полноэкранном режиме на весь экран показывается по одной странице
+	Full screen mode with menu bar	Полноэкранный режим со строкой меню
+	Group name	Имя группы
+	Header and footer text	Текст колонтитулов
+	Held for a capture	Удерживается для снимка
+	Highlight Style	Стиль выделения
+	Horizontal offset from centre	Смещение от центра по горизонтали
+	Image optimization	Оптимизация изображений
+	Import bookmarks	Импортировать закладки
+	In a bar at the top	На панели вверху
+	In a folder I choose	В выбранной мной папке
+	In the rail	На боковой полосе
+	Inherit Zoom	Наследовать масштаб
+	Italic is determined by the selected document font	Курсивное начертание определяется выбранным шрифтом документа
+	Its certificate chains to {} in the trust list “{}”.	Цепочка его сертификатов ведёт к {} в списке доверия «{}».
+	Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}.	Не удалось сохранить идентификацию {standard}, поэтому файл больше не заявляет о соответствии {standard}.
+	Its {standard} identification was written back on its own.	Идентификация {standard} записана обратно отдельно.
+	Larger Thumbnails	Увеличить миниатюры
+	Left margin	Левое поле
+	Limit characters:	Предел символов:
+	Line Style	Стиль линии
+	Line Thickness	Толщина линии
+	Line ending {n}	Окончание линии {n}
+	Link Type	Тип ссылки
+	Mark the selected text instead	Пометить вместо этого выделенный текст
+	Marked content	Помеченное содержимое
+	Measure diameter	Измерить диаметр
+	Measure radius	Измерить радиус
+	Measuring…	Измерение…
+	Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}	В потоке метаданных {object} пространство имён {namespace} записано с префиксом {written}, а не {prefix}
+	Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}	В потоке метаданных {object} пространство имён {namespace} записано без префикса, а не с префиксом {prefix}
+	Modes	Режимы
+	Move to another group	Переместить в другую группу
+	Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed.	Сдвигает страницы каждого листа к сгибу на эту величину больше, чем у листа снаружи, чтобы поля совпали, когда брошюра сложена и обрезана.
+	My stamps	Мои штампы
+	New group	Новая группа
+	New tab in group	Новая вкладка в группе
+	No free file name for {name}	Нет свободного имени файла для {name}
+	Nothing was numbered: {reason}	Ничего не пронумеровано: {reason}
+	Numbered copies are written; the original files are not changed.	Создаются пронумерованные копии; исходные файлы не изменяются.
+	OCR options	Параметры OCR
+	Only text fields and check boxes with one export value can be copied into a grid	В сетку можно скопировать только текстовые поля и флажки с одним значением экспорта
+	Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links.	Открываются только веб-адреса (http, https) и адреса эл. почты, и PdfCraft сначала спрашивает, как и для других ссылок.
+	Open web and email addresses written in the page text	Открывать веб-адреса и адреса эл. почты, записанные в тексте страницы
+	Operation:	Операция:
+	Optimizing	Оптимизация
+	Optimizing… reading page {d} of {t}	Оптимизация… чтение страницы {d} из {t}
+	Optimizing… reading the pages	Оптимизация… чтение страниц
+	Original: {n} pages. Replacement: pages {a} to {b} of {m}.	Оригинал, страниц: {n}. Замена: страницы с {a} по {b} из {m}.
+	Overlay text source	Источник текста поверх
+	PDF/A and PDF/UA	PDF/A и PDF/UA
+	PDF/A problems	Проблемы PDF/A
+	Page Setup…	Параметры страницы…
+	Page actions	Действия со страницами
+	Page content	Содержимое страницы
+	Page length	Длина на странице
+	Page navigation controls	Элементы навигации по страницам
+	Page navigation controls moved to the rail	Элементы навигации по страницам перенесены на боковую полосу
+	Page navigation controls moved to the top bar	Элементы навигации по страницам перенесены на верхнюю панель
+	Page number format	Формат номера страницы
+	Page setup dialog is not available on this system.	Диалог параметров страницы недоступен в этой системе.
+	Page text	Текст страницы
+	Page {pages}	Страница {pages}
+	Page {page}: {reading} {label}	Страница {page}: {reading} {label}
+	Page {page}: {reason}	Страница {page}: {reason}
+	Page {page}: {what}.	Страница {page}: {what}.
+	Page {} has a boundary smaller than 3 or larger than 14400 units	Страница {}: одна из границ меньше 3 или больше 14400 единиц
+	Page {} has transparency but no device-independent blending colour space or PDF/A output intent	Страница {}: есть прозрачность, но нет аппаратно-независимого цветового пространства наложения или выходного намерения PDF/A
+	Pages to read	Страницы для распознавания
+	Pages {pages}	Страницы {pages}
+	Paste bookmarks	Вставить закладки
+	PdfCraft's checks found no problems for {level}. This is not a validator result.	Проверки PdfCraft не нашли проблем для {level}. Это не результат валидатора.
+	PdfCraft's checks now find no problems for {level}. This is not a validator result. Save to keep the changes.	Проверки PdfCraft больше не находят проблем для {level}. Это не результат валидатора. Сохраните файл, чтобы сохранить изменения.
+	Picture	Изображение
+	Pictures	Изображения
+	Pin tab	Закрепить вкладку
+	Prepare grouped text	Подготовить сгруппированный текст
+	Print colours as black	Печатать цвета чёрным
+	Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen.	Печатает страницы как чисто чёрно-белые изображения: всё, что не белое, выходит сплошным чёрным, без серого растра.
+	Re-reading the page…	Повторное распознавание страницы…
+	Re-reading the region…	Повторное распознавание области…
+	Reading the drawing for snapping…	Чтение чертежа для привязки…
+	Real distance	Реальное расстояние
+	Recognizing text	Распознавание текста
+	Redacted area	Скрытая область
+	Remove from group	Убрать из группы
+	Replace it	Заменить
+	Replaces this header and footer, and no other.	Заменяет только эти колонтитулы и никакие другие.
+	Right margin	Правое поле
+	Rules	Правила
+	Save changes to “{name}” before quitting?	Сохранить изменения в «{name}» перед выходом?
+	Save copies	Сохранить копии
+	Saved measurements: {n}	Сохранённых измерений: {n}
+	Saved signatures	Сохранённые подписи
+	Search for	Искать
+	Select one field to copy it into a grid	Выберите одно поле, чтобы скопировать его в сетку
+	Select the text it should mark first	Сначала выделите текст, который нужно пометить
+	Selected link	Выбранная ссылка
+	Selected object	Выбранный объект
+	Selected objects	Выбранные объекты
+	Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…	Выбирает размер и ориентацию бумаги в драйвере принтера. Для лотка, качества печати и других настроек драйвера выберите Свойства…
+	Separation colour spaces named {} differ in their alternate space or tint transform	Цветовые пространства Separation с именем {} различаются альтернативным пространством или преобразованием оттенка
+	Show tab numbers	Показывать номера табуляции
+	Side panel	Боковая панель
+	Signature photo	Фото подписи
+	Signature preview	Предпросмотр подписи
+	Smaller Thumbnails	Уменьшить миниатюры
+	Snapshot area	Область снимка
+	Some content could not be read for device colour	Часть содержимого не удалось прочитать для проверки цвета устройства
+	Space usage is unavailable for this file.	Для этого файла нет данных об использовании места.
+	Special:	Специальный:
+	Split by	Разделить по
+	Split view documents	Документы в разделённом виде
+	Start number	Начальный номер
+	Step to add	Добавляемый шаг
+	Strategy	Стратегия
+	Suffix	Суффикс
+	Supported files	Поддерживаемые файлы
+	Switch theme	Сменить тему
+	Switch to List view to change the pages it takes	Переключитесь на вид списком, чтобы изменить включаемые страницы
+	Switch to document	Перейти к документу
+	Tab group	Группа вкладок
+	Table cells	Ячейки таблицы
+	Tag properties	Свойства тега
+	Text box actions	Действия с текстовым полем
+	The XMP extension schema container in metadata stream {object} holds no rdf:Bag	Контейнер схем расширения XMP в потоке метаданных {object} не содержит rdf:Bag
+	The XMP extension schema container in metadata stream {object} holds {found}, not one rdf:Bag	Контейнер схем расширения XMP в потоке метаданных {object} содержит {found}, а не один rdf:Bag
+	The XMP extension schema {schema} in metadata stream {object} describes {item} with an empty {entry} entry	Схема расширения XMP {schema} в потоке метаданных {object} описывает {item} с пустой записью {entry}
+	The XMP extension schema {schema} in metadata stream {object} describes {item} without a {entry} entry	Схема расширения XMP {schema} в потоке метаданных {object} описывает {item} без записи {entry}
+	The XMP extension schema {schema} in metadata stream {object} has an empty {entry} entry	В схеме расширения XMP {schema} в потоке метаданных {object} запись {entry} пуста
+	The XMP extension schema {schema} in metadata stream {object} has no {entry} entry	В схеме расширения XMP {schema} в потоке метаданных {object} нет записи {entry}
+	The XMP property {property} in metadata stream {object} should have the value type {type}	Свойство XMP {property} в потоке метаданных {object} должно иметь тип значения {type}
+	The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}	Свойство XMP {property} в потоке метаданных {object}, записанное как {written}, должно иметь тип значения {type}
+	The browser's print dialog decides copies, two-sided printing and colour.	Число копий, двусторонняя печать и цвет задаются в диалоге печати браузера.
+	The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep.	Сдвиг слишком далеко перемещает страницы самого внутреннего листа при таком количестве страниц. Уменьшите «Сдвиг к сгибу».
+	The date language can't be used.	Этот язык даты нельзя использовать.
+	The date pattern can't be used.	Этот шаблон даты нельзя использовать.
+	The dock does not allow that change to this panel	Область закрепления не допускает такого изменения этой панели
+	The document changed. Reopen Document Properties to edit the current version.	Документ изменился. Откройте «Свойства документа» заново, чтобы изменить текущую версию.
+	The document refused these properties. Correct them and try again.	Документ не принял эти свойства. Исправьте их и повторите попытку.
+	The document's XMP metadata held the redacted text and was removed.	Метаданные XMP документа содержали скрытый текст и были удалены.
+	The field table could not be added.	Не удалось добавить таблицу полей.
+	The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line	Файл не начинается со строки заголовка от %PDF-1.0 до %PDF-1.7
+	The file header isn't followed by a comment of four bytes above 127	За заголовком файла не следует комментарий из четырёх байтов со значениями больше 127
+	The file identifier (ID) in the trailer isn't two non-empty strings	Идентификатор файла (ID) в трейлере не состоит из двух непустых строк
+	The first page is numbered {label}.	Номер первой страницы: {label}.
+	The halftone for the colorant {} has no transfer function	В полутоновом растре для красителя {} нет передаточной функции
+	The number of digits must be from 1 to 12.	Количество цифр должно быть от 1 до 12.
+	The page can't be previewed	Предпросмотр страницы недоступен
+	The photo could not be read.	Не удалось прочитать фото.
+	The prefix and suffix can have at most 128 characters, and no # or >>.	Префикс и суффикс могут содержать не более 128 символов, без # и >>.
+	The printer's paper sizes are still being read	Размеры бумаги принтера ещё считываются
+	The re-read was cancelled; the words are unchanged	Повторное распознавание отменено; слова не изменены
+	The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary	Плашечный цвет {} цветового пространства DeviceN отсутствует в его словаре Colorants
+	The start number must be at least 1.	Начальный номер должен быть не меньше 1.
+	The trailer has no file identifier (ID)	В трейлере нет идентификатора файла (ID)
+	There is no document to print.	Нет документа для печати.
+	This document lists no layers to show.	В этом документе нет слоёв для показа.
+	This field is read-only, so it can't be signed.	Это поле доступно только для чтения, поэтому его нельзя подписать.
+	This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is.	Этот скрипт слишком длинный для редактирования здесь ({kib} КиБ); показано его начало. Он сохраняется без изменений.
+	This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature.	Эта подпись содержит разрешения сертификации, но документ не указывает её как свою сертификацию, поэтому она проверяется как подпись утверждения.
+	To page	По страницу
+	Toggle fit	Переключить вписывание
+	Tool group	Группа инструментов
+	Toolbar	Панель инструментов
+	Top margin	Верхнее поле
+	Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display.	Выключите, чтобы из полноэкранного режима можно было выйти только по Ctrl+L (⌘L в macOS), например для информационного киоска.
+	Turn off to keep the page display, such as continuous scrolling, in full screen.	Выключите, чтобы в полноэкранном режиме сохранялся вид страниц, например непрерывная прокрутка.
+	Unpin tab	Открепить вкладку
+	Unsupported measurements: {n}	Неподдерживаемых измерений: {n}
+	Validation	Проверка
+	Vertical offset from centre	Смещение от центра по вертикали
+	Which header and footer:	Какие колонтитулы:
+	Working	Обработка
 	[Custom]	[Пользовательские]
 	`{command}` {when}	`{command}` {when}
 	A 3×3 median filter against scan speckle	Медианный фильтр 3×3 против пятен скана
+	a Type 3 font has no widths, so its glyphs are spaced by their procedures	у шрифта Type 3 нет ширин, поэтому расстояния между глифами определяются их процедурами
 	a bookmark cannot be moved inside itself	закладку нельзя переместить внутрь самой себя
 	A button	Кнопка
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Открытое PDF-приложение с чистой комнатой, написанное на Rust. MIT OR Apache-2.0.
 	A colour on this page couldn't be computed and is shown in a fallback colour.	Цвет на этой странице не удалось вычислить, поэтому он показан запасным цветом.
+	a colour couldn't be computed, so part of the page is painted in a fallback colour	не удалось вычислить цвет, поэтому часть страницы закрашена запасным цветом
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	столбец слишком узкий: расширьте область, отдайте столбцу больше ширины, уменьшите число столбцов или интервал между ними
 	A cover on the scanner is open.	Крышка сканера открыта.
 	A diagonal CONFIDENTIAL watermark on every page.	Диагональный водяной знак CONFIDENTIAL на каждой странице.
@@ -288,6 +559,8 @@
 	An image asks to be interpolated	Изображение просит интерполяции
 	An image has alternates or OPI information	У изображения есть альтернативы или информация OPI
 	An open-source PDF workbench — local, private, and scriptable.	Открытый PDF-редактор — локальный, приватный и программируемый.
+	an image's colour table is malformed, so it may be drawn wrongly or not at all	таблица цветов изображения повреждена, поэтому оно может отображаться неверно или не отображаться совсем
+	an older header and footer (replaced with all others on those pages)	более старые колонтитулы (заменяются вместе со всеми остальными на этих страницах)
 	and {n} more	и ещё {n}
 	Animation that flashes can cause seizures. Check scripts and media for flicker.	Анимация, которая мигает, может вызвать припадки. Проверьте скрипты и медиа на мерцание.
 	Annotation	Аннотация
@@ -1010,6 +1283,9 @@ key	Delete	Delete
 	Document properties…	Свойства документа…
 	Document sanitized. Save to finish: saving rewrites the whole file.	Документ очищен. Сохраните для завершения: сохранение перезаписывает весь файл.
 	Document scrollbar width	Ширина полосы прокрутки документа
+	couldn't number {name}: {e}	не удалось пронумеровать {name}: {e}
+	couldn't open {name}: {e}	не удалось открыть {name}: {e}
+	couldn't read {name}: {e}	не удалось прочитать {name}: {e}
 	document security store	хранилище безопасности документа
 	document structure	структура документа
 	Document structure provides a logical reading order	Структура документа обеспечивает логический порядок чтения
@@ -1789,6 +2065,7 @@ calendar date	March	Март
 	Matches what was signed	Соответствует подписанному
 	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.	Matches: {matches}. Files with matches: {files}. PDFs read to the end: {searched} of {found}.
 	Maximum	Максимальное
+	locked field	заблокированное поле
 	maximum	максимум
 	May	Май
 calendar date	May	Май
@@ -2401,6 +2678,7 @@ animation effects	On	Вкл
 	Printed with warnings	Напечатано с предупреждениями
 	Printer address:	Адрес принтера:
 	Printer default	По умолчанию для принтера
+	part of the content isn't drawn	часть содержимого не отображается
 	printer marks	типографские метки
 	Printer marks added	Типографские метки добавлены
 	Printer orientation:	Ориентация принтера:
@@ -3317,6 +3595,7 @@ calendar weekday	Th	Чт
 	The document has been modified since this timestamp was applied, but the changes are permitted ({}).	После этой метки времени документ изменялся, но эти изменения разрешены ({}).
 	The document has document-level JavaScript	У документа есть JavaScript уровня документа
 	The document has more objects than one check covers; the rest was not checked.	В документе больше объектов, чем охватывает одна проверка; остальное не проверено.
+	the copy {name} would replace an original	копия {name} заменила бы оригинал
 	the document has no form fields	в документе нет полей формы
 	the document has no page tree	у документа нет дерева страниц
 	the document has no tags	у документа нет тегов
@@ -3354,6 +3633,9 @@ calendar weekday	Th	Чт
 	The field properties dialog is no longer open.	Окно свойств полей больше не открыто.
 	The field {name} no longer exists.	Поле {name} больше не существует.
 	The fields this signature locked ({names}) can be changed again.	Поля, которые блокировала эта подпись ({names}), снова можно будет изменять.
+	the file has no content	в файле нет содержимого
+	the file says {size}	в файле указано: {size}
+	the files come to more than {n} MB at {name}	общий размер файлов превышает {n} МБ на файле {name}
 	the first heading is an H{n}; headings should not skip levels	первый заголовок имеет уровень H{n}; уровни заголовков не следует пропускать
 	the first row number can be at most {max}	номер первой строки не может быть больше {max}
 	the font can't draw it	шрифт не может его отобразить
@@ -3400,6 +3682,8 @@ calendar weekday	Th	Чт
 	The page's words were cleared (undo in the panel)	Слова страницы удалены (отмена на панели)
 	The pages already scanned were kept in the document.	Уже отсканированные страницы сохранены в документе.
 	The pages were extracted but not deleted, because the document changed while you were choosing a folder.	Страницы извлечены, но не удалены: документ изменился, пока вы выбирали папку.
+	the new document could not be opened	не удалось открыть новый документ
+	the numbers run out at {name}	номера заканчиваются на файле {name}
 	the paragraph can't be rewritten	абзац нельзя переписать
 	the password is incorrect	пароль неверен
 	The password is incorrect.	Неверный пароль.
@@ -3434,6 +3718,7 @@ calendar weekday	Th	Чт
 	The release has ambiguous packages. Choose a package on the official release page.	В выпуске найдено несколько подходящих пакетов. Выберите пакет на официальной странице выпусков.
 	The release is not a published stable update. Try again later.	Выпуск не является опубликованным стабильным обновлением. Попробуйте позже.
 	The replacement file doesn't have that many pages.	В заменяющем файле нет столько страниц.
+	the range selects more than {limit} pages	диапазон охватывает больше страниц, чем разрешено ({limit})
 	the request stopped without an answer	запрос завершился без ответа
 	The rest are left out of this list.	The rest are left out of this list.
 	The restrictions apply to recipients without “All permissions”. It's applied when you save.	Ограничения действуют для получателей без «Все разрешения». Применяется при сохранении.
@@ -3661,6 +3946,7 @@ calendar weekday	Th	Чт
 	to	до
 	To change locked fields, also set Locked to No.	Чтобы изменить заблокированные поля, также установите «Заблокировано» в «Нет».
 	To print this large file, load all of it first with Load to edit.	To print this large file, load all of it first with Load to edit.
+	to (of {n})	до (из {n})
 	to {n}	до {n}
 	To:	До:
 	Today	Сегодня
@@ -3733,6 +4019,7 @@ signature pad	Type	Ввести
 	Units per model unit	Единиц на единицу модели
 	Units run from largest to smallest. Later factors convert the remainder.	Единицы идут от большей к меньшей. Последующие коэффициенты пересчитывают остаток.
 	Unknown author	Неизвестный автор
+	two copies would be named {name}	две копии получили бы имя {name}
 	unknown signer	неизвестный подписант
 	Unlock comment	Разблокировать комментарий
 	Unlock {name}	Разблокировать {name}
@@ -3959,6 +4246,7 @@ document scrollbar width	Wide	Широкая
 	{label} (1 issue)	{label} (1 проблема)
 	{label} ({n} issues)	{label} ({n} проблем)
 	{label} failed: {e}	{label} не удалось: {e}
+	{list} and {last}	{list} и {last}
 	{mib} MiB ({bytes} bytes)	{mib} МиБ ({bytes} байт)
 	{month} {day}, {y}	{day} {month} {y}
 	{month} {y}	{month} {y}
@@ -3967,14 +4255,22 @@ document scrollbar width	Wide	Широкая
 	{names} certifies this document without allowing comments, and will report this change.	{names} сертифицирует этот документ без разрешения комментариев и сообщит об этом изменении.
 	{names} certifies this document, and removing a signature is not a change its certification permits.	{names} сертифицирует этот документ, а удаление подписи не входит в изменения, разрешённые этой сертификацией.
 	{name} (default)	{name} (по умолчанию)
+	{name} (pinned)	{name} (закреплено)
 	{name} (you)	{name} (вы)
+	{name} already exists	{name} уже существует
 	{name} can't be combined: {why}	{name} нельзя объединить: {why}
+	{name} can't be copied into a grid: only text fields and check boxes with one export value can	Поле {name} нельзя скопировать в сетку: это доступно только для текстовых полей и флажков с одним значением экспорта
 	{name} has no action	«{name}» не имеет действия
+	{name} has no pages	В {name} нет страниц
+	{name} is password-protected	Файл {name} защищён паролем
 	{name} is read-only	«{name}» доступен только для чтения
+	{name} is signed, and numbering it would break the signature	Файл {name} подписан, и нумерация сделает подпись недействительной
 	{name} is too large for a word list (at most 1 MB).	Файл {name} слишком велик для списка слов (не более 1 МБ).
 	{name} submits the form to {url}; PdfCraft doesn't send form data. Save the document to keep your entries.	{name} отправляет форму на {url}; PdfCraft не отправляет данные форм. Сохраните документ, чтобы сохранить введённые данные.
 	{name} — unsaved changes	{name} — несохранённые изменения
 	{name}, {date} and {time} become your name, the date and the time.	{name}, {date} и {time} заменяются вашим именем, датой и временем.
+	{name}: Click to collapse, right-click to edit	{name}: щёлкните, чтобы свернуть, щёлкните правой кнопкой, чтобы изменить
+	{name}: Click to expand	{name}: щёлкните, чтобы развернуть
 	{name}: choosing images arrives on the web with file pickers for images	{name}: выбор изображений появится в веб-версии с выбором файлов изображений
 	{name}: the {other} action isn't supported yet	{name}: действие {other} пока не поддерживается
 	{name}: {n} low-confidence word(s) on pages {pages}	{name}: слов с низкой достоверностью — {n}, страницы {pages}
@@ -4007,6 +4303,7 @@ document scrollbar width	Wide	Широкая
 	{n} pages	{n} страниц
 	{n} pages and no bookmarks	страниц: {n}, закладок нет
 	{n} pages could not be searched; results are incomplete.	Не удалось выполнить поиск на {n} страницах; результаты неполные.
+	{n} pages have render warnings, page {page} first: {what}.	Страниц с предупреждениями отрисовки: {n}, первая из них {page}: {what}.
 	{n} pages hold more content than PdfCraft can read, page {page} first: parts of them aren't drawn, and only part of their text can be found or copied.	{n} страниц содержат больше содержимого, чем PdfCraft может прочитать, первая — страница {page}: части не отрисованы, а найти или скопировать можно лишь часть их текста.
 	{n} pages scanned	Отсканировано страниц: {n}
 	{n} pages selected	Выбрано {n} страницы
