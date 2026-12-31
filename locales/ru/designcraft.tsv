@@ -11,10 +11,816 @@
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 
+	  Save  	  Сохранить  
+	  Update  	  Обновить  
+	(Paragraph Font)	(Шрифт абзаца)
+	(any)	(любой)
+	(no effects)	(нет эффектов)
+	1 Parent Character	1 базовый знак
+	1 Ruby Character	1 знак руби
+	1 Ruby Character Aki	Аки в 1 знак руби
+	1-2-1 (JIS) Rule	Правило 1-2-1 (JIS)
+	1-2-1 Aki	Аки 1-2-1
+	1/2 Parent Character	1/2 базового знака
+	1/2 Ruby Character	1/2 знака руби
+	A PNG or JPEG file; left empty, the first page is the cover.	Файл PNG или JPEG; если поле пустое, обложкой служит первая страница.
+	Above/Right	Сверху/справа
+	Absorb Ideographic Space at Line End	Поглощать идеографический пробел в конце строки
+	Across the Line:	Поперёк строки:
+	Active Layer	Активный слой
+	Add Anchor Point Tool	Инструмент «Добавить опорную точку»
+	Add Tab	Добавить табуляцию
+	Add Untagged Items	Добавить непомеченные элементы
+	Add an object effect to the selected target	Добавить эффект объекта к выбранной части
+	Add to Flex Layout	Добавить в гибкий макет
+	Add to the name	Добавить к имени
 	Adjust Layout	Настроить макет
 	Adjust Layout…	Настроить макет…
+	Adjust Rotation	Настроить поворот
+	Adjust Tsume	Настроить цумэ
 	Adjust font size	Настроить размер шрифта
 	Adjust locked content	Настроить заблокированное содержимое
+	Adjust page elements to document changes	Подстраивать элементы страниц под изменения документа
+	Adjustment When Ruby Is Longer Than Parent	Настройка, когда руби длиннее основы
+	Agates	Агаты
+	Agent Settings	Настройки агента
+	Align Left Edge	Выровнять по левому краю
+	Align On:	Выравнивать по:
+	Align Only First Line to Grid	По сетке только первую строку
+	Align To	Выравнивать по
+	Align to Grid:	Выравнивать по сетке:
+	Align:	Выравнивание:
+	All Classes	Все классы
+	All Lines in Paragraph	Все строки абзаца
+	Along the Line:	Вдоль строки:
+	Alternating Column Strokes…	Чередование обводки столбцов…
+	Alternating Fills…	Чередование заливок…
+	Alternating Row Strokes…	Чередование обводки строк…
+	Anchor	Якорь
+	Any Previous Level	Любой предыдущий уровень
+	Anywhere	Где угодно
+	Apply Color (,)	Применить цвет (,)
+	Apply Gradient (.)	Применить градиент (.)
+	Apply Numbering & Section Options	Применить параметры нумерации и разделов
+	Apply Text Attributes (Eyedropper)	Применить атрибуты текста (пипетка)
+	Apply To:	Применить к:
+	Artifact	Артефакт
+	Assign Profiles	Назначить профили
+	Assign Profiles…	Назначить профили…
+	At Start/End of Paragraph	В начале/конце абзаца
+	Auto Align at Line Start/End	Автовыравнивание в начале/конце строки
+	Auto Rename	Переименовать автоматически
+	Auto Tate-Chu-Yoko	Авто тате-тю-ёко
+	Auto Tate-chu-yoko Settings	Параметры авто тате-тю-ёко
+	Auto-Collapse Iconic Panels	Автоматически сворачивать панели в виде значков
+	Auto-Size	Авторазмер
+	Auto-Sizing	Авторазмер
 	Auto-adjust margins to page size changes	Автоматически подстраивать поля при изменении размера страницы
+	Automatic Chapter Numbering	Автоматическая нумерация глав
+	Automatic Page Numbering	Автоматическая нумерация страниц
+	Back	Назад
+	Balance Columns	Выровнять колонки
+	Base Color:	Базовый цвет:
+	Based on Paragraph Style Export Tags	По тегам экспорта стилей абзаца
+	Baseline Options	Параметры базовой линии
+	Basic Blending	Основное наложение
+	Below/Left	Снизу/слева
+	Between Entry and Number:	Между элементом и номером:
+	Black Circle	Чёрный кружок
+	Black Triangle	Чёрный треугольник
+	Blank Document Presets	Наборы пустых документов
+	Bleed, no marks	Выпуск под обрез, без меток
+	Blending	Наложение
+	Book Name:	Имя книги:
+	Both Sides	С обеих сторон
+	Both pages of the parent spread	Обе страницы разворота-шаблона
+	Both pages of the spread	Обе страницы разворота
+	Bottom Edge:	Нижний край:
+	Bottom Left:	Внизу слева:
+	Bottom Right:	Внизу справа:
+	Bounding Box (All Layers)	Ограничивающая рамка (все слои)
+	Bounding Box (Visible Layers Only)	Ограничивающая рамка (только видимые слои)
+	Break Thread	Разорвать связь
+	Browse… isn't available on this page yet: type the folder's path.	Кнопка «Обзор…» на этой странице пока недоступна: введите путь к папке.
+	Bullet Character:	Знак маркера:
+	Bulleted & Numbered Lists	Маркированные и нумерованные списки
+	Bullets	Маркеры
+	Bullets and Numbering…	Маркеры и нумерация…
+	Bunri-Kinshi	Бунри-кинси
+	Cancel Image Placement	Отменить размещение изображения
+	Cancel Preview	Отменить предпросмотр
+	Capture	Захват
+	Cell Fill	Заливка ячейки
+	Cell Number:	Номер ячейки:
+	Cell Stroke	Обводка ячейки
+	Cell Styles	Стили ячеек
+	Cell edges	Края ячеек
+	Centered tab	Табуляция по центру
+	Change Tab	Изменить табуляцию
+	Chapters Outside the Book's Folder	Главы вне папки книги
+	Character Style	Стиль символа
+	Character:	Символ:
+	Characters After Break:	Знаков после разрыва:
+	Characters Before Break:	Знаков до разрыва:
+	Characters:	Знаков:
+	Check for Updates…	Проверить обновления…
+	Chinese: Simplified	Китайский: упрощённый
+	Chinese: Traditional	Китайский: традиционный
+	Choke:	Сжатие:
+	Ciceros	Цицеро
+	Clear All Tabs	Удалить все табуляции
+	Clear Effects	Удалить эффекты
+	Clear Object Style Overrides	Удалить переопределения стиля объекта
+	Click a line to include or exclude it. Double-click selects all outer or all inner lines; triple-click selects or clears all.	Щёлкните линию, чтобы включить или исключить её. Двойной щелчок выделяет все внешние или все внутренние линии, тройной выделяет или снимает все.
+	Click to pin the object relative to the page edge.	Щёлкните, чтобы закрепить объект относительно края страницы.
+	Clip to Frame	Обрезать по рамке
+	Clipping Path Options…	Параметры обтравочного контура…
+	Close Other Panels in Group	Закрыть другие панели в группе
+	Close Tab Group	Закрыть группу вкладок
+	Close Window	Закрыть окно
+	Close panel window	Закрыть окно панели
+	Collapse to Icons	Свернуть в значки
+	Color Group Options…	Параметры цветовой группы…
+	Color Mode:	Цветовой режим:
+	Color Theme	Цветовая тема
+	Color Theme Tool	Инструмент «Цветовая тема»
+	Color Theme…	Цветовая тема…
+	Color Type:	Тип цвета:
+	Color font	Цветной шрифт
+	Colors and Inks: {process} process, {spot} spot	Цвета и краски: триадных {process}, плашечных {spot}
+	Column Gutter	Межколонник
+	Commands	Команды
+	Commit Preview	Применить предпросмотр
+	Common Bullets	Обычные маркеры
+	Compress Images	Сжимать изображения
+	Constrain proportions	Сохранять пропорции
+	Content Collector Tool	Инструмент «Сборщик содержимого»
+	Content In Front	Содержимое впереди
+	Content Placer Tool	Инструмент «Размещение содержимого»
+	Content:	Содержимое:
+	Continue from Previous Number	Продолжить предыдущую нумерацию
+	Control: Dock at Bottom	Управление: закрепить внизу
+	Controlled by Parent	Управляется шаблоном
+	Convert Direction Point Tool	Инструмент «Преобразование направляющей точки»
+	Convert Point:	Преобразовать точку:
+	Convert Rows	Преобразовать строки
+	Convert Shape:	Преобразовать фигуру:
+	Convert to Flex Layout	Преобразовать в гибкий макет
+	Copy Version	Копировать версию
+	Corner Size	Размер угла
+	Corner Size and Shape	Размер и форма углов
+	Corners:	Углы:
+	Couldn't write recovery data: {error}	Не удалось записать данные восстановления: {error}
+	Count:	Количество:
+	Cover Image:	Изображение обложки:
+	Create Flex Layout	Создать гибкий макет
+	Create PDF Bookmarks	Создавать закладки PDF
+	Create as a grid	Создать как сетку
+	Create new page	Создать новую страницу
+	Crossed Diagonal Lines	Перекрещенные диагональные линии
+	Currently Rendered With	Сейчас отображается шрифтом
+	Custom Page Size…	Свой размер страницы…
+	Cycle Loaded Images	Перебор загруженных изображений
+	Dark Green	Тёмно-зелёный
+	Data Fields	Поля данных
+	Data Merge Options	Параметры слияния данных
+	Decorative	Декоративный
+	Default Fill and Stroke	Заливка и обводка по умолчанию
+	Default Rules	Правила по умолчанию
+	Delete Anchor Point Tool	Инструмент «Удалить опорную точку»
+	Delete Character Style	Удалить стиль символа
+	Delete Character Style…	Удалить стиль символа…
+	Delete Document Preset	Удалить набор настроек документа
+	Delete Element	Удалить элемент
+	Delete Export Preset	Удалить набор настроек экспорта
+	Delete Paragraph Style…	Удалить стиль абзаца…
+	Delete Points	Удалить точки
+	Delete Preset	Удалить набор
+	Delete Spread	Удалить разворот
+	Delete Surrounding Text	Удалить окружающий текст
+	Delete Tab	Удалить табуляцию
+	Delete selected pages	Удалить выбранные страницы
+	Delete the character style "{name}"?	Удалить стиль символа «{name}»?
+	Delete the paragraph style "{name}"?	Удалить стиль абзаца «{name}»?
+	Depth:	Глубина:
+	Descent	Нижний выносной элемент
+	Deselect Guides	Снять выделение с направляющих
+	DesignCraft Updates	Обновления DesignCraft
+	DesignCraft page	Страница DesignCraft
+	Diagonal In Front	Диагональ впереди
+	Diagonal Line from Top Left to Bottom Right	Диагональная линия из левого верхнего угла в правый нижний
+	Diagonal Line from Top Right to Bottom Left	Диагональная линия из правого верхнего угла в левый нижний
+	Diagonal Lines	Диагональные линии
+	Diagonal Lines…	Диагональные линии…
+	Diffused	Рассеянный
+	Digits:	Цифр:
+	Dir	Напр.
+	Display Border if Paragraph Splits Across Frames/Columns	Показывать границу, если абзац переходит между рамками/колонками
+	Distance from Parent:	Расстояние от основы:
+	Distance:	Расстояние:
+	Distribute Rows Evenly	Выровнять высоту строк
+	Do not Print or Export	Не печатать и не экспортировать
+	Document Chapter Numbering	Нумерация глав документа
+	Document Name	Имя документа
+	Don't show again	Больше не показывать
+	Double Circle	Двойной кружок
+	Drag Rows or Columns	Перетащить строки или столбцы
+	Drop Caps	Буквицы
+	Duplicate Spread at End of Document	Дублировать разворот в конец документа
+	Duplicate Spreads	Дублировать развороты
+	Duplicate Spreads at End of Document	Дублировать развороты в конец документа
+	Duplicate version	Дублировать версию
+	EPUB Split Document	Разделение документа EPUB
+	Edit page size	Изменить размер страницы
+	Edit the gradient's stops in the Gradient panel.	Редактируйте точки градиента на панели «Градиент».
+	Effects…	Эффекты…
+	Ellipse Frame Tool	Инструмент «Эллиптическая рамка»
+	Em Box Bottom	Низ кегельной площадки
+	Em Box Bottom/Left	Низ/лево кегельной площадки
+	Em Box Center	Центр кегельной площадки
+	Em Box Center (Down)	Центр кегельной площадки (вниз)
+	Em Box Height	Высота кегельной площадки
+	Em Box Top	Верх кегельной площадки
+	Em Box Top/Right	Верх/право кегельной площадки
+	Email Address:	Адрес эл. почты:
+	Embedded images: {embedded}	Внедрённые изображения: {embedded}
+	Enable Preflight for All Documents	Включить предпечатную проверку для всех документов
+	End	Конец
+	End Opacity:	Конечная непрозрачность:
+	End:	Конец:
+	Enter a topic for this page reference.	Введите тему для этой ссылки на страницу.
+	Entry Style:	Стиль элемента:
+	Equal Aki	Равные аки
+	Erase Tool	Инструмент «Ластик»
+	Essentials Classic	Основные (классика)
+	Even Page Break	Разрыв до чётной страницы
+	Expand Panels	Развернуть панели
+	Export Images…	Экспорт изображений…
+	Export PowerPoint…	Экспорт в PowerPoint…
+	Export Presets	Наборы настроек экспорта
+	Export a PDF, IDML or package to share — no cloud account needed.	Экспортируйте PDF, IDML или пакет для передачи: облачная учётная запись не нужна.
+	Extra Large	Очень крупные
+	Extra Small	Очень мелкие
+	Extract Color Theme	Извлечь цветовую тему
+	Fancy	Причудливые
+	Favorite	Избранное
+	Feather Width:	Ширина растушёвки:
+	Feather Widths	Ширины растушёвки
+	File Info	Сведения о файле
+	File Names	Имена файлов
+	Fill and Stroke	Заливка и обводка
+	Filters:	Фильтры:
+	Fisheye	Рыбий глаз
+	Fit Guides to:	Распределить направляющие по:
+	Fit to Width	По ширине
+	Fixed Number	Фиксированное число
+	Fixed Width	Фиксированная ширина
+	Flex End	По концу
+	Flex Layout Options	Параметры гибкого макета
+	Flex Start	По началу
+	Float Tab Group	Открепить группу вкладок
+	Folder name	Имя папки
+	Font Style	Начертание
+	Fonts: {used} in use, {missing} unavailable	Шрифты: используется {used}, недоступно {missing}
+	Force	Принудительно
+	Format Settings	Настройки формата
+	Formatting Affects Text	Форматирование применяется к тексту
+	Frame Edges	Края рамок
+	Free Transform Tool	Инструмент «Свободное трансформирование»
+	Full-Width Line-End Punctuation	Полноширинная пунктуация в конце строки
+	Gap Tool	Инструмент «Промежуток»
+	Georgian	Грузинский
+	Get Cell Diagonal Lines	Получить диагональные линии ячейки
+	Get Cell Stroke	Получить обводку ячейки
+	Get Tabs	Получить табуляции
+	Glyphs…	Глифы…
+	Gold	Золотой
+	Grab bag	Разное
+	Gradient Feather Tool	Инструмент «Градиентная растушёвка»
+	Gradient Stops	Точки градиента
+	Gradient Swatch Tool	Инструмент «Градиентный образец»
+	Graphics…	Графика…
+	Grid Alignment:	Выравнивание по сетке:
+	Grid Settings	Параметры сетки
+	Group Ruby	Групповые руби
+	Group Tab Group with	Объединить группу вкладок с
+	Group:	Группа:
+	Guide-Based	На основе направляющих
+	Gutter:	Межколонник:
+	Gyoudori:	Гёдори:
+	Half-Width Line-End Punctuation	Полуширинная пунктуация в конце строки
+	Hanging Type:	Тип выступа:
+	Hard Kinsoku	Жёсткое кинсоку
+	Header Columns	Столбцы заголовка
+	Heading	Заголовок
+	Hidden Characters	Скрытые символы
+	Hide Styles	Скрыть начертания
+	Highlight:	Свет:
+	Historical Forms	Исторические формы
+	Horizontal Kana	Горизонтальная кана
+	Horizontal Spacing	Горизонтальный интервал
+	Hyphenation Weight	Вес переносов
+	ICF Bottom	Низ ICF
+	ICF Top	Верх ICF
+	IDML Losses	Потери IDML
+	Ignore Optical Margin	Игнорировать оптическое выравнивание полей
+	Ignore Text Wrap	Игнорировать обтекание текстом
+	Image Color Settings	Настройки цвета изображения
+	Image Color Settings…	Настройки цвета изображения…
+	Image import cancelled while a dialog is open	Импорт изображения отменён, пока открыто диалоговое окно
+	Import InDesign Shortcut Set	Импорт набора сочетаний InDesign
+	Import Warnings	Предупреждения импорта
+	Import cancelled: the originating document has closed	Импорт отменён: исходный документ закрыт
+	Imported	Импортирован
+	Imported {count} shortcuts from “{set}”; {unmatched} items not matched, {unreadable} unreadable.	Импортировано сочетаний из «{set}»: {count}; не сопоставлено элементов: {unmatched}, не прочитано: {unreadable}.
+	In Next Column	В следующей колонке
+	In Next Frame	В следующей рамке
+	InDesign Markup: new documents are saved as .idml, and an opened .idml file is saved back to itself.	InDesign Markup: новые документы сохраняются в .idml, а открытый файл .idml сохраняется в самого себя.
+	Inches Decimal	Дюймы десятичные
+	Include	Включить
+	Include Inside Edges	Включать внутренние края
+	Include Paragraph Styles:	Включить стили абзаца:
+	Include Prefix when Numbering Pages	Включать префикс в номера страниц
+	Include Roman Characters	Включая латинские знаки
+	Include Slug Area	Включить область шлюза
+	Ink Limit	Лимит краски
+	Insert Field	Вставить поле
+	Inset	Внутрь
+	Inset Spacing	Внутренние отступы
+	Inside Gutter:	Внутренний межколонник:
+	Inside:	Внутри:
+	Intent	Метод преобразования
+	Invalid panel layout; restored the default dock	Неверное расположение панелей; восстановлены стандартные
+	Invalid value	Недопустимое значение
+	Inverse Rounded	Обратное скругление
+	Isolate Blending	Изолировать наложение
+	Japanese Composition Settings	Параметры японской вёрстки
+	Join Path	Соединить контур
+	Jumbo	Огромные
+	Justification Alternates	Варианты для выключки
+	Justification…	Выключка…
+	Kanji	Кандзи
+	Keep Both	Оставить оба
+	Keep Lines Together	Не разрывать строки
+	Keep Options	Параметры удержания
+	Keep with Next:	Не отрывать от следующих:
+	Keep with Previous	Не отрывать от предыдущего
+	Kenten Color	Цвет кентен
+	Kenten Settings	Параметры кентен
+	Kenten Type:	Тип кентен:
+	Kerning/Tracking Step	Шаг кернинга/трекинга
+	Kerning/Tracking:	Кернинг/трекинг:
+	Key Object	Ключевой объект
+	Kinsoku Set:	Набор kinsoku:
+	Kinsoku Type:	Тип kinsoku:
+	Knockout Group	Группа выбивания
+	Korean Kinsoku	Корейское кинсоку
+	Large Sample Text Size	Крупный размер образца
+	Layer Options	Параметры слоя
+	Layer Options for "{name}"…	Параметры слоя «{name}»…
+	Layouts	Макеты
+	Layout…	Макет…
+	Leader:	Заполнитель:
+	Leading Model:	Модель интерлиньяжа:
+	Left-aligned tab	Табуляция по левому краю
+	Left-to-Right Mark	Метка «слева направо»
+	Left-to-Right Paragraph Direction	Направление абзаца слева направо
+	Left/Right Position:	Положение слева/справа:
+	Left/Top	Слева/сверху
+	Letter - Half	Letter, половина
+	Level:	Уровень:
+	Line Break Options	Параметры разрыва строк
+	Line Spacing:	Межстрочный интервал:
+	Line Stroke	Обводка линии
+	Line Tool	Инструмент «Линия»
+	Lines:	Строк:
+	Link Anchored Caption	Привязать подпись по ссылке
+	Link Checks	Проверки связей
+	Links and Images: {found} linked, {modified} changed, {missing} not found	Связи и изображения: связано {found}, изменено {modified}, не найдено {missing}
+	Liquid Page Rule:	Правило жидкой страницы:
+	List Composite Fonts	Список составных шрифтов
+	List Styles in File	Список стилей в файле
+	List Type:	Тип списка:
+	List:	Список:
+	Load All Text Styles…	Загрузить все стили текста…
+	Load Character Styles…	Загрузить стили символов…
+	Load Paragraph Styles…	Загрузить стили абзацев…
+	Load Styles	Загрузка стилей
+	Load Styles…	Загрузить стили…
+	Loading fonts…	Загрузка шрифтов…
+	Localized Forms	Локализованные формы
+	Lock Layer	Заблокировать слой
+	Lock Workspace	Заблокировать рабочую среду
+	Lock Zero Point	Заблокировать нулевую точку
+	Loose	Свободный
+	Magnification:	Увеличение:
+	Mark Positioning	Позиционирование знаков
+	Marker	Маркер
+	Marks	Метки
 	Max:	Макс.:
+	Maximize Frame	Развернуть рамку
+	Maximize/Restore Window	Развернуть/восстановить окно
+	Measure Tool	Инструмент «Измерение»
+	Medium Sample Text Size	Средний размер образца
+	Merge Consecutive Borders and Shading	Объединять соседние границы и заливки
+	Minimize Window	Свернуть окно
+	Minimum Height	Минимальная высота
+	Minimum Scale:	Минимальный масштаб:
+	Minimum Width	Минимальная ширина
+	Mobile 1080 × 1920	Мобильный 1080 × 1920
+	Mobile 390 × 844	Мобильный 390 × 844
+	Mojikumi Set:	Набор mojikumi:
+	Monospaced	Моноширинный
+	Move Element	Переместить элемент
+	Move Guides	Переместить направляющие
+	Move Pages to Document…	Переместить страницы в документ…
+	Move Panel to New Window	Переместить панель в новое окно
+	Move Tab	Переместить табуляцию
+	Move Window	Переместить окно
+	Move panel column	Переместить столбец панелей
+	Move panel window	Переместить окно панели
+	Move tab group	Переместить группу вкладок
+	Name with Color Value	Имя по значению цвета
+	New Cell Style	Новый стиль ячеек
+	New Element	Новый элемент
+	New Table Style	Новый стиль таблицы
+	No Adjustment	Без настройки
+	No Diagonal Lines	Без диагональных линий
+	No Line Breaks	Без разрывов строк
+	No contributor data was built into this copy.	В эту сборку не включены данные об участниках.
+	No equivalent	Нет соответствия
+	No fonts match	Нет подходящих шрифтов
+	No model credits were built into this copy.	В эту сборку не включены сведения о моделях.
+	Note	Заметка
+	Note Tool	Инструмент «Заметка»
+	Number of Recent Items to Display:	Число недавних элементов:
+	Number:	Номер:
+	Numbers	Номера
+	Object & Layout	Объект и макет
+	Object Constraints:	Ограничения объекта:
+	Object Style	Стиль объекта
+	Object Style…	Стиль объекта…
+	Object is pinned relative to the page edge. Click to release.	Объект закреплён относительно края страницы. Щёлкните, чтобы открепить.
+	Object-Based	На основе объектов
+	Object:	Объект:
+	Odd Page Break	Разрыв до нечётной страницы
+	Offset from Parent	Смещение от основы
+	On Next Even Page	На следующей чётной странице
+	On Next Odd Page	На следующей нечётной странице
+	On Next Page	На следующей странице
+	Open Package Folder…	Открыть папку пакета…
+	Open Recent File	Открыть недавний файл
+	OpenType font	Шрифт OpenType
+	Optical Margin Alignment	Оптическое выравнивание полей
+	Optical Margin Size	Размер оптического поля
+	Option	Параметр
+	Organization:	Организация:
+	Origin:	Начало координат:
+	Other Styles:	Другие стили:
+	Outside Gutter:	Внешний межколонник:
+	Outside:	Снаружи:
+	PDF import cancelled: the originating document has closed	Импорт PDF отменён: исходный документ закрыт
+	PDF settings	Параметры PDF
+	PDF standard	Стандарт PDF
+	Page Number:	Номер страницы:
+	Page Options	Параметры страницы
+	Page Size:	Размер страницы:
+	Page Tool	Инструмент «Страница»
+	Page:	Страница:
+	Pages Fixed	Страницы закреплены
+	Pages on Top	Страницы сверху
+	Panel Layout	Макет панели
+	Panel Locations	Расположение панели
+	Panel Options	Параметры панели
+	Paragraph Border	Граница абзаца
+	Paragraph Borders and Shading	Границы и заливка абзаца
+	Paragraph Borders and Shading…	Границы и заливка абзаца…
+	Paragraph Direction:	Направление абзаца:
+	Paragraph Layout	Расположение абзаца
+	Paragraph Layout:	Расположение абзаца:
+	Paragraph Shading	Заливка абзаца
+	Paragraph Style	Стиль абзаца
+	Paragraphs	Абзацы
+	Parent	Шаблон
+	Parent Character Spacing:	Интервал базовых знаков:
+	Parent Page Size	Размер шаблона
+	Parent Pages	Страницы-шаблоны
+	Parent's Font	Шрифт основы
+	Parents	Шаблоны
+	Parents Fixed	Шаблоны закреплены
+	Parents on Top	Шаблоны сверху
+	Paste After	Вставить после
+	Paste Before	Вставить перед
+	Paste Image	Вставить изображение
+	Paste Vector Art	Вставить векторную графику
+	Pathfinder:	Обработка контуров:
+	Paths:	Контуры:
+	Per-Character Ruby	Позначные руби
+	Phone	Телефон
+	Pin Bar Position	Закрепить положение панели
+	Pin:	Закрепить:
+	Place Image Grid	Поместить сетку изображений
+	Place cancelled while a dialog is open	Размещение отменено, пока открыто диалоговое окно
+	Placed PDF Page…	Помещённая страница PDF…
+	Plate	Форма
+	Polygon Frame Tool	Инструмент «Многоугольная рамка»
+	Position panel above text frame	Расположить панель над текстовой рамкой
+	Precise	Точный
+	Presentation	Презентация
+	Preset Details	Сведения о наборе
+	Preset Name	Имя набора
+	Preset name	Имя набора
+	Preset saved.	Набор сохранён.
+	Preview Change	Предпросмотр изменения
+	Preview Record	Предпросмотр записи
+	Print Layer	Печатать слой
+	Print: marks + bleed	Печать: метки + выпуск под обрез
+	Printer Options	Параметры принтера
+	Prioritize Adjustment Amount	Приоритет величины настройки
+	Proportional	Пропорциональные
+	Proportional Metrics	Пропорциональные метрики
+	Push In First	Сначала втягивание
+	Push Out First	Сначала выталкивание
+	Push Out Only	Только выталкивание
+	Quality 	Качество 
+	Recent files	Недавние файлы
+	Recovery Progress	Ход восстановления
+	Rect	Прямоуг.
+	Rectangle Frame Tool	Инструмент «Прямоугольная рамка»
+	Redefine Character Style	Переопределить стиль символа
+	Redefine Document Style	Переопределить стиль документа
+	Redefine Paragraph Style	Переопределить стиль абзаца
+	Reference Point	Опорная точка
+	Relink to Files	Связать с файлами заново
+	Relinked {count}	Связи восстановлены: {count}
+	Reload Fonts	Перезагрузить шрифты
+	Remove Data Source	Удалить источник данных
+	Remove Existing Ruler Guides	Удалить имеющиеся направляющие линеек
+	Remove Field	Удалить поле
+	Remove Flex Layout	Удалить гибкий макет
+	Remove Frame from Thread	Убрать рамку из цепочки
+	Remove version	Удалить версию
+	Remove »	Убрать »
+	Rensuuji	Рэнсудзи
+	Reorder Objects	Изменить порядок объектов
+	Reorder in Flex Layout	Изменить порядок в гибком макете
+	Repeat Tab	Повторить табуляцию
+	Replace All	Заменить все
+	Replace All updates this font throughout text and styles. Done keeps remaining fallback fonts.	«Заменить все» меняет этот шрифт во всём тексте и стилях. «Готово» оставляет прочие замещающие шрифты.
+	Replace Existing Table of Contents	Заменить имеющееся оглавление
+	Replace with:	Заменить на:
+	Report an issue	Сообщить о проблеме
+	Reset Bar Position	Сбросить положение панели
+	Reset Indents	Сбросить отступы
+	Resize Anchored Object	Изменить размер привязанного объекта
+	Resize Page	Изменить размер страницы
+	Resize Row or Column	Изменить размер строки или столбца
+	Resize Window	Изменить размер окна
+	Resize with Page:	Менять размер вместе со страницей:
+	Resize:	Изменить размер:
+	Restart Numbers at This Level After:	Начинать нумерацию на этом уровне заново после:
+	Restore Frame Size	Восстановить размер рамки
+	Reverse Column	Столбец в обратном порядке
+	Reverse Path	Обратить контур
+	Reverse Row	Строка в обратном порядке
+	Right-aligned tab	Табуляция по правому краю
+	Right-to-Left Mark	Метка «справа налево»
+	Right-to-Left Paragraph Direction	Направление абзаца справа налево
+	Right/Bottom	Справа/снизу
+	Roman Baseline	Римская базовая линия
+	Roman Italics	Латинский курсив
+	Roman Word Break	Разрыв латинских слов
+	Rotate Roman Characters in Vertical Text	Поворачивать латинские знаки в вертикальном тексте
+	Rotate Tool	Инструмент «Поворот»
+	Rounded	Скруглённый
+	Rows and Columns…	Строки и столбцы…
+	Rows:	Строки:
+	Ruby Adjusts Leading	Руби меняют интерлиньяж
+	Ruby Color	Цвет руби
+	Ruby Font and Size	Шрифт и размер руби
+	Ruby Overhang:	Свисание руби:
+	Ruby Placement and Spacing	Размещение и интервалы руби
+	Ruby Type:	Тип руби:
+	Rule:	Линейка:
+	Ruler Zero Point	Нулевая точка линеек
+	Same as Previous Document in the Book	Как в предыдущем документе книги
+	Sample	Образец
+	Sample Color (Eyedropper)	Взять образец цвета (пипетка)
+	Sans Serif	Без засечек
+	Save Document Preset	Сохранить набор настроек документа
+	Save Document Preset As:	Сохранить набор настроек документа как:
+	Save Export Preset	Сохранить набор настроек экспорта
+	Save Preset	Сохранить набор
+	Save documents as:	Сохранять документы как:
+	Saved Presets	Сохранённые наборы
+	Saving	Сохранение
+	Scale Tool	Инструмент «Масштаб»
+	Scale for Descenders	Масштабировать под нижние выносные элементы
+	Scissors Tool	Инструмент «Ножницы»
+	Script	Сценарий
+	Section Marker:	Маркер раздела:
+	Section Prefix:	Префикс раздела:
+	Select Anchored Object	Выделить привязанный объект
+	Select Cell	Выделить ячейку
+	Select Guide	Выделить направляющую
+	Select Page	Выделить страницу
+	Select Paragraph	Выделить абзац
+	Select Parent Page	Выделить шаблон
+	Select Sentence	Выделить предложение
+	Select Story	Выделить материал
+	Select Text Unit	Выделить единицу текста
+	Select; drag to move the selection to another layer	Выделить; перетащите, чтобы переместить выделенное на другой слой
+	Selected Text	Выделенный текст
+	Separating…	Цветоделение…
+	Separations	Цветоделения
+	Serif	С засечками
+	Sesame Dot	Точка «кунжут»
+	Set Anchor	Задать привязку
+	Set Attribute	Задать атрибут
+	Set Composite Font	Задать составной шрифт
+	Set OpenType Features	Задать функции OpenType
 	Set font size limits	Задать пределы размера шрифта
+	Settings for:	Параметры для:
+	Shadow:	Тень:
+	Sharp	Острый
+	Shatai	Сятай
+	Shear Tool	Инструмент «Наклон»
+	Shortcut Sets	Наборы сочетаний клавиш
+	Show CJK Features	Показывать функции CJK
+	Show Layer	Показывать слой
+	Show Parent Page Overlay	Показывать наложение страницы-шаблона
+	Show Recently Added	Показать недавно добавленные
+	Show Right-to-Left Features	Показывать функции письма справа налево
+	Show Similar Fonts	Показать похожие шрифты
+	Show Styles	Показать начертания
+	Show Thumbnails	Показывать миниатюры
+	Show Vertically	Показывать вертикально
+	Show the Typography panel	Показать панель «Типографика»
+	Show/Hide Document Grid	Показать/скрыть сетку документа
+	Shows the plates the exported PDF prints.	Показывает печатные формы, которые выводит экспортированный PDF.
+	Shrink Ruby Width Automatically	Автоматически сужать руби
+	Similar to {family}	Похожие на {family}
+	Simplified Chinese Kinsoku	Кинсоку для упрощённого китайского
+	Simplified Chinese Punctuation	Пунктуация упрощённого китайского
+	Single Paragraph Style	Один стиль абзаца
+	Skip Loaded Image	Пропустить загруженное изображение
+	Slab Serif	С брусковыми засечками
+	Small Black Circle	Маленький чёрный кружок
+	Small Sample Text Size	Мелкий размер образца
+	Small White Circle	Маленький белый кружок
+	Smooth Tool	Инструмент «Сглаживание»
+	Soft Kinsoku	Мягкое кинсоку
+	Softer	Более мягкий
+	Sort Entries in Alphabetical Order	Сортировать элементы по алфавиту
+	Source:	Источник:
+	Space After Span:	Отбивка после объединения:
+	Space After Split:	Отбивка после разделения:
+	Space Around	Отступы вокруг элементов
+	Space Before Span:	Отбивка перед объединением:
+	Space Before Split:	Отбивка перед разделением:
+	Space Between	Равные промежутки между элементами
+	Space Evenly	Равномерные промежутки
+	Span Columns	Объединение колонок
+paragraphLayout	Span Columns	На все колонки
+	Span Columns…	Объединение колонок…
+	Special Characters	Специальные символы
+	Spine	Корешок
+	Split Column	Разделение колонки
+paragraphLayout	Split Column	Разделить колонку
+	Split Document	Разделение документа
+	Spread:	Расширение:
+	Start	В начале
+	Start #	Начальный №
+	Start At	Начать с
+	Start Chapter Numbering at:	Начинать нумерацию глав с:
+	Start Opacity:	Начальная непрозрачность:
+	Start Page Numbering at:	Начинать нумерацию страниц с:
+	Start Paragraph:	Начинать абзац:
+	Start Row	Начальная строка
+	Start Section	Начать раздел
+	Stop Preview	Завершить предпросмотр
+	Story Editor — {count} words	Редактор материала: слов {count}
+	Story Options	Параметры материала
+	Story {story} ← story {parent}	Материал {story} ← материал {parent}
+	Stroke Behind Fill	Обводка под заливкой
+	Stroke Weight	Толщина обводки
+	Strokes and Fills…	Обводки и заливки…
+	Style name column divider	Разделитель столбца имён стилей
+	Styles in Table of Contents	Стили в оглавлении
+	Stylistic Alternates	Стилистические варианты
+	Stylistic Set	Стилистический набор
+	Subject:	Тема:
+	Suppress Text Wrap When Layer is Hidden	Отключать обтекание, когда слой скрыт
+	Swap Fill and Stroke	Поменять заливку и обводку
+	Swap Text Fill and Stroke	Поменять заливку и обводку текста
+	Swatch Name:	Имя образца:
+	Swatch Options	Параметры образца
+	Swatch Options…	Параметры образца…
+	Tab Position:	Позиция табуляции:
+	Tab aligned on a character	Табуляция по знаку
+	Table Styles	Стили таблиц
+	Tablet 1024 × 1366	Планшет 1024 × 1366
+	Tan	Желтовато-коричневый
+	Tate-chu-yoko Digits:	Цифр в тате-тю-ёко:
+	Tate-chu-yoko Settings	Параметры тате-тю-ёко
+	Teal	Сине-зелёный
+	Technique:	Метод:
+	Text After:	Текст после:
+	Text Anchor	Текстовый якорь
+	Text Color	Цвет текста
+	Text…	Текст…
+	The affected page contains objects. Delete the page anyway?	На этой странице есть объекты. Всё равно удалить страницу?
+	The affected pages contain objects. Delete the pages anyway?	На этих страницах есть объекты. Всё равно удалить страницы?
+	The document has one layout: all its pages are exported.	В документе один макет: экспортируются все его страницы.
+	The object changes height as the page changes height. Click to lock the object height.	Высота объекта меняется вместе с высотой страницы. Щёлкните, чтобы зафиксировать высоту объекта.
+	The object changes width as the page changes width. Click to lock the object width.	Ширина объекта меняется вместе с шириной страницы. Щёлкните, чтобы зафиксировать ширину объекта.
+	The object's height is locked. Click to let the object change height as the page changes height.	Высота объекта зафиксирована. Щёлкните, чтобы она менялась вместе с высотой страницы.
+	The object's width is locked. Click to let the object change width as the page changes width.	Ширина объекта зафиксирована. Щёлкните, чтобы она менялась вместе с шириной страницы.
+	The selected fonts have no OpenType features.	У выбранных шрифтов нет функций OpenType.
+	These settings are saved as you change them; Cancel doesn't undo them.	Эти настройки сохраняются по мере изменения; «Отмена» их не отменяет.
+	This document uses unavailable fonts. Choose replacements, or select Done to continue with fallback fonts.	В документе есть недоступные шрифты. Выберите замену или нажмите «Готово», чтобы продолжить с замещающими шрифтами.
+	This page	Эта страница
+	This page is	Эта страница:
+	This story was edited in the layout: you'll be asked before those edits are replaced	Этот материал редактировался в макете: перед заменой этих правок будет задан вопрос
+	This style is in use. Text using it will be reassigned to:	Этот стиль используется. Тексту с ним будет назначен стиль:
+	This swatch can't be edited.	Этот образец нельзя изменить.
+	Thread Text Frames	Связать текстовые рамки
+	Tight	Плотный
+	Title:	Заголовок:
+	To Body	В основную часть
+	To Footer	В нижний колонтитул
+	To Header	В заголовок
+	To Header Columns	В столбцы заголовка
+	Toggle Fill and Stroke	Переключить заливку/обводку
+	Toggle Presentation	Переключить режим презентации
+	Toggle Text and Cell Selection	Переключить выделение текста и ячеек
+	Top Edge:	Верхний край:
+	Top Left:	Вверху слева:
+	Top Right:	Вверху справа:
+	Traditional Chinese Kinsoku	Кинсоку для традиционного китайского
+	Traditional Chinese Punctuation	Пунктуация традиционного китайского
+	Transform Anchored Image Content	Трансформировать содержимое привязанного изображения
+	Transparency Flattener	Сведение прозрачности
+	TrueType font	Шрифт TrueType
+	Type on a Path Tool	Инструмент «Текст по контуру»
+	US Business Card	Визитка США
+	Unembed Link…	Отменить встраивание связи…
+	Unlimited	Без ограничения
+	Unlock Zero Point	Разблокировать нулевую точку
+	Unsaved Changes	Несохранённые изменения
+	Until	До
+	Up/Down Position:	Положение сверху/снизу:
+	Update Data Source	Обновить источник данных
+	Update check is not supported in the web browser.	Проверка обновлений в веб-браузере не поддерживается.
+	Updates are managed by {who}.	Обновлениями управляет {who}.
+	Use Custom Baseline Grid	Своя сетка базовых линий
+	Use Document Bleed Settings	Параметры выпуска под обрез из документа
+	Use Document Style Definition	Взять определение стиля из документа
+	Use File Defaults	Значения по умолчанию из файла
+	Use OpenType Pro Ruby Glyphs	Использовать глифы руби OpenType Pro
+	Use Paragraph Gyoudori	Использовать гёдори абзаца
+	Validate from Root Element	Проверить от корневого элемента
+	Variable font	Вариативный шрифт
+	Version copied	Версия скопирована
+	Vertical Justification	Вертикальное выравнивание
+	Vertical Spacing	Вертикальный интервал
+	Vertical Type on a Path Tool	Инструмент «Вертикальный текст по контуру»
+	View Options	Параметры просмотра
+	Visible	Видимый
+	Warichu Settings	Параметры варитю
+	Warichu Size:	Размер варитю:
+	Web 1024 × 768	Веб 1024 × 768
+	Web 1366 × 768	Веб 1366 × 768
+	Web 1920 × 1080	Веб 1920 × 1080
+	White Circle	Белый кружок
+	White Sesame Dot	Белая точка «кунжут»
+	White Triangle	Белый треугольник
+	Word	Слово
+	World-Ready Paragraph Composer	Универсальный компоновщик абзацев
+	World-Ready Single-line Composer	Универсальный построчный компоновщик
+	Wrap Content	Переносить содержимое
+	X Offset:	Смещение по X:
+	Y Offset:	Смещение по Y:
+	Your Recent Items	Недавние элементы
+	[Custom]	[Пользовательский]
+	[Default]	[По умолчанию]
+	[No Language]	[Без языка]
+	dropcap	буквица
+	image editing	редактирование изображений
+	layer	слой
+	layers	слои
+	motion graphics and visual effects	моушн-графика и визуальные эффекты
+	not separated	цветоделение не выполнено
+	photo library and raw development	фототека и проявка RAW
+	reading, organizing and protecting PDFs	чтение, упорядочивание и защита PDF
+	the default printer	принтер по умолчанию
+	vector illustration	векторная иллюстрация
+	video editing, color and sound	монтаж видео, цвет и звук
+	{contributors} contributors · {commits} commits	Участников: {contributors} · коммитов: {commits}
+	{count} conflict(s): {names}	Конфликтов: {count}: {names}
+	{label}: {name} (double-click: Color Picker)	{label}: {name} (двойной щелчок: выбор цвета)
+	{name}: import cancelled while a dialog is open; choose the file again	{name}: импорт отменён, пока открыто диалоговое окно; выберите файл ещё раз
+	{name}: {count} step(s) done	{name}: выполнено шагов: {count}
+	« Add	« Добавить
+	“{}” has been edited in this layout. Updating replaces those edits with the text from the file.	«{}» редактировался в этом макете. При обновлении эти правки будут заменены текстом из файла.
+	“{}” has changes that are not saved. Save them before closing?	В «{}» есть несохранённые изменения. Сохранить их перед закрытием?
