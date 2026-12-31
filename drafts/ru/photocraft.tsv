@@ -1723,3 +1723,1193 @@
 @plural	{size} byte on disk|{size} bytes on disk
 @plural	{what}: {n} file failed|{what}: {n} files failed
 	“{name}” was not exported: its replacement file was not found. Export the remaining data sets?
+	#{number} Color Readout
+	150 frames @ 30 fps
+	16-bit (0-32768)
+	32-Bit Preview Options
+	32-bit (0.0-1.0)
+	8 bits per channel
+	8-bit (0-255)
+	A Calculations source or the target changed. Return to the original document or reopen the dialog.
+	A PDF can't hold this document's color mode. Convert the document with Image > Mode and save again.
+	A RAW Develop preset needs a name.
+	A click with the Zoom tool also moves the clicked point to the middle of the view.
+	A floating document window dropped on the document tabs becomes a tab; hold Ctrl (Cmd on Mac) while dragging for the opposite.
+	A haptics-supporting device, Windows 11 build 28000 or later, and the Windows setting for Haptic Signals must all be present.
+	A new type layer starts with sample words you can type over.
+	A pen's pressure, tilt and rotation shape the stroke; off, a pen paints like a mouse.
+	A plain PDF for viewing and for printers that don't ask for PDF/X. The image keeps its color and its embedded profile.
+	A plain PDF keeps the document's color. Choose a PDF/X standard to set the printer's output condition and the bleed.
+	A purge cannot be undone. Purge anyway?
+	A quick throw with the Hand tool keeps the document gliding after you let go.
+	A {bleed} mm bleed leaves no trim on this {width} × {height} mm page.
+	Action `{action}` was not saved: its step {step} converts to Bitmap with a chosen Diffusion Dither grain, which an Actions file can't hold
+	Action `{action}` was not saved: its step {step} duplicates a layer into an artboard, which an Actions file can't hold
+	Action `{action}` was not saved: its step {step} pastes at the copied place, which an Actions file can't hold. Record the paste with the whole canvas in view.
+	Active?
+	Add a new adjustment
+	Add an XMP file created with Save Settings in RAW Develop.
+	Add new adjustment
+	Add to Selection
+	Additional Plug-ins
+	Adjustment Brush Tool
+	Advanced Character Formats
+	Advanced Graphics Processor Settings
+	Advanced Settings…
+	After First:
+	Album
+	Algorithms
+	Align To
+	Align UI according to OS settings
+	Alpha Mode
+	Also split words that start with a capital letter
+	Alternate Tape Name
+	Alternate Timecode
+	Always Create Smart Objects when Placing
+	Always Save
+	An open document whose file another program changed is read again by itself. One with unsaved changes asks first.
+	Angle – the direction of the measured line, or the angle between the protractor's two lines, in degrees.
+	Animated Zoom
+	Another character style already has this name. Type a different one.
+	Another question is open.
+	Another question is open. Answer it first, then choose Convert to Profile again.
+	Answer the open question first, then delete the brush presets again.
+	Answer the open question first, then delete the pattern again.
+	Answer the open question first, then load the styles again.
+	Answer the open question first, then load the type styles again.
+	Answer the open question first, then merge the spot channel again.
+	Answer the open question first, then turn off Content Credentials again.
+	Apply effect at canvas bounds
+	Apply or reset the Remove strokes first
+	Are you sure you want to reset preferences when quitting PhotoCraft?
+	Area – the size of the feature, in squared scale units.
+	Arrow Keys Rotate Brush Tip
+	Arrow-key nudges made in quick succession become one History step.
+	Artboard Size
+	As in the document
+	Ask Before Saving Layered TIFF Files
+	Ask When Saving
+	Audio Data
+	Auto Color Correction Options
+	Auto Leading:
+	Auto Options…
+	Auto can't measure this image: its algorithms need all channels of an RGB image.
+	Auto has nothing to measure: the target has no pixels.
+	Auto show the Home Screen
+	Auto-Collapse Iconic Panels
+	Auto-Select Parameter
+	Auto-Update Open File-based Documents
+	Automatic detection of Bulleted and Numbered lists while typing
+	Automatically Save Recovery Information Every
+	Autosave is available.
+	Autosave is off while background saving is off.
+	Available Camera Models
+	Available RAM: {ram} MB
+	Available while text is edited
+	Available while the text of a type layer is edited
+	BMP Options:
+	Based on
+	Basic Character Formats
+	Beep When Done
+	Before Last:
+	Bicubic (best for smooth gradients)
+	Bicubic Auto
+	Bicubic Sharper (best for reduction)
+	Bicubic Smoother (best for enlargement)
+	Black Color
+	Black clip
+	Blend mode: {mode}
+	Bottom off
+	Bottom on
+	Brush presets deleted.
+	Bullets and Numbering
+	Burasagari
+	Cache Levels:
+	Cache Tile Size:
+	Cache layers above the active layer, for potentially improved compositing performance.
+	Calculating file size…
+	Camera-Matched Rendering
+	Cannot erase to history because the source history state has no matching channel.
+	Cannot erase to history because the source history state has no matching mask.
+	Cannot start printer discovery: {error}
+	Canvas Color, Canvas Border: Standard Screen Mode, Full Screen with Menus, Full Screen, Artboards
+	Canvas Height
+	Canvas Width
+	Change the canvas to landscape orientation
+	Change the canvas to portrait orientation
+	Changes made since it was last saved will be lost.
+	Channel 1
+	Channel 2
+	Channel 3
+	Channel 4
+	Channel depth of the document
+	Character Style Options
+	Characters the chosen font has no shape for are drawn with a font that has them.
+	Check Spelling as You Type
+	Choose a RAW Develop settings file with supported adjustments and no crop.
+	Choose an algorithm that is available
+	Choose an editor executable first
+	Choose how the original image is shown
+	Choose settings in RAW Develop for the first RAW image and use them for this run.
+	Choose the script file that runs when the event happens. Browse… opens a file picker for script files.
+	Circularity – how close the shape of the feature is to a circle.
+	Clear search
+	Click to select neighboring pixels of a similar color, or drag a selection outline to move it; Shift, Alt and Ctrl add options.
+	Click to select neighboring pixels of a similar color, or drag a selection outline to move it; Shift, Option and Command add options.
+	Clip highlights
+	Clip shadows
+	Clip:
+	Close Advanced Graphics Processor Settings first.
+	Close Comparison
+	Close Search
+	Close the save dialog first.
+	Closes expanded icon panels when you click outside them.
+	Color Conversion
+	Color of the document's Background layer
+	Colour sliders preview the colours each position would give.
+	Column Size
+	Column size used for Crop and Image Size
+	Combine Slices
+	Combines the layers on several processor cores at once, which is usually faster. Switch it off if images look wrong. Applies at once.
+	Comparing with the original image.
+	Comparison Line
+	Comparison closed.
+	Composer
+	Compressor
+	Constrain Path Dragging
+	Contents
+	Contours
+	Contract By
+	Contract Selection
+	Controls
+	Convert to destination
+	Copied SVG
+	Copied pixels can be pasted into other apps too.
+	Copy found no pixels: the selected area is empty.
+	Could not complete the Box Blur command because the selected area is empty.
+	Could not complete the Minimum command because the selected area is empty.
+	Could not complete the command because the selected area is empty.
+	Could not complete your request because the layer is locked:
+	Could not complete your request because the target layer is hidden.
+	Could not flip because linked layers are locked.
+	Could not flip because the layer is locked.
+	Could not rotate because linked layers are locked.
+	Could not rotate because the layer is locked.
+	Could not use the Convert Point tool because the layer is locked.
+	Could not use the Direct Selection tool because the layer is locked.
+	Could not use the magic eraser because it does not work with alpha channels.
+	Could not use the magic eraser because the target channels do not cover the composite.
+	Count – how many features, ruler lines or visible count markers were measured.
+	Create New Fields By
+	Create new layer when brushing
+	Creation Date
+	Creator Tool
+	Custom Shape
+	Cut found no pixels: the selected area is empty.
+	Cutting a path segment is not supported yet. Select its anchor points instead.
+	Cylinder
+	Data Sets as Files is unavailable on the web
+	Date and Time – when the measurement was made.
+	Default for Selected Camera
+	Delete Brush Presets
+	Delete Current Preset
+	Delete Pattern
+	Delete Preset...
+	Delete Slice
+	Delete selected character styles?
+	Delete selected paragraph styles?
+	Delete the character style "{name}"?
+	Delete the comp "{name}"?
+	Delete the paragraph style "{name}"?
+	Delete the pattern "{name}"?
+	Delete the workspace “{name}”? Changes to its layout are discarded. Restore Default Workspaces in Preferences › Workspace brings it back.
+	Delete the workspace “{name}”? This cannot be undone.
+	Desired
+	Detected Graphics Processor:
+	Deuteranopia
+	Develop Defaults
+	Disable brush opacity based on HUD vertical movement
+	Divide Slice…
+	Document Type
+	Document Window
+	Document – the document the measurement was made in.
+	Document: {profile}
+	Don't Rasterize
+	Double Click Layer Mask Launches Select and Mask Workspace
+	Double-clicking a layer mask thumbnail opens Select and Mask; off, it opens the mask's Properties.
+	Drag a box, or click its four corners, to set the area to crop.
+	Drag to move the box. Enter applies the transform; Escape cancels it.
+	Drag to move the box. Return applies the transform; Escape cancels it.
+	Drag to move the crop area. Enter applies the crop; Escape cancels it.
+	Drag to move the crop area. Return applies the crop; Escape cancels it.
+	Drag to paint with the loaded colors. Shift, Alt and Ctrl change the brush options.
+	Drag to paint with the loaded colors. Shift, Option and Command change the brush options.
+	Drag to rotate the crop area. Enter applies the crop; Escape cancels it.
+	Drag to rotate the crop area. Return applies the crop; Escape cancels it.
+	Drag to skew the crop area. Enter applies the crop; Escape cancels it.
+	Drag to skew the crop area. Return applies the crop; Escape cancels it.
+	Dragging a corner handle scales freely, and Shift keeps the proportions; off, it is the other way round.
+	Dragging up or down while resizing a brush on the canvas leaves its opacity as it is.
+	Dragging up or down while resizing a round brush on the canvas changes its hardness; off, it changes opacity.
+	Draws a faint dot pattern on the area around the document; off, it is one flat colour.
+	Draws the canvas on the graphics card when one works here, and on the processor otherwise. Applies at next launch; turning it off also moves RAW Develop to the processor at once.
+	Drive
+	Duplicate Image
+	Duplicate merged layers only
+	Edit Description
+	Edit Log Items
+	Edit Slice Options…
+	Edit...
+	Editor
+	Effect Cache (MB)
+	Enable Flick Panning
+	Enable Floating Document Window Docking
+	Enable Generator Plug-Ins.
+	Enable Gestures
+	Enable Haptic Feedback
+	Enable Missing Glyph Protection
+	Enable Narrow Options Bar
+	Enable Type layer glyph alternates
+	Enable haptic feedback for supported pointer devices
+	Engineer
+	Enhance Brightness and Contrast
+	Enhance Monochromatic Contrast
+	Enhance Per Channel Contrast
+	Enter a valid date, such as 2024, 2024-05 or 2024-05-06.
+	Enter both a width and a height.
+	Enter the path of the script file that runs when the event happens.
+	Error messages, legal consent requests and other messages the app needs.
+	Europe General Purpose 3
+	Europe Prepress 3
+	Europe Web/Internet 2
+	Even Lines
+	Every built-in workspace is available again.
+	Executable
+	Expand By
+	Expand Selection
+	Export Clipboard
+	Export preview
+	Exporting gradients is not available yet
+	Factory Default
+	Feather Radius (pixels):
+	Feather Selection
+	Fewest letters of a word carried to the next line
+	Fewest letters of a word kept in front of its hyphen
+	Field Order
+	File Compatibility
+	File Saving Options
+	Fill Empty Area With
+	Fill new type layers with placeholder text
+	Fill selection
+	Fill: {fill}%
+	Filter Mask
+	Find Dark & Light Colors
+	Find tools, help, and more
+	Finish the current RAW dialog before starting Image Processor.
+	Fit Artboard on Screen needs a selected artboard or a selected layer inside one.
+	Fit Layer(s) on Screen needs a selected layer.
+	Fit to screen
+	Fits a placed image that is larger than the document to the document's size.
+	Fix Blue/Yellow Fringe
+	Fix Red/Cyan Fringe
+	Flatten layers?
+	Flattening the image discards its hidden layers. Flatten it anyway?
+	Font Menu
+	Fonts made for other scripts are listed by their English name instead of their own.
+	For print: all color is CMYK or gray, converted to the printer's output condition. Needs an ICC version 2 profile.
+	For print: color is converted to the output condition or keeps its own profile. Takes ICC version 2 and 4 profiles.
+	For print: like PDF/X-1a, but color may also keep its own profile for the printer to convert. Needs ICC version 2 profiles.
+	Foreground Composite Caching
+	Free Space
+	Generator
+	Genre
+	Global Opening Default
+	Glyph Scaling:
+	Go to first frame
+	Gradient {name} saved
+	Gradient {name} saved without its colour midpoints and stop transparency, which presets do not keep
+	Graphics Processor Settings
+	Graphics Processor Settings: Use Graphics Processor
+	Graphics Processor Settings: Use Graphics Processor, Advanced Settings and GPU Backend
+	Graphics Processor Settings: Use Graphics Processor, Advanced Settings, GPU Backend and GPU Adapter
+	Gray Value (Maximum) – the lightest gray value in the feature.
+	Gray Value (Mean) – the average gray value of the feature.
+	Gray Value (Median) – the middle gray value of the feature.
+	Gray Value (Minimum) – the darkest gray value in the feature.
+	Greyed options are not supported yet. OK runs Auto with the chosen algorithm.
+	Grid Colors:
+	Guides Color
+	Gutter Unit
+	Gutter width used for Crop and Image Size
+	Gutter:
+	HUD Color Picker
+	Haptic Response
+	Has a histogram
+	Height is not a number. Enter a number from 0 to 300000 px.
+	Height – the height of the feature, in scale units.
+	Heptagon (7)
+	Hex color
+	Hexagon (6)
+	Histogram – the distribution of the gray values of the feature.
+	History & Cache
+	History & Content Credentials
+	History States:
+	Hold the pointer over a tool or feature to reveal its location in the app.
+	Horizontal Perspective
+	Hover layer bounds
+	How Image Size and transforms work out new pixels, unless you choose another way there.
+	How long a notice stays on screen before it closes by itself.
+	How much graphics memory the canvas may keep for layers and effects, in MB; 0 picks an amount for you. Applies at once.
+	How much memory layer effects may keep so they redraw faster, in MB. Applies at once.
+	How this row marks the edge of the document against the area around it.
+	Hue Strip (Large)
+	Hue Strip (Medium)
+	Hue Strip (Small)
+	Hue Wheel
+	Hue Wheel (Large)
+	Hue Wheel (Medium)
+	Hue Wheel (Small)
+	Hyphen Limit:
+	Hyphenate Capitalized Words
+	Hyphenation Zone:
+	Iconography
+	Ideal Range: {low}-{high} MB
+	Ignore EXIF Profile Tag
+	Ignore Rotation Metadata
+	Ignore Selection when Applying Adjustment
+	Image Interpolation
+	Image Previews
+	Image Processor was canceled before processing any files.
+	Import RAW Develop Preset…
+	Imported {name}
+	Include Pattern
+	Increase Strength to smooth grain. Higher values can soften fine details.
+	Increases the size of document tabs.
+	Installed Plug-ins
+	Instrument
+	Integrated Density – the sum of the gray values of the feature.
+	International Paper
+	Intersect with Selection
+	Inverse Image
+	It holds no names, file paths or pictures, and nothing is sent. You save the report and decide whether to share it.
+	JPEG Options:
+	Japan Color for Newspaper
+	Japan General Purpose 2
+	Japan Magazine Advertisement Color
+	Japan Prepress 2
+	Japan Web/Internet
+	Keep the document's color
+	Kinsoku Shori Type
+	Label – the name of the measurement.
+	Large Tabs
+	Layer thumbnails frame the layer's own pixels instead of the whole canvas.
+	Layers aren't kept. Simple type and shapes on top can stay vector; the rest is flattened. Keep the document as .pcraft or .psd to edit it later.
+	Learn more about export options.
+	Least extra space between letters, in percent of the font's own space
+	Leave the Home screen to rename a layer.
+	Left off
+	Left on
+	Length – the length of the measured line, or the sum of the protractor's two lines, in scale units.
+	Let PhotoCraft Use:
+	Let long words break at the end of a line
+	Lets the document scroll past the edges of the window.
+	Lets touch gestures on a touch screen or trackpad pan and zoom the document.
+	Letter Spacing:
+	Level-based
+	Line spacing of text with automatic leading, in percent of the type size
+	Linux Display Server
+	Lists recently opened files on the Home screen; File › Open Recent keeps them either way.
+	Lists the built-in workspaces you deleted again.
+	Live previews of large documents draw from a smaller copy while you adjust: faster, but blocky when zoomed in. Applies at once.
+	Load Character Styles
+	Load Character Styles…
+	Load Levels Preset…
+	Load Paragraph Styles
+	Load Paragraph Styles…
+	Local (Adaptive)
+	Local (Perceptual)
+	Local (Selective)
+	Location coach marks
+	Log (*.txt)
+	Log Comment
+	Looks for a newer release once each time PhotoCraft starts.
+	Low Resolution Previews
+	Lowers the amount by 1% of the available RAM.
+	MB ({percent}%)
+	Makes the whole interface larger or smaller.
+	Manage Plugins
+	Max. Radius
+	Maximize PSD and PSB File Compatibility
+	Maximum Offset
+	Measurement
+	Memory Usage: Let PhotoCraft Use, Available RAM and Ideal Range
+	Minimum: 0, Maximum: 9.99
+	Minimum: 1, Maximum: 200
+	Mobile App Design
+	More Options
+	Most extra space between letters, in percent of the font's own space
+	Most lines in a row that may end with a hyphen
+	Multithreaded compositing
+	Narrowest letters may be drawn, in percent of their own width
+	Narrowest space between words, in percent of the font's own space
+	Nearest Neighbor (preserve hard edges)
+	Never Save
+	New Character Style
+	New Document Preset Resolutions
+	New Paragraph Style
+	New Window for {name}
+	New type starts at a size that suits the document's resolution and the zoom.
+	No CMYK profile is installed. Install the printer's profile on this computer and save again.
+	No RAW Images Open
+	No brush shown in the list is selected. Show the brush to delete and select it first.
+	No plug-ins are installed.
+	No results found for "{text}"
+	No source point is set. Alt-click the image with the Clone Stamp or Healing Brush to set one.
+	No source point is set. Option-click the image with the Clone Stamp or Healing Brush to set one.
+	No type styles were loaded
+	No vertical type layer is selected.
+	North America General Purpose 2
+	North America Newspaper
+	North America Prepress 2
+	North America Web/Internet
+	Not available here. Save and delete presets in the New Document window.
+	Not supported yet.
+	Note
+	Nothing was converted because the document or its selected layers changed.
+	Notices in the corner of the window close by themselves unless the pointer rests on them.
+	Notifications
+	Number Of Tiles
+	Number of Beats
+	Number of Recent Fonts to Display
+	Object Finder Mode
+	Octagon (8)
+	Odd Lines
+	On, Esc keeps the text you typed; off, Esc throws the changes away.
+	Opacity: {opacity}%
+	Open Documents as Tabs
+	Open First Image to Apply Settings
+	Open as Smart Object
+	Open in RAW Develop
+	OpenType Features
+	Opening Default
+	Opening Default for {camera}
+	Opens a toolbar button's group of tools as soon as the pointer is over it.
+	Opens documents in tabs instead of separate floating windows.
+	Opens the menus of the menu bar toward the left when Windows is set to right-handed menus.
+	Original Only
+	Outline Fill Tool
+	Override the global opening default for selected camera models.
+	PDF Options:
+	PDF/X leaves out the spot channels ({names}). A plain PDF keeps them as spot plates.
+	PNG-24 Options:
+	PNG-8 Options:
+	PSB large document
+	PSD Options:
+	PSD document
+	Painting on a Smart Object or type layer goes into a new layer above it; off, PhotoCraft asks to rasterize it.
+	Paste As:
+	Pentagon (5)
+	Performance Report
+	Performance report cancelled
+	Performance report copied
+	Performance report ready
+	Performance report saved
+	Perimeter – the length of the feature's outline, in scale units.
+	PhotoCraft cannot read "{name}" as footage.
+	PhotoCraft times a fixed set of operations on a test picture, first in the background and then in this window. This usually takes less than a minute, on a slow computer up to about three. Please leave the mouse and keyboard alone until it is done; Esc stops it.
+	Pica size definition
+	Pixel Aspect Ratio Correction stretches the view as a preview only. Turn it off to see the image at its best quality.
+	Placed files become Smart Objects; off, they become pixel layers.
+	Places a file at once, without the transform box to size and turn it first.
+	Placing is not available for Bitmap documents.
+	Plays a sound when a long operation ends.
+	Plug-ins you install are listed here, ready to run.
+	Point/Pica Size
+	Points placed by vector tools and transforms land on whole pixels.
+	Polar to Rectangular
+	Preferred extra space between letters, in percent of the font's own space
+	Preferred space between words, in percent of the font's own space
+	Preferred width of letters, in percent of their own width
+	Press Enter to select the top tool or feature when typing in the search field. When turned off, pressing Enter shows all results.
+	Pressing a tool's shortcut again moves to the next tool of its group only while Shift is held.
+	Prev
+	Primaries
+	Print Resolution
+	Print Resolution Unit
+	Printer discovery is not available in the browser
+	Printer discovery is still running. Close and reopen Print after it finishes to try again.
+	Printer discovery stopped without a result
+	Promote to User Slice
+	Protanopia
+	Puppet Warp ended because the selection changed; start it again on the new selection
+	Quick Export Color Space
+	Quick Export Format
+	Quick Export Location
+	Quick Export Metadata
+	Quick select
+	RAW Develop Settings
+	RAW Develop belongs to a different document
+	Raises the amount by 1% of the available RAM.
+	Reads the pen through the tablet driver's WinTab instead of Windows Ink; turn off Windows Ink in the tablet's utility first. Takes effect after PhotoCraft restarts.
+	Recent File List Contains
+	Recovery Interval
+	Rectangular to Polar
+	Reduce the block edges left by JPEG compression and the halos along them. Halos around edges inside a block stay unchanged.
+	Release Date
+	Reloaded the footage
+	Reloaded {name}: it changed on disk
+	Remove Distortion
+	Remove Selected Preset
+	Remove all hidden layers from the document?
+	Remove all selected layers from the document?
+	Remove the layer “{layer}” from the document?
+	Remove this preset and reset its camera defaults to Factory Default.
+	Remove unloads the plug-in and deletes its file if it is in PhotoCraft's own plug-in folder. A file in another folder, such as the Additional Plug-ins Folder, stays and can load again the next time PhotoCraft starts.
+	Removed the plug-in {name}
+	Rename gradients in the Gradients panel
+	Replace File
+	Replace gives the document's styles the saved settings. Skip leaves them as they are. Cancel loads none of these styles.
+	Replace gives the document's styles the settings from the file. Skip leaves them as they are.
+	Replace the saved workspace “{name}”? This cannot be undone.
+	Reset Levels
+	Reset Photo Filters
+	Reset Posterize
+	Reset Preferences On Quit / Reset All Warning Dialogs
+	Reset to opened settings
+	Reset {kind}
+	Resize Image During Place
+	Restore Default Workspaces
+	Results for "{text}"
+	Return this adjustment to its settings from when the panel opened the layer. The next click returns it to its default settings.
+	Reveals hidden panels when the pointer reaches their edge of the workspace.
+	Right off
+	Right on
+	Root Note
+	Rulers:
+	Sample Radius
+	Sample Rate
+	Sample Type
+	Save Levels Preset…
+	Save Log Items To
+	Save Log Items To:
+	Save PDF
+	Save Preset...
+	Save as defaults
+	Save in Background
+	Saved color profile unavailable
+	Saved with the RAW defaults; it does not yet change how a raw is converted.
+	Saves changes to the workspace layout so they can be restored at the next launch.
+	Scale Factor – the pixels per scale unit of the measurement scale; empty when the scale is not valid.
+	Scale Units – the unit of the measurement scale.
+	Scale – the measurement scale of the document.
+	Scene
+	Scratch Disk Preferences
+	Screen Angles (Degrees)
+	Screen Resolution
+	Screen Resolution Unit
+	Screen Resolution:
+	Search PhotoCraft
+	Search Preferences
+	Search settings
+	Sections
+	Select location to save processed images
+	Select next note
+	Select previous note
+	Select the brush to delete first.
+	Select the images to process
+	Selecting one character of a type layer offers its other forms in a flyout.
+	Selection Brush Tool
+	Sessions Only
+	Set Cache Levels to 2 or higher for optimum GPU performance.
+	Set Camera Default
+	Set default font size automatically
+	Set the density of the mask
+	Set the feather of the mask
+	Set the height of the frame
+	Set the horizontal position of the frame
+	Set the resolution for new document presets destined for print
+	Set the resolution for new document presets destined for the screen
+	Set the vertical position of the frame
+	Set the width of the frame
+	Setting description
+	Shadow Highlight Settings
+	Shape Layer Via Copy
+	Shape Layer Via Cut
+	Shape bounds
+	Shift, Alt and Ctrl add options.
+	Shift, Option and Command add options.
+	Shortens the Layers panel's menus for a pixel layer; off, they list every entry.
+	Shot Date
+	Shot/Take
+	Show All Effects
+	Show Clipping for Black/White Points
+	Show Font Names in English
+	Show Menu Colors
+	Show Reference Point when using Transform
+	Show Serial Numbers
+	Show Simplified Right Click And Flyout Menus
+	Show Slice Numbers
+	Show Tool Groups on Hover in the Toolbar
+	Show Transformation Values
+	Show more options
+	Shows a short explanation when the pointer rests on a control.
+	Shows each colour channel in its own colour in the Channels panel instead of in grey.
+	Shows each frame without waiting for the display, so strokes follow the pen sooner but the canvas may tear. Applies at next launch.
+	Shows how the graphics card is used and chooses the graphics interface PhotoCraft draws through.
+	Shows the Home screen whenever no document is open.
+	Shows the active document's file name in the window title.
+	Shows the colours given to menu items with Edit › Menus.
+	Shows the point a transform turns and scales around.
+	Simulate Paper & Ink
+	Skip Transform when Placing
+	Slices are locked. To unlock them, turn off View › Lock Slices.
+	Slowest in the window, per frame:
+	Slowest operations:
+	Smaller File
+	Smaller File (8-bit)
+	Smaller File is not available for this color mode and bit depth. Turn on Convert to sRGB to use it.
+	Smaller File requires Metadata: None and Embed Color Profile off.
+	Smooth Selection
+	Smooth Star Indents
+	Smoothness and colour midpoints need at most {count} colour stops
+	Snap Neutral Midtones
+	Snap Vector Tools and Transforms to Pixel Grid
+	Source 1 Layer
+	Source 2 Layer
+	Source – what was measured: a selection, the ruler or the count.
+	Space a line may leave empty at its end before a word is split to fill it
+	Split Left/Right
+	Split Top/Bottom
+	Spring-loaded Tool Shortcuts
+	Square (4)
+	Star Tool
+	Start Timecode
+	Startup
+	Stopped waiting for the file to answer
+	Stretch Mode
+	Subtract from Selection
+	Suggested settings
+	System (Mac OS)
+	System (Windows)
+	TIFF Options:
+	Tape Name
+	Targa Options:
+	Target Colors & Clipping
+	Tempo
+	Text File
+	Text-only tool labels on hover.
+	That gradient is not a preset
+	The Artboards settings take effect only with GPU drawing in RGB documents.
+	The Layers panel filter hides this layer, so it is not selected.
+	The Magic Eraser does not work on channels. Leave Quick Mask, then click again.
+	The active adjustment layer has no layer mask to paint on. Add a layer mask first.
+	The active document changed. Choose Duplicate again.
+	The active document or insertion layer changed. Reopen the dialog.
+	The autosave interval is available.
+	The autosave interval is disabled.
+	The bleed the document already contains on every side. The trim is the page without it.
+	The captured Image Processor parameters are missing.
+	The clipboard changed. Close this dialog and choose Paste again to paste what it holds now.
+	The clipboard holds no image
+	The colors are converted to this profile in the PDF. The document is not changed.
+	The colors keep the document's profile, embedded in the PDF. The printer converts them.
+	The colour of the selected rows in lists and panels; Blue changes only the Pro (Medium Gray) theme.
+	The colour this row gives the area around the document.
+	The current workspace cannot be deleted.
+	The description was typed for a document that is closed, so it was not written and nothing was printed.
+	The description was typed for another document, so it was not written and nothing was printed.
+	The document changed before it could be flattened.
+	The document changed before the comp could be deleted.
+	The document changed. Choose Convert to Profile again.
+	The document changed. Choose Merge Spot Channel again.
+	The document changed. Please load the type styles again.
+	The document changed. Please request deletion again.
+	The document's ICC profile could not be embedded in the PDF.
+	The document's count groups changed, so the Color Picker's colour was not applied.
+	The document's profile ({profile}) can't describe its colors. Choose another with Edit > Assign Profile and save again.
+	The document's profile ({profile}) is ICC version {version}, which {standard} can't embed. Convert the colors, or save PDF/X-4.
+	The document's size, color profile or spot channels changed while the PDF options were open. Save again to check them.
+	The export format changed. Choose Export again to select a destination.
+	The file extension must match the selected export format.
+	The first RAW preview could not be opened separately.
+	The first RAW preview is missing.
+	The first RAW preview was closed; Image Processor did not run.
+	The first image could not be fully developed as RAW.
+	The image is larger than the file. Enter a smaller size or header.
+	The image is saved flattened, without layers, type or transparency. Keep the document as .pcraft or .psd to edit it later.
+	The ink values of the document are kept.
+	The language of menus, panels and dialogs; Auto follows the system.
+	The log file could not be created: {error}
+	The longest pause between two nudges that still joins them into one History step.
+	The most memory PhotoCraft may use for open documents, their History and its caches. The oldest History states go when a document needs more. Applies at once; the memory is not reserved in advance.
+	The options of this tool preset could not be read. The tool keeps its current options.
+	The pattern changed. Choose it again to delete it.
+	The performance report is ready. The file is plain text, so you can read it before you share it, for example in a bug report.
+	The performance report needs the desktop app.
+	The performance report stopped because of an internal error.
+	The report holds the measured times, your processor, memory, graphics card and system version, the settings you changed, your plug-ins, and the size and layer count of open documents.
+	The selected layer will become a smart object, so you can change its filters later.
+	The selected layers will become one smart object, so you can change its filters later.
+	The size of the text in menus, panels and dialogs.
+	The size of the tiles the GPU canvas draws the image in: larger tiles suit large images, smaller ones small images with many layers.
+	The smart filter can't be edited because the layer or its group is locked.
+	The split views are unavailable because this document's color mode or bit depth has changed since it was opened. Only the original is shown.
+	The style needs a name. Type one and try again.
+	The text being edited is in another document
+	The text or selection the dialog was opened on has changed
+	The tool preset changed. Select it again to rename it.
+	The tool preset changed. Select it again.
+	The {set} set could not be loaded: its file was not found.
+	There are no OpenType settings here yet.
+	There are no presets to migrate from an earlier version.
+	There are no workspaces to delete. The current workspace cannot be deleted.
+	There is no open document.
+	These settings aren't available yet.
+	These settings can't be applied yet.
+	These settings can't be applied: {error}
+	This command is unavailable while you compare with the original. Press Esc to leave the comparison.
+	This command isn't available in Quick Mask mode. Leave Quick Mask first.
+	This command works on the layer's pixels. Deselect the path in the Paths panel first.
+	This custom shape can't be added to a shape layer with a path operation: choose New Layer and start the drag without Shift or Alt
+	This glyph has no character that can be inserted into text
+	This save was asked to keep the spot plates, and {standard} has none. Choose None to keep them.
+	This size is too small for the line's arrowheads.
+	This still image is not part of a numbered series.
+	This workspace was already deleted.
+	This workspace was deleted. Restore Default Workspaces in Preferences › Workspace brings it back.
+	Thumbnail
+	Tiff Layers
+	Toggle Guides needs an open Warp grid: a Cylinder warp, Warp over type and a Warp being applied have none
+	Tone
+	Tooltips
+	Top off
+	Top on
+	Track Number
+	Transform controls
+	Transforming pixel layers in Pattern Preview can give unexpected results. For best results, use Smart Objects.
+	Transparency Settings
+	Tree isn't available on a Smart Object.
+	Triangle (3)
+	Trim away
+	Turn off Content Credentials for “{name}”?
+	Turn on Use Graphics Processor to change these settings.
+	Turn the overlay on or off to quickly see the affected areas
+	Turning the scroll wheel zooms the document instead of scrolling it.
+	Typed straight quotation marks become curly opening and closing marks.
+	Typing 1., a), * or - and a space at the start of a paragraph turns it into a numbered, lettered or bulleted list item.
+	U.S. Paper
+	UI Font Size
+	UI Language
+	UI Scaling
+	Unaltered Image
+	Underlines misspelled words while you edit a type layer, without changing the image
+	Units the rulers use
+	Units to use for type
+	Unlink Vector Mask
+	Untitled Brushes.abr
+	Untitled Gradients.GRD
+	Use Auto when a raw has no saved adjustments or selected develop preset.
+	Use ESC key to commit text
+	Use Global Default
+	Use Graphics Processor
+	Use Legacy Free Transform
+	Use Legacy “New Document” Interface
+	Use Less Memory
+	Use Lower Case
+	Use More Memory
+	Use Paintbrush Tip to Erase While Using a Stylus Eraser
+	Use Shift Key for Tool Switch
+	Use Smart Quotes
+	Use Specific Defaults by Camera Model
+	Use Upper Case
+	Use WinTab
+	Use an indexed PNG with up to 256 colors.
+	Use compact export controls. Quick Export settings and files are unchanged.
+	Use legacy “Export As”
+	Use the Note tool to add a note
+	Uses compact options bar controls to leave more room in the workspace.
+	Uses the system's title bar and window buttons instead of PhotoCraft's own.
+	Vary Round Brush Hardness based on HUD vertical movement
+	Vertical Perspective
+	Video Data
+	Video Frame Height
+	Video Frame Width
+	Waiting for the file of {name} to answer (Esc stops waiting)
+	Whether a right-click on the canvas opens the brush picker or erases with the Brush and Eraser.
+	Whether, and at which corner of the pointer, the size, angle or offset of a drag shows while you draw, move, resize or turn.
+	Which color picker opens when you click a color: the system's or PhotoCraft's own.
+	Which display server the window opens on: X11 runs it through XWayland on a Wayland session. Applies at next launch.
+	While dragging a layer with the Move tool, shows only its outline until you let go.
+	White Color
+	White clip
+	Widest letters may be drawn, in percent of their own width
+	Widest space between words, in percent of the font's own space
+	Width Unit
+	Width is not a number. Enter a number from 0 to 300000 px.
+	Width – the width of the feature, in scale units.
+	Windows Ink (default)
+	With a pen tablet, use the active paintbrush tip when erasing with the stylus eraser end.
+	With the Move tool's Auto-Select on, outlines the layer a click would pick.
+	Word Spacing:
+	Words Longer Than:
+	Words up to this length are never split
+	Working CMYK: {profile}
+	You can also change your scratch disks by holding control-alt when launching PhotoCraft.
+	ZIP (lossless)
+	Zoom Clicked Point to Center
+	Zoom Resizes Windows
+	Zoom with Scroll Wheel
+	Zooming in or out with the keyboard shortcuts also resizes the document's window to fit.
+	Zooming with the wheel eases to the new magnification instead of jumping to it.
+	[scaled]
+	adjustment brush
+	background eraser
+	history brush
+	remove tool
+	the file being saved is no longer this document's file; save the document again
+	the settings file was damaged and was kept as {path}
+	{algorithm} is not supported here yet.
+	{app} Edit Log
+	{error} The path a save wrote stays in the document: Edit › Undo, once it can, takes it back.
+	{file} could not be loaded.
+	{format} can't keep everything this document has. Use File › Save a Copy to save it as {format}.
+	{mb} MB ({percent}%)
+	{name} ({n} ch)
+	{name} ({width}×{height}, {n} ch)
+	{name} changed on disk and can't be read: {error}
+	{name}: clip from frame {first} to {last}
+	{name}: no clips
+	{n} fps
+	{n} match
+	{setting}: {page} page
+	{side} pixel icon
+	{size}GB
+	{standard} needs an ICC version 2 or 4 profile. Choose the printer's profile as the destination.
+	{standard} needs an ICC version 2 profile. Choose the printer's profile as the destination, or save PDF/X-4.
+	{text} - see all results
+	{tool} (click and hold to reveal)
+	“{name}” changed on disk. Reload it?
+	“{name}” was not reverted: its file was not found.
+	Actual Size needs a positive document resolution
+	Actual Size needs a positive screen resolution
+	Actual Size needs an open document
+	Add Filter Mask
+	Adjust how much the source color can be modified
+	Adjust how strictly the source structure is preserved
+	Align Bottom Edges
+	Align Horizontal Centers
+	Align Left Edges
+	Align Right Edges
+	Align Top Edges
+	Align Vertical Centers
+	All Formats
+	Allow image rotation, scale and translation.
+	An integer between 0 and 100 is required. Closest value inserted.
+	An integer between 0 and 255 is required. Closest value inserted.
+	An integer between 0 pixel and 500 Pixels is required. Closest value inserted.
+	Another prompt is already open
+	Answer the TIFF, Targa, DDS, JPEG or PDF options before starting another save
+	Append Default Brushes…
+	Are you sure you want to send {name} to the recycle bin?
+gpsData	Area Information
+	Arrange the tools and their groups in the Toolbar list. Tools you rarely use can go to the Extra Tools list; they then share one slot at the end of the toolbar.
+	Artboards Canvas Color
+	Artboards border
+	Artboards color
+	Asset Tags
+gpsData	Bearing
+	Bottom right pixel color
+	Bottom-to-Bottom Leading
+	Bring Shape Forward
+	Bring Shape To Front
+	CMYK 16 bit
+	Camera Data :: Contains the most important TIFF and Exif properties.
+	Camera Information
+	Camera Location
+	Can't delete every anchor of a Type Path
+	Can't use the tool because the layer is locked.
+	Canvas guide color
+	Canvas guide style
+	Changing the mode can change how the layers look. Flatten the image before changing the mode?
+	Check Spelling is already open
+	Check Spelling is already open for another action
+smartSvg	Choose an editor executable first
+	Choose canvas guide color
+	Choose grid color
+	Choose smart guide color
+smartSvg	Choose the application used to edit this SVG:
+	Click to change the keyboard shortcut
+smartSvg	Close a document or stop an SVG editor session before starting another (limit: 8)
+	Color Picker (Path Color)
+	Compare with Original
+	Content-Aware Scale needs a pixel layer
+	Content-Aware Scale only scales: commit or cancel it first
+	Contract Selection…
+	Control by pen pressure requires the use of a pressure sensitive tablet
+	Controlled by the options bar pressure toggle
+	Convert Warp Anchor Point
+	Converted Legacy Tool Presets
+	Converting to another color mode can change how smart objects look. Rasterize the smart objects first?
+	Converting to another profile can change how smart objects look. Rasterize the smart objects first?
+	Core Tools
+	Could not complete the Free Transform command because linked layers are locked.
+	Could not create a new sampler because the maximum number of samplers is 10.
+	Could not fill because it does not work with Indexed Color images (convert image to RGB Color mode to edit).
+	Could not move the artboard because it is locked.
+	Could not nudge the artboard because it is locked.
+	Could not nudge the layer because it is locked.
+	Could not resize the artboard because it is locked.
+	Could not scale: the layer is empty
+	Could not transform because linked layers are locked.
+	Could not transform: the layers are empty
+	Could not use Puppet Warp: no opaque pixels at this density and expansion
+	Could not use the art history brush because the history state lacks a corresponding channel.
+	Could not use the art history brush because the layer is locked.
+	Could not use the art history brush because the target layer is hidden.
+	Could not use the history brush because the current bit depth does not match that of the history state.
+	Could not use the history brush because the current color mode does not match that of the history state.
+	Could not use the move tool because linked layers are locked.
+	Could not use the move tool because the group contains a locked layer.
+	Could not use the {tool} because it does not work with Bitmap images (convert image to Grayscale mode to edit).
+	Could not use the {tool} because it does not work with Indexed Color images (convert image to RGB Color mode to edit).
+	Could not use the {tool} because its group is locked.
+	Could not use the {tool} because more than one layer is selected.
+	Could not use the {tool} because the content of the layer is not directly editable.
+	Could not use the {tool} because the layer is locked.
+	Could not use the {tool} because the pixels in a group cannot be edited without merging the group.
+	Could not use the {tool} because the source is a group.
+	Could not use the {tool} because the target is a group.
+	Could not use the {tool} because the target layer is hidden.
+	Could not warp: the text has no visible type to warp
+	Could not warp: this type has a cylinder that can't be edited. Type > Warp Text can replace it
+	Custom toolbar
+	Default Direction
+@plural	Delete the {n} selected brush preset?|Delete the {n} selected brush presets?
+	Determine the best projection automatically.
+	Developing
+gpsData	Differential correction
+	Direct Selection
+	Disable Content Credentials
+	Discard the color information?
+	Discard the color information? Image > Adjustments > Black & White gives more control over the conversion.
+	Distribute Bottom Edges
+	Distribute Horizontal Centers
+	Distribute Horizontally
+	Distribute Left Edges
+	Distribute Right Edges
+	Distribute Top Edges
+	Distribute Vertical Centers
+	Distribute Vertically
+	Documents must be saved before they can be corrected
+	Drag to move the targeted vector mask
+	Edit Type…
+	Editing a CMYK Channel Mixer (cyan, magenta, yellow and black outputs) is not available in this editor yet; the mixer is kept as it is
+	Enable Content Credentials
+	Essentials (Default)
+	Expand Selection…
+smartSvg	External SVG editing is unavailable
+	Extra Tools
+	Farsi Digits
+	Feather Selection…
+	Fill Color…
+	Fill Pattern…
+	Fill Subpath
+	Filter preview failed
+	Filter preview worker disconnected
+	Find And Replace Text
+smartSvg	Finish the current edit or dialog before editing this SVG Smart Object
+	Flatness:
+	Free Transform is still being applied
+	Free Transform: nothing was prepared
+	Free Transform: the document changed while it was preparing
+	Free Transform: the layer selection changed while it was preparing
+	Full Screen Canvas Color
+	Full Screen border
+	Full Screen color
+	Full Screen with Menus
+	Full Screen with Menus Canvas Color
+	Full Screen with Menus border
+	Full Screen with Menus color
+	Generative fill is not available in PhotoCraft yet, so the Remove tool fills without generative AI
+	Generator Plug-Ins
+	Get More Brushes…
+	Giving the document another profile can change how its layers look. Assign a profile anyway?
+	Grayscale 16 bit
+	Hide Altered Video
+	Hindi Digits
+	History & Content Credentials…
+	Horizontal:
+gpsData	Image Direction
+	Images to be merged must be the same size
+smartSvg	Invalid SVG editor choice
+	Invalid eyedropper parameters
+	Invalid numeric entry. An integer between 0 pixel and 500 Pixels is required. Restored last valid value.
+	Invalid numeric entry. An integer between 0% and 100% is required. Restored last valid value.
+smartSvg	Invalid vector source encoding
+smartSvg	Invalid vector source size
+	Kashidas
+	Keep only the active channel and discard all other channels?
+	Lab 16 bit
+	Layer Style…
+	Left-to-Right Character Direction
+	Legacy Brushes
+	Light…
+	Load Preset...
+	Loaded Levels preset {name} from {file}
+	Loaded curve preset {name} from {file}
+	Loading recovery data
+	Manage Plugins…
+gpsData	Map Datum
+	Master Opacity Change
+	Memory is nearly full
+	Menu Customization
+	Merge to HDR Pro needs source files with a path on disk
+	Move and transforms on several color channels are not implemented yet
+	New Brush Group…
+	Nightly updates are managed by ArtCraft Launcher
+	No action is available for Batch.
+	No colour under the pointer
+	No guide is selected
+	No path is available for this action
+	No spelling dictionary for {languages}
+	No type layer is selected
+	No type to format
+	Only allow cylindrical image transform.
+	Only allow image translation.
+	Only allow perspective image transform.
+	Only allow spherical image transform.
+	Only the active channel is kept as the grayscale image. Flatten the layers?
+	Origin
+	Origin :: Displays information about the origin of the asset
+	Overlay Option
+cameraData	Owner
+	Paint with the Sampling Brush to add a sampling area.
+	Panorama
+	Paste Text Attributes
+	Pen Pressure needs a pen; none has been used yet
+	Perspective Crop is already open for another action
+	PhotoCraft cannot read "{name}" as footage: {error}
+	PhotoCraft is using default settings. Changes to preferences and presets stored in config.toml will not be saved for this session.
+	Photoshop Keyboard Shortcuts (.kys)
+	Plugins Panel
+	Preferences file is too large
+gpsData	Processing Method
+	Quit PhotoCraft and move config.toml out of the settings folder, keeping it as a backup. Reopen PhotoCraft to start with a fresh settings file.
+	RGB 16 bit
+	Raw Data :: Displays the XMP packet in raw RDF/XML form.
+	Reading the layer
+gpsData	Receiver Movement
+	Reopen Edit Selected Guides to start an edit.
+	Right-to-Left Character Direction
+	Rows:
+smartSvg	SVG editing cancelled: the Smart Object contents changed
+smartSvg	SVG editing cancelled: the active document changed
+smartSvg	SVG editor opened. Save the SVG to update this Smart Object.
+smartSvg	Save to the opened SVG file. Each saved change becomes one undo step in PhotoCraft.
+smartSvg	Save to the opened original-format file. Each saved change becomes one undo step in PhotoCraft.
+	Save writes back only to the document's own PSD, PSB, .pcraft or OpenRaster file (OpenRaster only when it holds everything, and with Content Credentials on only .pcraft), or to its own flat file while the document is a single plain layer and the file held only that image
+	Save your work now: if the browser runs out of memory this page stops, and changes since the last save can't be recovered.
+	Saved Levels preset {name} to {file}
+	Saved curve preset {name} to {file}
+	Saved {path}; image assets: {n} in {dir} ({e} failed)
+	Scale Horizontal:
+	Scale Vertical:
+	Select Border…
+	Select an Image Folder
+	Select and Mask needs an active layer
+	Select the shape layer to delete it with all of its anchors
+	Selecting a different set will result in a loss of all unsaved shortcuts.  Save your changes before switching sets?
+	Selection Brush mode
+	Send Shape Backward
+	Send Shape To Back
+	Shot Information
+	Show Active Layer Only
+	Show Additional Preset Info
+	Show Alternates for Selection
+	Show Foreground/Background Colors
+	Show Quick Mask Mode
+	Show Screen Mode
+	Slice line color
+	Smart filter
+	Smooth Selection…
+theme	Soft Dark
+theme	Soft Light
+	Some Contact Sheet captions did not fit
+	Some of the layers you are transforming have smart filters. They are turned off during the preview and applied again when you commit the transform.
+	Some preferences were reset
+	Stack Images
+	Standard Screen Mode Canvas Color
+	Standard Screen Mode border
+	Standard Screen Mode color
+	Stripes
+	Stroke Subpath
+	Subject Location
+	Submenu items are hidden so a color cannot be assigned
+	Supported Files
+	Swatch Exchange
+	Swatch {n}
+	Symmetry and Pattern Preview are not supported with this tool. The symmetry path is hidden with unsupported tools. Pattern Preview mode does not perform wrap-around with unsupported tools.
+gpsData	Tag version
+	The Action no longer exists
+smartSvg	The SVG exceeds the 16 MiB editor limit
+smartSvg	The SVG exceeds the 16 MiB editor limit; save a smaller SVG to retry
+smartSvg	The SVG fingerprint is missing
+smartSvg	The SVG update did not return its fingerprint; syncing stopped
+smartSvg	The Smart Object did not export a vector
+smartSvg	The Smart Object identity is missing
+@plural	The brush group “{group}” already has {n} brush of yours.|The brush group “{group}” already has {n} brushes of yours.
+	The brush preset name exceeds 240 UTF-16 code units.
+	The custom shape "{name}" of this tool preset is no longer in the library. The tool keeps its current shape.
+	The document or guide changed. Reopen Edit Selected Guides.
+@plural	The gradient group “{group}” already exists ({n} gradient).|The gradient group “{group}” already exists ({n} gradients).
+	The new grid starts flat, so the changes you made to the warp are lost. Continue?
+	The preferences file held values PhotoCraft can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded.
+	The recovered document is no longer open
+smartSvg	The saved vector has no valid display preview; save again to retry
+	The target layer is unsupported. Create a new layer, select Sample all layers, and try again.
+	The transform box is degenerate
+smartSvg	The vector exceeds the 16 MiB editor limit
+	This change will take effect the next time you start PhotoCraft.
+	This generative layer must be rasterized before proceeding. Its other variations will no longer be available. Rasterize the generative layer?
+	This group holds layers with smart filters. The filters are turned off during the preview, except while the layers would be too large without them, and applied again when you commit the transform.
+	This layer has smart filters. They are applied again to the result when you commit the transform.
+	This layer has smart filters. They are turned off during the preview and applied again when you commit the transform.
+gpsData	Time Stamp (GMT)
+	To make room, close documents you don't need or use Edit › Purge › All.
+	Toggle Guides
+	Toggle Preview Mode
+	Toggle showing extra tools in the last toolbar slot
+	Tool:
+	Top left pixel color
+	Top-to-Top Leading
+	Transform Path
+	Transform Points
+	Transparent pixels
+	Undo Paste Formatting
+	Undo Paste Text
+	Undo Paste Text with no Formatting
+	Update checks are not available here
+	Update shortcuts for shared commands across tools and taskspaces
+	Use Patch as Destination
+	Use Patch as Source
+	Use Pattern to Patch Selection
+	Use a smaller caption size or fewer rows.
+	Use the Sampling Brush Tool to add to the sampling area in order to fill the selected region.
+smartSvg	Vector
+smartSvg	Vector editor opened. Save the original-format file to update this Smart Object.
+	Vertical:
+	Warning: Could not detect camera metadata. Use the "File > Scripts > Load Images into Stack..." script to preserve metadata for Vignette Removal and/or Geometric Distortion.
+	Warning: For better Vignette Removal results, shoot with the same camera, lens, aperture, resolution, orientation, focal length and focus settings.
+	Warp doesn't work on a group
+	Warp is still being applied
+	Warp works on one layer at a time: select a single layer
+	Wash
+	We created a new layer with your edits to help you make changes without affecting the original content.
+	Words in these languages are not checked for spelling.
+	You must choose a file to save the droplet in.
+	You must specify a file to log errors to.
+	You must specify a name for the pattern.
+	You must specify a name for the tool preset.
+smartSvg	{kind} syncing stopped: {error}
+smartSvg	{kind} update failed; change the working file and save to retry: {error}
+	{name} (kept, not editable)
