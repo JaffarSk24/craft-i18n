@@ -97,7 +97,7 @@
 	A Background layer cannot be moved, reordered, or given a different blending mode or opacity. Convert it to a normal layer to make those changes.	Фоновый слой нельзя переместить, изменить его порядок или задать ему другой режим наложения или непрозрачность. Чтобы внести эти изменения, преобразуйте его в обычный слой.
 	A Calculations source or the target changed. Return to the original document or reopen the dialog.	Источник вычислений или целевой объект изменился. Вернитесь к исходному документу или откройте диалог заново.
 	A PDF can't hold this document's color mode. Convert the document with Image > Mode and save again.	PDF не может хранить цветовой режим этого документа. Преобразуйте документ через «Изображение > Режим» и сохраните снова.
-	A RAW Develop preset needs a name.	Набору «Обработки RAW» нужно имя.
+	A RAW Develop preset needs a name.	Набору настроек для окна «Обработка RAW» нужно имя.
 	A Save Images is still running	Сохранение изображений ещё выполняется
 	A bleed this wide leaves no image inside the trim. Use a width of {limit} {unit} or less.	При таком вылете под обрез не остаётся изображения внутри обрезного формата. Задайте ширину {limit} {unit} или меньше.
 	A brush preset keeps everything such a tool preset keeps, and also shows a stroke preview and can be sorted into groups.	Набор кистей хранит всё то же, что и такой набор инструментов, а также показывает образец штриха и может быть отнесён в группу.
@@ -129,7 +129,7 @@
 	A:	Ш:
 	AI Blend into Scene	ИИ: вписать в сцену
 	AI Fill…	Заливка ИИ…
-	AI agents may not use PhotoCraft now. Let them in Preferences › AI Integrations, then ask the agent here.	ИИ-агентам сейчас нельзя пользоваться PhotoCraft. Разрешите им доступ в разделе «Настройки › Интеграции с ИИ», затем обратитесь к агенту здесь.
+	AI agents may not use PhotoCraft now. Let them in Preferences › AI Integrations, then ask the agent here.	ИИ-агентам сейчас нельзя пользоваться PhotoCraft. Разрешите им доступ в разделе «Настройки › Интеграции ИИ», затем обратитесь к агенту здесь.
 	AI apps such as Claude can open, edit and save documents in this window. Only programs on this computer can connect.	ИИ-приложения, такие как Claude, могут открывать, редактировать и сохранять документы в этом окне. Подключаться могут только программы на этом компьютере.
 	About PhotoCraft	О программе PhotoCraft
 	About {app}	О программе {app}
@@ -175,7 +175,7 @@
 	Add a mask  (from the selection; {key} inverts)	Добавить маску  (из выделения; {key} инвертирует)
 	Add a mask  (from the selection; ⌥ inverts)	Добавить маску  (из выделенной области; ⌥ инвертирует)
 	Add a new adjustment	Добавить новую коррекцию
-	Add an XMP file created with Save Settings in RAW Develop.	Добавить файл XMP, созданный командой сохранения настроек в «Обработке RAW».
+	Add an XMP file created with Save Settings in RAW Develop.	Добавить файл XMP, созданный командой сохранения настроек в окне «Обработка RAW».
 	Add an adjustment	Добавить коррекцию
 	Add Anchor Point Tool	Добавить узел
 	Add artboard	Добавить монтажную область
@@ -480,6 +480,7 @@ gpsData	Area Information	Сведения о местности
 	Artboard…	Монтажная область…
 	ArtCraft Website	Сайт ArtCraft
 	Artist	Автор
+	As Is	Как есть
 	As Is keeps the original image size, even if the image extends beyond the layer.	«Как есть» сохраняет исходный размер изображения, даже если оно выходит за границы слоя.
 	As Typed	Как набрано
 	As in the document	Как в документе
@@ -649,7 +650,7 @@ gpsData	Bearing	Азимут
 	Check that the device is connected to the computer and switched on.	Проверьте, что устройство подключено к компьютеру и включено.
 	Chinese (Simplified)	Китайский (упрощённый)
 	Chinese (Traditional)	Китайский (традиционный)
-	Choose a RAW Develop settings file with supported adjustments and no crop.	Выберите файл настроек «Обработки RAW» с поддерживаемыми коррекциями и без кадрирования.
+	Choose a RAW Develop settings file with supported adjustments and no crop.	Выберите файл настроек для окна «Обработка RAW» с поддерживаемыми коррекциями и без кадрирования.
 	Choose a Workspace	Выбрать рабочую среду
 	Choose a batch folder…	Выберите папку пакетной обработки…
 	Choose a brush file (.abr).	Выберите файл кистей (.abr).
@@ -679,7 +680,7 @@ smartSvg	Choose an editor executable first	Сначала выберите ис�
 	Choose how the original image is shown	Выберите, как показывать исходное изображение
 	Choose inactive artboard guide color	Выберите цвет направляющих неактивной монтажной области
 	Choose package destination	Выбрать папку назначения пакета
-	Choose settings in RAW Develop for the first RAW image and use them for this run.	Выберите в «Обработке RAW» настройки для первого изображения RAW, они будут применены ко всем в этой обработке.
+	Choose settings in RAW Develop for the first RAW image and use them for this run.	Выберите в окне «Обработка RAW» настройки для первого изображения RAW, они будут применены ко всем в этой обработке.
 	Choose smart guide color	Выберите цвет умных направляющих
 smartSvg	Choose the application used to edit this SVG:	Выберите приложение для редактирования этого SVG:
 	Choose the folder containing source images	Выберите папку с исходными изображениями
@@ -1273,7 +1274,7 @@ smartSvg	External SVG editing is unavailable	Внешнее редактиров
 	Fill composite image	Заливать по сведённому изображению
 	Fill new type layers with placeholder text	Заполнять новые текстовые слои условным текстом
 	Fill only contiguous pixels	Заливать только смежные пиксели
-	Fill scales the image proportionally to cover the layer. Extra pixels may extend beyond its edges.	«Заполнить» пропорционально масштабирует изображение так, чтобы оно покрыло слой. Лишние пиксели могут выходить за его края.
+	Fill scales the image proportionally to cover the layer. Extra pixels may extend beyond its edges.	«Заливка» пропорционально масштабирует изображение так, чтобы оно покрыло слой. Лишние пиксели могут выходить за его края.
 	Fill selection	Залить выделение
 	Fill the outline, stroke it, or both (Fill & Stroke strokes in the background color)	Залить контур, обвести его или и то и другое («Заливка и обводка» обводит цветом фона)
 	Fill with neutral color	Залить нейтральным цветом
@@ -1300,7 +1301,7 @@ smartSvg	Finish the current edit or dialog before editing this SVG Smart Object	
 	Fit Artboard on Screen needs a selected artboard or a selected layer inside one.	Для команды «Монтажная область по экрану» нужна выбранная монтажная область или выбранный слой внутри неё.
 	Fit Layer(s) on Screen needs a selected layer.	Для команды «Слой (слои) по экрану» нужен выбранный слой.
 	Fit each line of text to the width of its box	Подгонять каждую строку текста по ширине рамки
-	Fit scales the whole image inside the layer without changing its proportions.	«Вписать» масштабирует всё изображение внутри слоя без изменения пропорций.
+	Fit scales the whole image inside the layer without changing its proportions.	«По размеру» масштабирует всё изображение внутри слоя без изменения пропорций.
 	Fit to screen	По размеру экрана
 	Fits a placed image that is larger than the document to the document's size.	Вписывает помещённое изображение в размер документа, если оно больше документа.
 	Fix Blue/Yellow Fringe	Устранить сине-жёлтую кайму
@@ -1393,7 +1394,7 @@ smartSvg	Finish the current edit or dialog before editing this SVG Smart Object	
 	Grid Colors	Цвета сетки
 	Grid Colors:	Цвета сетки:
 	Grid Size	Размер сетки
-	Grid colors is now Custom.	Для цветов сетки теперь выбрано «Заказные».
+	Grid colors is now Custom.	Для цветов сетки теперь выбрано «Свой».
 	Gridline Every	Линия сетки через каждые
 	Group Images by Folder	Группировать изображения по папкам
 	Group Only	Только группу
@@ -1505,7 +1506,7 @@ gpsData	Image Direction	Направление снимка
 	Import Gradients	Импортировать градиенты
 	Import Gradients…	Импортировать градиенты…
 	Import Patterns…	Импортировать узоры…
-	Import RAW Develop Preset…	Импортировать набор «Обработки RAW»…
+	Import RAW Develop Preset…	Импортировать набор для окна «Обработка RAW»…
 	Imported {name}	Импортировано: {name}
 	Imported {profile}. It cannot be selected as a working space in Color Settings.	Профиль {profile} импортирован. Его нельзя выбрать в качестве рабочего пространства в настройках цвета.
 	Inactive Artboard	Неактивная монтажная область
@@ -1517,7 +1518,7 @@ gpsData	Image Direction	Направление снимка
 	Include Overlapping Areas	Включать перекрывающиеся области
 	Include Pattern	Включить узор
 	Include Subfolders	Включать подпапки
-	Increase Strength to smooth grain. Higher values can soften fine details.	Увеличьте «Силу», чтобы сгладить зерно. Высокие значения могут смягчить мелкие детали.
+	Increase Strength to smooth grain. Higher values can soften fine details.	Увеличьте значение «Сила», чтобы сгладить зерно. Высокие значения могут смягчить мелкие детали.
 	Increases the size of document tabs.	Увеличивает размер вкладок документов.
 	Indonesian	Индонезийский
 	Infrared Foliage	Инфракрасная листва
@@ -1551,7 +1552,7 @@ smartSvg	Invalid SVG editor choice	Неверно выбран редактор 
 smartSvg	Invalid vector source encoding	Неверная кодировка исходного вектора
 smartSvg	Invalid vector source size	Неверный размер исходного вектора
 	Inverse Image	Инверсное изображение
-	Invert properties	Инвертировать свойства
+	Invert properties	Свойства инверсии
 	Invert selection	Инвертировать выделение
 	It holds no names, file paths or pictures, and nothing is sent. You save the report and decide whether to share it.	В нём нет имён, путей к файлам и изображений, и ничего не отправляется. Вы сами сохраняете отчёт и решаете, делиться ли им.
 	It takes a firm press to paint at full strength.	Для полной силы нужен сильный нажим.
@@ -1689,7 +1690,7 @@ smartSvg	Invalid vector source size	Неверный размер исходно
 	Manage Plugins	Управление плагинами
 	Manage Plugins…	Управление плагинами…
 	Mandala Symmetry	Симметрия мандалы
-	Manual Refresh	Обновить вручную
+	Manual Refresh	Ручное обновление
 	Manually Set EV	Задать EV вручную
 gpsData	Map Datum	Система координат карты
 	Marathi	Маратхи
@@ -1896,7 +1897,7 @@ gpsData	Map Datum	Система координат карты
 	Open an Unsaved History Copy	Открыть несохранённую копию из истории
 	Open as Smart Object	Открывать как смарт-объект
 	Open as Smart Object…	Открыть как смарт-объект…
-	Open in RAW Develop	Открывать в «Обработке RAW»
+	Open in RAW Develop	Открывать в окне «Обработка RAW»
 	Open the history copy in the editor.	Откройте копию из истории в редакторе.
 	OpenType Features	Функции OpenType
 	Opened Files	Открытые файлы
@@ -2031,7 +2032,7 @@ cameraData	Owner	Владелец
 	Place Along Path	Расположить вдоль контура
 	Placed files become Smart Objects; off, they become pixel layers.	Помещённые файлы становятся смарт-объектами; если отключено - пиксельными слоями.
 	Places a file at once, without the transform box to size and turn it first.	Помещает файл сразу, без рамки для предварительного изменения размера и поворота.
-	Places points whose color values the Info panel shows.	Расставляет точки, значения цвета в которых показывает панель «Инфо».
+	Places points whose color values the Info panel shows.	Расставляет точки, значения цвета в которых показывает панель «Информация».
 	Placing is not available for Bitmap documents.	Помещение недоступно для документов в битовом формате.
 	Placing is not available for Indexed Color documents.	Помещение недоступно для документов в режиме «Индексированный цвет».
 	Playhead	Индикатор времени
@@ -2101,7 +2102,7 @@ gpsData	Processing Method	Метод обработки
 	Quick select	Быстрый выбор
 	Quit PhotoCraft and move config.toml out of the settings folder, keeping it as a backup. Reopen PhotoCraft to start with a fresh settings file.	Закройте PhotoCraft и уберите config.toml из папки настроек, сохранив его как резервную копию. Откройте PhotoCraft снова, чтобы начать с нового файла настроек.
 	RAW Defaults is set to ignore sidecars. Choose Open to apply your edits.	Настройки RAW по умолчанию игнорируют сопроводительные файлы. Чтобы применить свои правки, выберите «Открыть».
-	RAW Develop Settings	Настройки «Обработки RAW»
+	RAW Develop Settings	Настройки окна «Обработка RAW»
 	RAW Develop belongs to a different document	«Обработка RAW» относится к другому документу
 	RAW Develop is already open	Обработка RAW уже открыта
 	RAW color profile unavailable	Цветовой профиль RAW недоступен
@@ -2209,7 +2210,7 @@ gpsData	Receiver Movement	Движение приёмника
 	Reverse Page Order	Обратный порядок страниц
 	Reverse the order of the gradient's colours	Обратить порядок цветов градиента
 	Rich Tooltips	Подробные подсказки
-	Rich Tooltips is back to its own setting.	Для «Подробных подсказок» восстановлено их собственное значение.
+	Rich Tooltips is back to its own setting.	Для параметра «Подробные подсказки» восстановлено его собственное значение.
 	Rich Tooltips is off while quiet mode is on.	Подробные подсказки отключены, пока включён тихий режим.
 	Right off	Справа: выключено
 	Right on	Справа: включено
@@ -2242,7 +2243,7 @@ smartSvg	SVG editor opened. Save the SVG to update this Smart Object.	Редак
 	Sample the foreground color	Взять основной цвет
 	Sampled	Образец
 	Sampled Brush	Кисть из образца
-	Sampling	Взятие образца
+	Sampling	Выборка
 	Save All	Сохранить все
 	Save All is already saving the open documents	Команда «Сохранить все» уже сохраняет открытые документы
 	Save All is not recorded	Команда «Сохранить все» не записывается
@@ -2467,7 +2468,7 @@ smartSvg	Save to the opened original-format file. Each saved change becomes one 
 	Shows just a crosshair during a stroke, which keeps large brushes responsive.	Во время мазка показывает только перекрестье, чтобы большие кисти не тормозили.
 	Shows the Home screen whenever no document is open.	Показывает домашний экран, когда нет открытых документов.
 	Shows the active document's file name in the window title.	Показывает имя файла активного документа в заголовке окна.
-	Shows the colours given to menu items with Edit › Menus.	Показывает цвета, заданные пунктам меню командой «Правка» › «Меню».
+	Shows the colours given to menu items with Edit › Menus.	Показывает цвета, заданные пунктам меню командой «Редактирование» › «Меню».
 	Shows the point a transform turns and scales around.	Показывает точку, вокруг которой выполняются поворот и масштабирование.
 	Sidecars	Сопроводительные файлы
 	Simulate Paper & Ink	Имитировать бумагу и краску
@@ -2491,7 +2492,7 @@ smartSvg	Save to the opened original-format file. Each saved change becomes one 
 	Smaller File	Меньший файл
 	Smaller File (8-bit)	Уменьшенный файл (8 бит)
 	Smaller File is not available for this color mode and bit depth. Turn on Convert to sRGB to use it.	«Меньший файл» недоступен для этого цветового режима и глубины цвета. Чтобы использовать его, включите «Преобразовать в sRGB».
-	Smaller File requires Metadata: None and Embed Color Profile off.	Для «Меньшего файла» нужно выбрать «Метаданные: нет» и отключить «Встроить цветовой профиль».
+	Smaller File requires Metadata: None and Embed Color Profile off.	Для варианта «Меньший файл» нужно выбрать «Метаданные: нет» и отключить «Встроить цветовой профиль».
 	Smart Sharpen Layer…	Слой «Умная резкость»…
 	Smart filter	Смарт-фильтр
 	Smooth Selection	Сгладить выделенную область
@@ -2715,8 +2716,8 @@ smartSvg	The Smart Object identity is missing	Отсутствует идент�
 	The document changed. Please request deletion again.	Документ изменился. Запросите удаление ещё раз.
 	The document changed. Request Record Again again.	Документ изменился. Запросите «Записать снова» ещё раз.
 	The document name must be text.	Имя документа должно быть текстом.
-	The document or active layer changed. Open Fill again.	Документ или активный слой изменились. Откройте «Заливку» ещё раз.
-	The document or active layer changed. Open Stroke again.	Документ или активный слой изменились. Откройте «Обводку» ещё раз.
+	The document or active layer changed. Open Fill again.	Документ или активный слой изменились. Откройте окно «Заливка» ещё раз.
+	The document or active layer changed. Open Stroke again.	Документ или активный слой изменились. Откройте окно «Обводка» ещё раз.
 	The document or filter layer changed. Reopen its dialog.	Документ или слой-фильтр изменились. Откройте его диалог заново.
 	The document or guide changed. Reopen Edit Selected Guides.	Документ или направляющая изменились. Снова выберите «Изменить выбранные направляющие».
 	The document or its notes changed. Please delete the note again.	Документ или его заметки изменились. Удалите заметку ещё раз.
@@ -2869,7 +2870,7 @@ gpsData	Time Stamp (GMT)	Отметка времени (GMT)
 	To make room, close documents you don't need or use Edit › Purge › All.	Чтобы освободить место, закройте ненужные документы или выберите «Редактирование» › «Очистить» › «Все».
 	To turn off menu colors, go to the Interface Preference panel and uncheck Show Menu Colors.	Чтобы отключить цвета меню, откройте настройки интерфейса и снимите флажок «Цвета пунктов меню».
 	Toggle Guides	Показать или скрыть направляющие
-	Toggle Guides needs an open Warp grid: a Cylinder warp, Warp over type and a Warp being applied have none	Для «Показать/скрыть направляющие» нужна открытая сетка деформации: у цилиндрической деформации, деформации текста и применяемой деформации её нет
+	Toggle Guides needs an open Warp grid: a Cylinder warp, Warp over type and a Warp being applied have none	Для «Показать или скрыть направляющие» нужна открытая сетка деформации: у цилиндрической деформации, деформации текста и применяемой деформации её нет
 	Toggle Preview Mode	Переключить режим просмотра
 	Toggle showing extra tools in the last toolbar slot	Показывать дополнительные инструменты в последней ячейке панели
 	Toggle the Clone Source panel	Показать или скрыть панель «Источник клонирования»
@@ -3024,7 +3025,7 @@ smartSvg	Vector editor opened. Save the original-format file to update this Smar
 	Wait for the Actions library to load.	Дождитесь загрузки библиотеки операций.
 	Waiting for the file of {name} to answer (Esc stops waiting)	Ожидание ответа файла {name} (Esc прекращает ожидание)
 	Waiting removals	Ожидающие удаления
-	Warning: Could not detect camera metadata. Use the "File > Scripts > Load Images into Stack..." script to preserve metadata for Vignette Removal and/or Geometric Distortion.	Внимание: не удалось найти метаданные камеры. Чтобы сохранить их для удаления виньетирования и коррекции геометрической дисторсии, используйте сценарий «Файл > Сценарии > Загрузить изображения в стопку...».
+	Warning: Could not detect camera metadata. Use the "File > Scripts > Load Images into Stack..." script to preserve metadata for Vignette Removal and/or Geometric Distortion.	Внимание: не удалось найти метаданные камеры. Чтобы сохранить их для удаления виньетирования и коррекции геометрической дисторсии, используйте сценарий «Файл > Сценарии > Загрузить файлы в стопку...».
 	Warning: For better Vignette Removal results, shoot with the same camera, lens, aperture, resolution, orientation, focal length and focus settings.	Внимание: чтобы виньетирование удалялось лучше, снимайте с одинаковыми камерой, объективом, диафрагмой, разрешением, ориентацией, фокусным расстоянием и фокусировкой.
 	Warp doesn't work on a group	Деформация не работает с группой
 	Warp guide lines	Направляющие деформации
@@ -3045,7 +3046,7 @@ smartSvg	Vector editor opened. Save the original-format file to update this Smar
 	Wet Media Brushes	Кисти для жидких материалов
 	What should double-clicking a layer mask do?	Что должен делать двойной щелчок по маске слоя?
 	When this option is on, source files will be opened from the source folder only by open steps in the action. If there are no open steps, no files will be opened.	Когда этот параметр включён, исходные файлы из исходной папки открываются только шагами открытия в операции. Если шагов открытия нет, никакие файлы не открываются.
-	Whether a right-click on the canvas opens the brush picker or erases with the Brush and Eraser.	Что делает щелчок правой кнопкой на холсте с «Кистью» и «Ластиком»: открывает выбор кисти или стирает.
+	Whether a right-click on the canvas opens the brush picker or erases with the Brush and Eraser.	Что делает щелчок правой кнопкой на холсте с инструментами «Кисть» и «Ластик»: открывает выбор кисти или стирает.
 	Whether to show inactive Artboard guides	Показывать ли направляющие неактивных монтажных областей
 	Whether, and at which corner of the pointer, the size, angle or offset of a drag shows while you draw, move, resize or turn.	Показывать ли размер, угол или смещение при рисовании, перемещении, изменении размера и повороте, и у какого угла указателя.
 	Which color picker opens when you click a color: the system's or PhotoCraft's own.	Какая палитра открывается при щелчке по цвету: системная или собственная палитра PhotoCraft.
@@ -3097,7 +3098,7 @@ smartSvg	Vector editor opened. Save the original-format file to update this Smar
 	a Type Path takes no pasted components	в текст по контуру нельзя вставить скопированные компоненты
 	a menu set named {name} already exists	набор меню с именем {name} уже существует
 	a smart object's contents are open for editing; close the contents document (save it first to keep its edits) before converting it	содержимое смарт-объекта открыто для редактирования; перед преобразованием закройте документ с содержимым (сначала сохраните его, чтобы не потерять правки)
-	adjustment brush	инструмент «Корректирующая кисть»
+	adjustment brush	«Корректирующая кисть»
 	art history brush	«Художественная кисть истории»
 	auto	авто
 	Auto Add/Delete	Автодобавление/удаление
@@ -3271,7 +3272,7 @@ fontWeight	Bold	Жирный
 	Brush Tool	Кисть
 	Brush Tool Options	Параметры кисти
 	Brush Type	Тип кисти
-	blur tool	инструмент «Размытие»
+	blur tool	«Размытие»
 	brush tool	«Кисть»
 	brushes	кисти
 	Build-up	Наслоение
@@ -3507,7 +3508,7 @@ cameraRaw	Color Mixer	Смеситель цветов
 	Combine Shapes	Комбинировать фигуры
 	Comic Book	Комикс
 	Command	Command
-	burn tool	инструмент «Затемнитель»
+	burn tool	«Затемнитель»
 	clone stamp tool	«Штамп»
 	command or shortcut	команда или комбинация клавиш
 	Commit any current edits ({key})	Принять все текущие правки ({key})
@@ -3993,7 +3994,7 @@ cameraRaw	Detail	Детализация
 	Edit Type	Редактировать текст
 	Edit › Keyboard Shortcuts › Reset All to Defaults undoes an import.	Редактирование › Сочетания клавиш › «Сбросить всё к значениям по умолчанию» отменяет импорт.
 	Edit › Paste	Редактирование › Вставить
-	dodge tool	инструмент «Осветлитель»
+	dodge tool	«Осветлитель»
 @id	edit.clear	Очистить
 @id	edit.purge.undo	Данные отмены
 @id	edit.stroke	Обвести…
@@ -5451,7 +5452,7 @@ document	Orientation	Ориентация
 	paint bucket	«Заливка»
 	pattern stamp	«Узорный штамп»
 	pen tool	«Перо»
-	pencil	карандаш
+	pencil	«Карандаш»
 	pixels	пиксели
 	pixels/cm	пикселей/см
 	pixels/inch	пикселей/дюйм
@@ -5867,7 +5868,7 @@ cameraRaw	Saturation	Насыщенность
 	Search…	Найти…
 	Second Color Readout	Вторая цветовая проба
 	red eye removal tool	«Красные глаза»
-	remove tool	инструмент «Удаление»
+	remove tool	«Удаление»
 	seconds	с
 	Seed	Зерно
 	Select a preset aspect ratio or crop size	Выберите предустановленное соотношение сторон или размер кадрирования
@@ -5984,7 +5985,7 @@ cameraRaw	Shadows	Тени
 	Shell Upper	Панцирь сверху
 	Shift Edge	Сместить край
 	Shine	Блеск
-	sharpen tool	инструмент «Резкость»
+	sharpen tool	«Резкость»
 	shortcut	комбинация
 	Shortcut removed.	Комбинация клавиш удалена.
 	Show All	Показать все
@@ -6444,8 +6445,8 @@ cameraRaw	Tint	Оттенок
 	Units & Rulers	Единицы и линейки
 	Units & Rulers…	Единицы и линейки…
 	Unix	Unix
-	smudge tool	инструмент «Палец»
-	sponge tool	инструмент «Губка»
+	smudge tool	«Палец»
+	sponge tool	«Губка»
 	spot healing brush	«Точечная восстанавливающая кисть»
 	the active layer's path is locked or hidden	контур активного слоя заблокирован или скрыт
 	the document has only the Background layer	в документе есть только фоновый слой

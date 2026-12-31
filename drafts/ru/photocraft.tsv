@@ -2913,3 +2913,4 @@ smartSvg	Vector editor opened. Save the original-format file to update this Smar
 smartSvg	{kind} syncing stopped: {error}
 smartSvg	{kind} update failed; change the working file and save to retry: {error}
 	{name} (kept, not editable)
+	As Is
