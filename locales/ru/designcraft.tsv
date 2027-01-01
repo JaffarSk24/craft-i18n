@@ -471,6 +471,7 @@
 	Data source (CSV, TSV, text, Excel)	Источник данных (CSV, TSV, текст, Excel)
 	Decimal Places	Десятичные знаки
 	Decorative	Декоративный
+	Decrease {field}	Уменьшить: {field}
 	Decrease {name}	Уменьшить: {name}
 	Default Fill and Stroke	Заливка и обводка по умолчанию
 	Default Image Intent:	Метод для изображений по умолчанию:
@@ -888,6 +889,7 @@
 	Include Roman Characters	Включая латинские знаки
 	Include Slug Area	Включить область шлюза
 	Incoming	Загружаемый
+	Increase {field}	Увеличить: {field}
 	Increase {name}	Увеличить: {name}
 	Index Marker	Маркер указателя
 	Inherit Zoom	Наследовать масштаб
@@ -1630,6 +1632,7 @@
 	Scissors Tool	Инструмент «Ножницы»
 	Screening:	Растрирование:
 	Script	Рукописный
+	Script files	Файлы скриптов
 	Search Near Document	Искать рядом с документом
 	Search for Missing Links in the Chosen Folder	Искать отсутствующие связи в выбранной папке
 	Search {types}…	Поиск: {types}…
