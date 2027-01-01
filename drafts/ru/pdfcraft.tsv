@@ -441,3 +441,17 @@ animation effects	Reduced
 	dictionary words must be nonempty single lines of at most 1024 bytes
 	invalid OCR dictionary language
 	normalized dictionary words must be at most 1024 bytes
+@plural	Create link|Create links
+@plural	Crop page|Crop pages
+@plural	Delete page|Delete pages
+@plural	Duplicate page|Duplicate pages
+@plural	Move object|Move objects
+@plural	Move page|Move pages
+@plural	Replace page|Replace pages
+@plural	Rotate page|Rotate pages
+@plural	Scale page|Scale pages
+@plural	then {n} more action|then {n} more actions
+@plural	{n} font unembedded|{n} fonts unembedded
+@plural	{n} more message from the form's scripts was left out.|{n} more messages from the form's scripts were left out.
+@plural	{n} page was not scored|{n} pages were not scored
+@plural	{n} pasted bookmark points past the last page of this document and has no destination.|{n} pasted bookmarks point past the last page of this document and have no destination.

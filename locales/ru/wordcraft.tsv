@@ -2681,6 +2681,7 @@ preview	Title	Пример
 	{n} entries marked.	Помечено записей: {n}.
 @plural	{n} font not installed|{n} fonts not installed	{n} шрифт не установлен|{n} шрифта не установлены|{n} шрифтов не установлено
 	{n} lines	Множитель {n}
+@plural	{n} missing font can be downloaded|{n} missing fonts can be downloaded	{n} отсутствующий шрифт можно скачать|{n} отсутствующих шрифта можно скачать|{n} отсутствующих шрифтов можно скачать
 	{n} pt	{n} пт
 	{n} pt and above	{n} пт и больше
 	{selected} of {words} words	Слов: {selected} из {words}

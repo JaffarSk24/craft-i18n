@@ -141,7 +141,9 @@
 	Corrected text	Исправленный текст
 	Could not verify: {why}	Не удалось проверить: {why}
 	Create PDF from Images	Создание PDF из изображений
+@plural	Create link|Create links	Создать ссылку|Создать ссылки|Создать ссылки
 	Creep:	Сдвиг к сгибу:
+@plural	Crop page|Crop pages	Обрезать страницу|Обрезать страницы|Обрезать страницы
 	Custom calculation script:	Пользовательский скрипт вычисления:
 	Custom properties	Пользовательские свойства
 	Custom stamp	Свой штамп
@@ -149,6 +151,7 @@
 	Custom text	Свой текст
 	Custom zoom (%)	Свой масштаб (%)
 	Delete page?	Удалить страницу?
+@plural	Delete page|Delete pages	Удалить страницу|Удалить страницы|Удалить страницы
 	Detecting paper…	Определение бумаги…
 	Differences	Различия
 	Digital IDs	Цифровые идентификаторы
@@ -160,6 +163,7 @@
 	Drop to open the files	Отпустите, чтобы открыть файлы
 	Duplicate & insert after	Дублировать и вставить после
 	Duplicate & insert before	Дублировать и вставить перед
+@plural	Duplicate page|Duplicate pages	Дублировать страницу|Дублировать страницы|Дублировать страницы
 	Duplicate tab	Дублировать вкладку
 	Edit attachment description	Изменить описание вложения
 	Edit description	Изменить описание
@@ -232,6 +236,8 @@
 	Modes	Режимы
 	More scales may match than are listed: the list is limited, and the search stops early in a document with very many scales.	Подходящих масштабов может быть больше, чем показано: список ограничен, а в документе с очень большим числом масштабов поиск прекращается раньше.
 	Move fields	Переместить поля
+@plural	Move object|Move objects	Переместить объект|Переместить объекты|Переместить объекты
+@plural	Move page|Move pages	Переместить страницу|Переместить страницы|Переместить страницы
 	Move to another group	Переместить в другую группу
 	Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed.	Сдвигает страницы каждого листа к сгибу на эту величину больше, чем у листа снаружи, чтобы поля совпали, когда брошюра сложена и обрезана.
 	My stamps	Мои штампы
@@ -304,9 +310,11 @@
 animation effects	Reduced	Меньше
 	Remove from group	Убрать из группы
 	Replace it	Заменить
+@plural	Replace page|Replace pages	Заменить страницу|Заменить страницы|Заменить страницы
 	Replaces this header and footer, and no other.	Заменяет только эти колонтитулы и никакие другие.
 	Resolution (ppi)	Разрешение (ppi)
 	Right margin	Правое поле
+@plural	Rotate page|Rotate pages	Повернуть страницу|Повернуть страницы|Повернуть страницы
 	Rotation presets	Готовые углы поворота
 	Rules	Правила
 	Save changes to “{name}” before quitting?	Сохранить изменения в «{name}» перед выходом?
@@ -317,6 +325,7 @@ animation effects	Reduced	Меньше
 	Scale Pages	Масштабирование страниц
 	Scale page	Масштабировать страницу
 	Scale pages	Масштабировать страницы
+@plural	Scale page|Scale pages	Масштабировать страницу|Масштабировать страницы|Масштабировать страницы
 	Scaled pages use	Масштабированные страницы используют
 	Scores by page	Оценки по страницам
 	Search for	Искать
@@ -3964,6 +3973,7 @@ calendar weekday	Th	Чт
 	The Windows store's digital IDs couldn't be listed: {e}	Не удалось получить список цифровых идентификаторов из хранилища Windows: {e}
 	their appearances as well as the page	их внешний вид, а также страница
 	There are no other pages in that range.	В этом диапазоне нет других страниц.
+@plural	then {n} more action|then {n} more actions	затем ещё {n} действие|затем ещё {n} действия|затем ещё {n} действий
 	there are no pages to print	нет страниц для печати
 	There are no redaction marks (mark text, areas or pages first)	Нет меток сокрытия (сначала отметьте текст, области или страницы)
 	There are no redaction marks to apply	Нет меток сокрытия для применения
@@ -4430,6 +4440,7 @@ document scrollbar width	Wide	Широкая
 	{n} files done	Обработано {n} файлов
 	{n} files need attention	{n} файлов требуют внимания
 @plural	{n} file|{n} files	{n} файл|{n} файла|{n} файлов
+@plural	{n} font unembedded|{n} fonts unembedded	убрано внедрение {n} шрифта|убрано внедрение {n} шрифтов|убрано внедрение {n} шрифтов
 @plural	{n} formula reads a field the form doesn't have|{n} formulas read fields the form doesn't have	{n} формула читает поле, которого нет в форме|{n} формулы читают поля, которых нет в форме|{n} формул читают поля, которых нет в форме
 @plural	{n} image optimized|{n} images optimized	Оптимизировано {n} изображение|Оптимизировано {n} изображения|Оптимизировано {n} изображений
 	{n} instances	{n} вхождений
@@ -4440,8 +4451,10 @@ document scrollbar width	Wide	Широкая
 	{n} measurements use an unsupported format and are left out.	{n} измерений используют неподдерживаемый формат и исключаются.
 @plural	{n} more field calculates too early.|{n} more fields calculate too early.	Ещё {n} поле вычисляется слишком рано.|Ещё {n} поля вычисляются слишком рано.|Ещё {n} полей вычисляются слишком рано.
 @plural	{n} more formula reads a missing field.|{n} more formulas read missing fields.	Ещё {n} формула читает отсутствующее поле.|Ещё {n} формулы читают отсутствующие поля.|Ещё {n} формул читают отсутствующие поля.
+@plural	{n} more message from the form's scripts was left out.|{n} more messages from the form's scripts were left out.	Пропущено ещё {n} сообщение от скриптов формы.|Пропущено ещё {n} сообщения от скриптов формы.|Пропущено ещё {n} сообщений от скриптов формы.
 @plural	{n} object selected|{n} objects selected	Выделен {n} объект|Выделено {n} объекта|Выделено {n} объектов
 	{n} of {m} pages were scanned.	Отсканировано страниц: {n} из {m}.
+@plural	{n} page was not scored|{n} pages were not scored	{n} страница не оценена|{n} страницы не оценены|{n} страниц не оценено
 	{n} pages	{n} страниц
 	{n} pages and no bookmarks	страниц: {n}, закладок нет
 	{n} pages could not be searched; results are incomplete.	Не удалось выполнить поиск на {n} страницах; результаты неполные.
@@ -4452,6 +4465,7 @@ document scrollbar width	Wide	Широкая
 	{n} pages selected.	Выбрано {n} страницы.
 	{n} pages were scanned.	Отсканировано страниц: {n}.
 @plural	{n} page|{n} pages	{n} страница|{n} страницы|{n} страниц
+@plural	{n} pasted bookmark points past the last page of this document and has no destination.|{n} pasted bookmarks point past the last page of this document and have no destination.	{n} вставленная закладка указывает за последнюю страницу этого документа и не имеет места назначения.|{n} вставленные закладки указывают за последнюю страницу этого документа и не имеют места назначения.|{n} вставленных закладок указывают за последнюю страницу этого документа и не имеют места назначения.
 @plural	{n} pixel|{n} pixels	{n} пиксель|{n} пикселя|{n} пикселей
 @plural	{n} reply|{n} replies	{n} ответ|{n} ответа|{n} ответов
 @plural	{n} result|{n} results	{n} результат|{n} результата|{n} результатов
