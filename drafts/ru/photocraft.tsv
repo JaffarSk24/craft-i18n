@@ -2914,3 +2914,218 @@ smartSvg	{kind} syncing stopped: {error}
 smartSvg	{kind} update failed; change the working file and save to retry: {error}
 	{name} (kept, not editable)
 	As Is
+	Activate Document
+	Add Color Sampler
+	Add Recent Document Settings
+	Adjustment Brush
+	Append Legacy Gradients
+	Apply Locking
+	Apply Style
+	Approve High Memory PSD Import
+	Area Type
+	Auto-Select Layer
+	Black & White Auto
+	Brush Texture Pattern
+	Cancel Background Job
+	Clear All Actions
+	Clear Color Samplers
+	Clone Source Overlay
+	Clone Sources
+	Close a document or stop an SVG editor session before starting another (limit: 8)
+	Color Sampler Readout
+	Color Samplers
+	Conditional
+	Convert All to Brush Presets
+	Convert Mode
+	Copy Layers to Document
+	Cut Path
+	Delete Action
+	Delete Color Sampler
+	Delete Current Curve Preset
+	Delete Document Preset
+	Delete Export Preset
+	Delete Selection
+	Delete State
+	Delete Swatch
+	Delete Swatch Group
+	Disable Painting Symmetry
+	Drop Floating Selection
+	Duplicate Action
+	Duplicate Style
+	Edit Artboard
+	Edit Gradient Fill
+	Edit Gradient Presets
+	Edit Gradient Stop
+	Edit Layer Mask
+	Edit Layer Style
+	Edit Note
+	Edit Pattern Presets
+	Edit Shape Presets
+	Edit Style Presets
+	Edit Tool Presets
+	Expand/Collapse Effects
+	Expand/Collapse Group
+	Export Patterns…
+	Export SVG Contents
+	External SVG editing is unavailable
+	Fill Behind
+	Filter Layer Properties
+	Finish the current edit or dialog before editing this SVG Smart Object
+	Float Selection
+	Font Library
+	Generative Variation
+	Get Action
+	Get Document Preset
+	Get Export Preset
+	Gradient (Live)
+	Gradient Fill Settings
+	Gradient Presets
+	Hide Symmetry
+	Hit-Test Type
+	Import Profile
+	Import Shapes
+	Insert Glyph
+	Insert Step
+	Inspect Session
+	Installed Profiles
+	Invalid SVG editor choice
+	Invalid vector source encoding
+	Invalid vector source size
+	Last Used Symmetry
+	Layer Color
+	Layer Style Default
+	Layer XMP Metadata
+	Light/Dark Balance
+	List Actions
+	List Background Jobs
+	List Color Lookup Looks
+	List Commands
+	List Curve Presets
+	List Document Presets
+	List Export Presets
+	List Fonts
+	List Layers
+	List Paths
+	List Plug-ins
+	List Recent Document Settings
+	List Slices
+	List User Contours
+	List Variables
+	Load Curve Preset…
+	Load Shadows/Highlights Settings…
+	Load Tool Preset Set
+	Load Tool Presets
+	Magic Eraser
+	Make Frames from Layers
+	Make Layer Style Default
+	Menu Item
+	Move Action or Step
+	Move Color Sampler
+	Move Document
+	Move Swatch
+	Move Swatch Group
+	Move to Set
+	Navigate Type
+	New Contour…
+	New Document from Before Image
+	New Document from State
+	New Gradient Fill Layer from Preset
+	New Gradient Preset
+	New Note
+	New Pattern Fill Layer from Preset
+	New Pattern Preset
+	New Shape Preset
+	Number of Levels
+	Outline Fill
+	Paint Bucket
+	Path Info
+	Pattern Presets
+	Photoshop Step
+	Place Custom Shape
+	Play Action
+	Printer Page
+	Printers
+	RAW Develop…
+	Read Before Image
+	Read Composite Pixel
+	Record Action
+	Reload Plug-ins
+	Remove Plug-in
+	Rename Action
+	Rename Document Preset
+	Rename Export Preset
+	Rename Pattern
+	Rename Snapshot
+	Rename Swatch Group…
+	Rename Swatch…
+	Replace Actions…
+	Reset Actions…
+	Reset Adjustment
+	Reset Layer Mask
+	Reset Tool Presets
+	Restore Default Gradients
+	Restore Default Shapes
+	Restore Default Styles
+	Rotate Brush Tip
+	Run Plug-in
+	SVG editing cancelled: the Smart Object contents changed
+	SVG editing cancelled: the active document changed
+	Sample Color
+	Save Curve Preset…
+	Save Document Preset
+	Save Export Preset
+	Save Shadows/Highlights Settings…
+	Save Tool Presets
+	Select Clone Source
+	Select Gradient
+	Select History State
+	Select Layers in Marquee
+	Select Pattern
+	Select Snapshot
+	Select Tool Preset
+	Set Action Color
+	Set Actions History
+	Set Clone Source
+	Set History Brush Source
+	Set Painting Symmetry
+	Set Type Style
+	Shape Layer Info
+	Shape Presets
+	Show Next Layer Boundary
+	Show Previous Layer Boundary
+	Show/Hide Effects
+	Stack Mode: None
+	Stop syncing this Smart Object
+	Style Presets
+	Test Panic
+	The SVG exceeds the 16 MiB editor limit
+	The SVG exceeds the 16 MiB editor limit; save a smaller SVG to retry
+	The SVG fingerprint is missing
+	The SVG update did not return its fingerprint; syncing stopped
+	The Smart Object did not export a vector
+	The Smart Object identity is missing
+	The saved vector has no valid display preview; save again to retry
+	The vector exceeds the 16 MiB editor limit
+	Toggle Action Steps
+	Toggle Step Dialog
+	Type Caret
+	Type Layer Info
+	Type Mask
+	Undo Actions Library Change
+	Undo Typing
+	Unlink Layers
+	Update SVG Contents
+	Update Vector Contents
+	Updates wait while another document or an editing dialog is active.
+	Use Swatch
+	Vector
+	Vector Mask Info
+	View Layer Mask
+	Warp Grid
+@plural	{n} brush preset moved to {group}.|{n} brush presets moved to {group}.
+@plural	{n} brush preset was deleted.|{n} brush presets were deleted.
+@plural	{n} brush preset was moved.|{n} brush presets were moved.
+@plural	{n} character style loaded|{n} character styles loaded
+@plural	{n} paragraph style loaded|{n} paragraph styles loaded
+@plural	{n} style in this file is a duplicate: the document already has a style with its name.|{n} styles in this file are duplicates: the document already has styles with their names.
+@plural	{n} style is unique and will be added.|{n} styles are unique and will be added.

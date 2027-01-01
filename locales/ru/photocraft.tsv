@@ -148,6 +148,7 @@
 	Action playback failed: {error}	Не удалось воспроизвести операцию: {error}
 	Action playback stopped	Воспроизведение операции остановлено
 	Actions	Операции
+	Activate Document	Активировать документ
 	Active Layers	Активные слои
 	Active?	Активен?
 	Actual Color	Фактический цвет
@@ -163,11 +164,13 @@
 	Add  (hold {key} to subtract)	Добавить  (удерживайте {key}, чтобы вычесть)
 	Add Anchor Point	Добавить узел
 	Add Anchor Point tool	Инструмент «Добавить узел»
+	Add Color Sampler	Добавить цветовой эталон
 	Add Filter Mask	Добавить маску фильтра
 	Add Frame to Layer	Добавить рамку на слой
 	Add Mask To Selection	Добавить маску к выделению
 	Add Noise Layer…	Слой с добавлением шума…
 	Add Pin	Добавить булавку
+	Add Recent Document Settings	Добавить недавние параметры документа
 	Add To Selection	Добавить к выделению
 	Add Transparency Mask	Добавить маску прозрачности
 	Add Variable	Добавить переменную
@@ -233,6 +236,7 @@
 	Adjust the degree of diffusion	Настроить степень диффузии
 	Adjust the text selection box to include up to 3 lines of text.	Настройте рамку выделения текста так, чтобы в неё входило до 3 строк текста.
 	Adjustment	Корректирующий
+	Adjustment Brush	Корректирующая кисть
 	Adjustment Brush Tool	Корректирующая кисть
 	Adjustment Brush tool	Инструмент «Корректирующая кисть»
 	Adjustment Composite	Композит коррекции
@@ -400,6 +404,7 @@ shape	Appearance	Оформление
 	Append Default Gradients	Добавить стандартные градиенты
 	Append Default Gradients…	Добавить стандартные градиенты…
 	Append Default Patterns…	Добавить узоры по умолчанию…
+	Append Legacy Gradients	Добавить прежние градиенты
 	Append adds them after the current tool presets.	«Добавить» помещает их после текущих наборов инструментов.
 	Apple RGB	Apple RGB
 	Apple Watch 45mm	Apple Watch 45 мм
@@ -408,6 +413,8 @@ shape	Appearance	Оформление
 	Applies at next launch.	Применится при следующем запуске.
 	Applies immediately when saved. Memory is not reserved in advance.	Применяется сразу после сохранения. Память заранее не резервируется.
 	Apply At Canvas Bounds	Применить эффект на границах холста
+	Apply Locking	Применить блокировку
+	Apply Style	Применить стиль
 	Apply auto tone	Применять автотон
 	Apply Data Set…	Применить набор данных…
 	Apply Image	Внешний канал
@@ -431,6 +438,7 @@ shape	Appearance	Оформление
 	Apply {option}: {state}	Применить {option}: {state}
 	Applying abstract profiles is not supported yet: {name} was not applied, the layer keeps its LUT.	Применение абстрактных профилей пока не поддерживается: {name} не применён, в слое остаётся прежняя LUT.
 	Applying device link profiles is not supported yet: {name} was not applied, the layer keeps its LUT.	Применение профилей связи устройств пока не поддерживается: {name} не применён, в слое остаётся прежняя LUT.
+	Approve High Memory PSD Import	Разрешить импорт PSD с большим расходом памяти
 	Aqua	Голубой
 cameraRaw	Aqua	Голубые
 	Arabic	Арабский
@@ -446,6 +454,7 @@ cameraRaw	Aqua	Голубые
 	Are you sure you want to send {name} to the recycle bin?	Отправить {name} в корзину?
 	Are you sure?	Вы уверены?
 gpsData	Area Information	Сведения о местности
+	Area Type	Текст в области
 	Area – the size of the feature, in squared scale units.	Площадь: размер объекта в квадратных единицах масштаба.
 	Around Center	Вокруг центра
 	Arrange the tools and their groups in the Toolbar list. Tools you rarely use can go to the Extra Tools list; they then share one slot at the end of the toolbar.	Расположите инструменты и их группы в списке «Панель инструментов». Редко используемые инструменты можно перенести в список «Дополнительные инструменты»: они займут одну общую ячейку в конце панели.
@@ -514,6 +523,7 @@ gpsData	Area Information	Сведения о местности
 	Auto has nothing to measure: the target has no pixels.	Автокоррекции нечего измерять: в целевой области нет пикселей.
 	Auto show the Home Screen	Автоматически показывать домашний экран
 	Auto-Collapse Iconic Panels	Автоматически сворачивать панели-значки
+	Auto-Select Layer	Автовыбор слоя
 	Auto-Select Parameter	Автовыбор параметра
 	Auto-Show Hidden Panels	Автопоказ скрытых панелей
 	Auto-Update Open File-based Documents	Автообновление открытых документов из файлов
@@ -541,6 +551,7 @@ gpsData	Bearing	Азимут
 	Bicubic Sharper (best for reduction)	Бикубическая, чётче (для уменьшения)
 	Bicubic Smoother (best for enlargement)	Бикубическая, глаже (для увеличения)
 	Bit Depth	Глубина цвета
+	Black & White Auto	Чёрно-белое: авто
 	Black Color	Чёрный цвет
 	Black and White	Чёрно-белое
 	Black clip	Отсечение чёрного
@@ -573,6 +584,7 @@ gpsData	Bearing	Азимут
 	Brush Leash Color:	Цвет поводка кисти:
 	Brush Preset	Набор кистей
 	Brush Preview Color	Цвет предпросмотра кисти
+	Brush Texture Pattern	Узор текстуры кисти
 	Brush Tip Outline	Контур кончика кисти
 	Brush group deleted.	Группа кистей удалена.
 	Brush presets deleted.	Наборы кистей удалены.
@@ -606,6 +618,7 @@ gpsData	Bearing	Азимут
 	Camera-Matched Rendering	Как в камере
 	Can't delete every anchor of a Type Path	Нельзя удалить все узлы контура текста
 	Can't use the tool because the layer is locked.	Инструмент нельзя использовать, потому что слой заблокирован.
+	Cancel Background Job	Отменить фоновую задачу
 	Cancel any current edits	Отменить все текущие изменения
 	Cancel could not take back the replacements: other changes came after them.	Отмена не смогла вернуть замены: после них были сделаны другие изменения.
 	Cancel current crop operation	Отменить текущее кадрирование
@@ -700,6 +713,8 @@ smartSvg	Choose the application used to edit this SVG:	Выберите прил
 	Clarity and dehaze	Чёткость и удаление дымки
 	Clarity and dehaze…	Чёткость и удаление дымки…
 	Classic gradient	Классический градиент
+	Clear All Actions	Удалить все операции
+	Clear Color Samplers	Удалить все цветовые эталоны
 	Clear Formats	Очистить форматы
 	Clear Tools	Очистить инструменты
 	Clear search	Очистить поиск
@@ -738,6 +753,8 @@ smartSvg	Choose the application used to edit this SVG:	Выберите прил
 	Clip shadows	Отсечение теней
 	Clip:	Отсечение:
 	Clockwise	По часовой стрелке
+	Clone Source Overlay	Наложение источника клонирования
+	Clone Sources	Источники клонирования
 	Clone Stamp tool	Инструмент «Штамп»
 	Clone source	Источник клонирования
 	Clone source overlay	Наложение источника клонирования
@@ -747,6 +764,7 @@ smartSvg	Choose the application used to edit this SVG:	Выберите прил
 	Close Search	Закрыть поиск
 	Close This Group	Закрыть эту группу
 smartSvg	Close a document or stop an SVG editor session before starting another (limit: 8)	Закройте документ или завершите один из сеансов редактора SVG, прежде чем начинать новый (предел: 8)
+	Close a document or stop an SVG editor session before starting another (limit: 8)	Закройте документ или завершите один из сеансов редактора SVG, прежде чем начинать новый (предел: 8)
 	Close the Color Picker first.	Сначала закройте палитру цветов.
 	Close the current confirmation before changing modes.	Перед сменой режима закройте текущее подтверждение.
 	Close the end-of-search message to continue	Чтобы продолжить, закройте сообщение о завершении поиска
@@ -762,7 +780,9 @@ smartSvg	Close a document or stop an SVG editor session before starting another 
 	Color Picker (Path Color)	Палитра цветов (Цвет контура)
 	Color Picker (Satin Color)	Палитра цветов (цвет глянца)
 	Color Replacement tool	«Замена цвета»
+	Color Sampler Readout	Показания цветового эталона
 	Color Sampler tool	Инструмент «Цветовой эталон»
+	Color Samplers	Цветовые эталоны
 	Color Swatch Name	Имя образца цвета
 	Color and vibrance	Цвет и красочность
 	Color and vibrance…	Цвет и красочность…
@@ -789,6 +809,7 @@ smartSvg	Close a document or stop an SVG editor session before starting another 
 	Comparison closed.	Сравнение закрыто.
 	Composer	Композитор
 	Compressor	Компрессор
+	Conditional	Условная
 	Confetti	Конфетти
 	Confirm or cancel the pending Record Again editor first.	Сначала подтвердите или отмените открытый редактор «Записать снова».
 	Confirm or cancel the pending menu item first.	Сначала подтвердите или отмените ожидающий пункт меню.
@@ -815,7 +836,9 @@ smartSvg	Close a document or stop an SVG editor session before starting another 
 	Controlled by the options bar pressure toggle	Управляется переключателем нажима на панели параметров
 	Controls	Элементы управления
 	Conversion Options	Параметры преобразования
+	Convert All to Brush Presets	Преобразовать все в наборы кистей
 	Convert All to Brush Presets…	Преобразовать все в наборы кистей…
+	Convert Mode	Сменить режим
 	Convert Point and Paragraph Text	Преобразовать точечный или абзацный текст
 	Convert Point tool	Инструмент «Преобразование узла»
 	Convert Profile to sRGB	Преобразовать профиль в sRGB
@@ -838,6 +861,7 @@ smartSvg	Close a document or stop an SVG editor session before starting another 
 	Copied SVG	SVG скопирован
 	Copied pixels can be pasted into other apps too.	Скопированные пиксели можно вставлять и в другие приложения.
 	Copy CSS	Копировать CSS
+	Copy Layers to Document	Копировать слои в документ
 	Copy SVG	Копировать SVG
 	Copy Shape Attributes	Копировать атрибуты фигуры
 	Copy found no pixels: the selected area is empty.	Копирование не нашло пикселей: выделенная область пуста.
@@ -954,6 +978,7 @@ smartSvg	Close a document or stop an SVG editor session before starting another 
 	Customize Save Dialog File Formats	Настройка форматов файлов в диалоге сохранения
 	Customize Save Dialog File Formats…	Настроить форматы файлов в окне сохранения…
 	Customize Toolbar	Настройка панели инструментов
+	Cut Path	Вырезать контур
 	Cut found no pixels: the selected area is empty.	Вырезание не нашло пикселей: выделенная область пуста.
 	Cuts the image into slices for export.	Разрезает изображение на фрагменты для экспорта.
 	Cutting a path segment is not supported yet. Select its anchor points instead.	Вырезание сегмента контура пока не поддерживается. Выделите вместо этого его узлы.
@@ -984,11 +1009,16 @@ smartSvg	Close a document or stop an SVG editor session before starting another 
 	Default / Photos	По умолчанию / Фотографии
 	Default Direction	Направление по умолчанию
 	Default for Selected Camera	Настройки для выбранной камеры
+	Delete Action	Удалить операцию
 	Delete Anchor Point	Удалить узел
 	Delete Anchor Point tool	Инструмент «Удалить узел»
 	Delete Brush Presets	Удалить наборы кистей
+	Delete Color Sampler	Удалить цветовой эталон
 	Delete Crop Preset	Удалить набор кадрирования
+	Delete Current Curve Preset	Удалить текущий набор кривых
 	Delete Current Preset	Удалить текущий набор
+	Delete Document Preset	Удалить набор для новых документов
+	Delete Export Preset	Удалить набор экспорта
 	Delete Gradient…	Удалить градиент…
 	Delete Note	Удалить заметку
 	Delete Pattern	Удалить узор
@@ -997,7 +1027,11 @@ smartSvg	Close a document or stop an SVG editor session before starting another 
 	Delete Pixel Aspect Ratio	Удалить пиксельное соотношение сторон
 	Delete Pixel Aspect Ratio…	Удалить пиксельное соотношение сторон…
 	Delete Preset...	Удалить набор...
+	Delete Selection	Удалить выделенное
 	Delete Slice	Удалить фрагмент
+	Delete State	Удалить состояние
+	Delete Swatch	Удалить образец
+	Delete Swatch Group	Удалить группу образцов
 	Delete selected character styles?	Удалить выбранные стили символов?
 	Delete selected paragraph styles?	Удалить выбранные стили абзацев?
 	Delete the character style "{name}"?	Удалить стиль символов «{name}»?
@@ -1038,6 +1072,7 @@ gpsData	Differential correction	Дифференциальная поправк�
 	Disable Content Credentials	Отключить Content Credentials
 	Disable Format	Отключить формат
 	Disable Layer Effects	Отключить эффекты слоя
+	Disable Painting Symmetry	Отключить симметрию рисования
 	Disable Shortcuts for Hidden Toolbar Extras	Отключить сочетания клавиш для скрытых дополнительных инструментов
 	Disable Vector Mask	Отключить векторную маску
 	Disable brush opacity based on HUD vertical movement	Не менять непрозрачность кисти вертикальным движением в HUD
@@ -1130,14 +1165,17 @@ gpsData	Differential correction	Дифференциальная поправк�
 	Draws the canvas on the graphics card when one works here, and on the processor otherwise. Applies at next launch; turning it off also moves RAW Develop to the processor at once.	Рисует холст на видеокарте, если она здесь работает, иначе на центральном процессоре. Применится при следующем запуске; при отключении «Обработка RAW» сразу переходит на центральный процессор.
 	Draws triangles.	Рисует треугольники.
 	Drive	Диск
+	Drop Floating Selection	Поместить плавающее выделение на слой
 	Drop files to open them	Перетащите файлы, чтобы открыть их
 	Dry Bristle	Сухая щетина
 	Dry Media Brushes	Кисти для сухих материалов
 	Dual Grain	Двойное зерно
+	Duplicate Action	Дублировать операцию
 	Duplicate Artboard	Дублировать монтажную область
 	Duplicate Group	Дублировать группу
 	Duplicate Group…	Дублировать группу…
 	Duplicate Image	Дублировать изображение
+	Duplicate Style	Дублировать стиль
 	Duplicate layer	Дублировать слой
 	Duplicate merged layers only	Дублировать только объединённые слои
 	Duplicate:	Дублировать:
@@ -1145,10 +1183,21 @@ gpsData	Differential correction	Дифференциальная поправк�
 	Dynamic Text	Динамический текст
 	Dynamic fit	Динамическое заполнение
 	Edit Adjustment…	Изменить коррекцию…
+	Edit Artboard	Изменить монтажную область
 	Edit Artboards	Изменить монтажные области
 	Edit Description	Изменить описание
+	Edit Gradient Fill	Изменить градиентную заливку
+	Edit Gradient Presets	Изменить наборы градиентов
+	Edit Gradient Stop	Изменить точку градиента
+	Edit Layer Mask	Изменить маску слоя
+	Edit Layer Style	Изменить стиль слоя
 	Edit Log Items	Записи журнала правок
+	Edit Note	Изменить заметку
+	Edit Pattern Presets	Изменить наборы узоров
+	Edit Shape Presets	Изменить наборы фигур
 	Edit Slice Options…	Изменить параметры фрагмента…
+	Edit Style Presets	Изменить наборы стилей
+	Edit Tool Presets	Изменить наборы инструментов
 	Edit Type…	Редактировать текст…
 	Edit...	Изменить...
 	Editing a CMYK Channel Mixer (cyan, magenta, yellow and black outputs) is not available in this editor yet; the mixer is kept as it is	Микширование каналов CMYK (голубой, пурпурный, жёлтый и чёрный выходы) здесь пока нельзя изменить; параметры остаются как есть
@@ -1217,10 +1266,14 @@ gpsData	Differential correction	Дифференциальная поправк�
 	Expand By	Расширить на
 	Expand Selection	Расширить выделенную область
 	Expand Selection…	Расширить выделенную область…
+	Expand/Collapse Effects	Развернуть или свернуть эффекты
+	Expand/Collapse Group	Развернуть или свернуть группу
 	Export Clipboard	Экспортировать буфер обмена
 	Export Data Sets as Files	Экспорт наборов данных в файлы
 	Export Layers To Files	Экспорт слоёв в файлы
 	Export Paths to File	Экспортировать контуры в файл
+	Export Patterns…	Экспортировать узоры…
+	Export SVG Contents	Экспортировать содержимое SVG
 	Export Selected Artboards	Экспортировать выбранные монтажные области
 	Export Selected Brushes…	Экспортировать выбранные кисти…
 	Export Selected Gradients…	Экспортировать выбранные градиенты…
@@ -1237,6 +1290,7 @@ gpsData	Differential correction	Дифференциальная поправк�
 	Exposure Time:	Выдержка:
 	Exposure needs an RGB or Grayscale document (this one is {mode})	Для экспозиции нужен документ RGB или в градациях серого (у этого режим {mode})
 smartSvg	External SVG editing is unavailable	Внешнее редактирование SVG недоступно
+	External SVG editing is unavailable	Внешнее редактирование SVG недоступно
 	Extra Tools	Дополнительные инструменты
 	Eyedropper tool	Инструмент «Пипетка»
 	Eyedroppers	Пипетки
@@ -1261,6 +1315,7 @@ smartSvg	External SVG editing is unavailable	Внешнее редактиров
 	File Type	Тип файла
 	File Type:	Тип файла:
 	Fill & Stroke	Заливка и обводка
+	Fill Behind	Залить под слоем
 	Fill Color…	Цвет заливки…
 	Fill Empty Area With	Заполнение пустой области
 	Fill Frame Proportionally	Заполнить рамку пропорционально
@@ -1283,6 +1338,7 @@ smartSvg	External SVG editing is unavailable	Внешнее редактиров
 	Fills or strokes an outline you draw.	Заливает или обводит нарисованный вами контур.
 	Fills pixels of a similar color with the foreground color.	Заливает пиксели похожего цвета основным цветом.
 	Fills with a blend between colors along a line you drag.	Заливает плавным переходом цветов вдоль проведённой линии.
+	Filter Layer Properties	Свойства слоя-фильтра
 	Filter Mask	Маска фильтра
 	Filter preview failed	Не удалось построить просмотр фильтра
 	Filter preview worker disconnected	Процесс просмотра фильтра прервался
@@ -1295,6 +1351,7 @@ smartSvg	External SVG editing is unavailable	Внешнее редактиров
 	Find tools, help, and more	Поиск инструментов, справки и другого
 	Finish the current RAW dialog before starting Image Processor.	Перед запуском обработчика изображений закройте текущий диалог RAW.
 smartSvg	Finish the current edit or dialog before editing this SVG Smart Object	Завершите текущую правку или закройте окно, прежде чем редактировать этот смарт-объект SVG
+	Finish the current edit or dialog before editing this SVG Smart Object	Завершите текущую правку или закройте окно, прежде чем редактировать этот смарт-объект SVG
 	Finish the pending editor operation before opening a copy.	Завершите незаконченную операцию в редакторе перед открытием копии.
 	Finnish	Финский
 	First transparency background color	Первый цвет фона прозрачности
@@ -1311,7 +1368,9 @@ smartSvg	Finish the current edit or dialog before editing this SVG Smart Object	
 	Flatten All Layers	Выполнить сведение всех слоёв
 	Flatten layers?	Свести слои?
 	Flattening the image discards its hidden layers. Flatten it anyway?	При сведении изображения скрытые слои будут удалены. Всё равно выполнить сведение?
+	Float Selection	Сделать выделение плавающим
 	Foliage	Листва
+	Font Library	Библиотека шрифтов
 	Font Menu	Меню шрифтов
 	Fonts made for other scripts are listed by their English name instead of their own.	Шрифты для других письменностей показаны под английскими названиями вместо собственных.
 	For print: all color is CMYK or gray, converted to the printer's output condition. Needs an ICC version 2 profile.	Для печати: весь цвет в CMYK или оттенках серого, преобразованный под условия печати типографии. Нужен ICC-профиль версии 2.
@@ -1346,6 +1405,7 @@ smartSvg	Finish the current edit or dialog before editing this SVG Smart Object	
 	Generative AI off	Генеративный ИИ выключен
 	Generative AI on	Генеративный ИИ включён
 	Generative AI processing	Обработка генеративным ИИ
+	Generative Variation	Генеративный вариант
 	Generative fill is not available in PhotoCraft yet, so the Remove tool fills without generative AI	Генеративной заливки в PhotoCraft пока нет, поэтому инструмент «Удаление» заполняет без генеративного ИИ
 	Generator	Генератор
 	Generator Plug-Ins	Плагины генератора
@@ -1357,6 +1417,9 @@ smartSvg	Finish the current edit or dialog before editing this SVG Smart Object	
 	German (Switzerland)	Немецкий (Швейцария)
 	German (Switzerland, Traditional Spelling)	Немецкий (Швейцария, традиционная орфография)
 	German (Traditional Spelling)	Немецкий (традиционная орфография)
+	Get Action	Получить операцию
+	Get Document Preset	Получить набор для новых документов
+	Get Export Preset	Получить набор экспорта
 	Get More Brushes…	Получить другие кисти…
 	Giving the document another profile can change how its layers look. Assign a profile anyway?	При назначении другого профиля вид слоёв документа может измениться. Всё равно назначить профиль?
 	Global Opening Default	Общие настройки открытия по умолчанию
@@ -1365,7 +1428,10 @@ smartSvg	Finish the current edit or dialog before editing this SVG Smart Object	
 	Glyph alternates	Варианты глифа
 	Go to first frame	Перейти к первому кадру
 	Gouache Flat	Плоская гуашь
+	Gradient (Live)	Градиент (редактируемый)
+	Gradient Fill Settings	Параметры градиентной заливки
 	Gradient Name	Имя градиента
+	Gradient Presets	Наборы градиентов
 	Gradient mode	Режим градиента
 	Gradient preset	Набор градиента
 	Gradient preset: the layer's gradient; click to choose a preset	Набор градиента: градиент слоя; щёлкните, чтобы выбрать набор
@@ -1433,6 +1499,7 @@ smartSvg	Finish the current edit or dialog before editing this SVG Smart Object	
 	Hide Contextual Task Bar	Скрыть контекстную панель задач
 	Hide Group	Скрыть группу
 	Hide Mesh	Скрыть сетку
+	Hide Symmetry	Скрыть симметрию
 	Hide count group	Скрыть группу счёта
 	Hides the cursor during a stroke, which keeps large brushes responsive.	Скрывает курсор во время мазка, чтобы большие кисти не тормозили.
 	High Pass Layer…	Слой цветового контраста…
@@ -1445,6 +1512,7 @@ smartSvg	Finish the current edit or dialog before editing this SVG Smart Object	
 	History Options	Параметры истории
 	History States:	Состояния истории:
 	History state	Состояние истории
+	Hit-Test Type	Проверка попадания в текст
 	Hold the pointer over a tool or feature to reveal its location in the app.	Задержите указатель на инструменте или функции, чтобы увидеть, где они находятся в приложении.
 	Hold to see the image without this layer's latest changes.	Удерживайте, чтобы увидеть изображение без последних изменений этого слоя.
 	Horizontal Perspective	Горизонтальная перспектива
@@ -1506,7 +1574,9 @@ gpsData	Image Direction	Направление снимка
 	Import Gradients	Импортировать градиенты
 	Import Gradients…	Импортировать градиенты…
 	Import Patterns…	Импортировать узоры…
+	Import Profile	Импортировать профиль
 	Import RAW Develop Preset…	Импортировать набор для окна «Обработка RAW»…
+	Import Shapes	Импортировать фигуры
 	Imported {name}	Импортировано: {name}
 	Imported {profile}. It cannot be selected as a working space in Color Settings.	Профиль {profile} импортирован. Его нельзя выбрать в качестве рабочего пространства в настройках цвета.
 	Inactive Artboard	Неактивная монтажная область
@@ -1524,11 +1594,15 @@ gpsData	Image Direction	Направление снимка
 	Infrared Foliage	Инфракрасная листва
 	Ink Pen	Тушевое перо
 	Ink Wash Sponge	Губка для размывки туши
+	Insert Glyph	Вставить глиф
 	Insert Menu Item	Вставить пункт меню
 	Insert Menu Item…	Вставить пункт меню…
 	Insert Path	Вставить контур
+	Insert Step	Вставить шаг
 	Insert Stop	Вставить остановку
+	Inspect Session	Сведения о сеансе
 	Installed Plug-ins	Установленные плагины
+	Installed Profiles	Установленные профили
 	Instrument	Инструмент
 	Integrated Density – the sum of the gray values of the feature.	Интегральная плотность: сумма значений серого объекта.
 	Interface Options…	Параметры интерфейса…
@@ -1541,6 +1615,7 @@ gpsData	Image Direction	Направление снимка
 	Intersect with Selection	Пересечь с выделением
 	Invalid Image Processor setting: {setting}	Недопустимая настройка обработчика изображений: {setting}
 smartSvg	Invalid SVG editor choice	Неверно выбран редактор SVG
+	Invalid SVG editor choice	Неверно выбран редактор SVG
 	Invalid Zoom	Недопустимый масштаб
 	Invalid eyedropper parameters	Неверные параметры пипетки
 	Invalid numeric entry. A number between {low} and {high} is required. Restored last valid value.	Недопустимое число. Требуется значение от {low} до {high}. Восстановлено последнее допустимое значение.
@@ -1550,7 +1625,9 @@ smartSvg	Invalid SVG editor choice	Неверно выбран редактор 
 	Invalid numeric entry. An integer between {low} and {high} is required. Restored last valid value.	Недопустимое число. Требуется целое число от {low} до {high}. Восстановлено последнее допустимое значение.
 	Invalid panel layout	Недопустимое расположение панелей
 smartSvg	Invalid vector source encoding	Неверная кодировка исходного вектора
+	Invalid vector source encoding	Неверная кодировка исходного вектора
 smartSvg	Invalid vector source size	Неверный размер исходного вектора
+	Invalid vector source size	Неверный размер исходного вектора
 	Inverse Image	Инверсное изображение
 	Invert properties	Свойства инверсии
 	Invert selection	Инвертировать выделение
@@ -1593,11 +1670,15 @@ smartSvg	Invalid vector source size	Неверный размер исходно
 	Large Thumbnail	Крупная миниатюра
 	Lasso tool	Инструмент «Лассо»
 	Last Channel is Transparency	Последний канал содержит прозрачность
+	Last Used Symmetry	Последняя использованная симметрия
 	Latvian	Латышский
 	Layer Cleanup	Очистка слоёв
+	Layer Color	Цвет слоя
 	Layer Comps To Files was successful.	Варианты слоя успешно сохранены в файлы.
 	Layer Mask Display Options	Параметры отображения маски слоя
+	Layer Style Default	Стиль слоя по умолчанию
 	Layer Style…	Стиль слоя…
+	Layer XMP Metadata	Метаданные XMP слоя
 	Layer from Background was cancelled	Создание слоя из фона отменено
 	Layer marquee	Рамка слоя
 	Layer rollover	Подсветка слоя при наведении
@@ -1623,6 +1704,7 @@ smartSvg	Invalid vector source size	Неверный размер исходно
 	Lets touch gestures on a touch screen or trackpad pan and zoom the document.	Позволяет прокручивать и масштабировать документ жестами на сенсорном экране или трекпаде.
 	Letter Spacing:	Межбуквенные интервалы:
 	Level-based	По уровням
+	Light/Dark Balance	Баланс светлого и тёмного
 	Lightens the area you paint over.	Осветляет область, по которой вы проводите кистью.
 	Lighter	Светлее
 	Light…	Свет…
@@ -1635,6 +1717,21 @@ smartSvg	Invalid vector source size	Неверный размер исходно
 	Linux Display Server	Сервер отображения Linux
 	Liquify belongs to a different document	«Пластичность» относится к другому документу
 	Liquify was canceled before it was applied.	«Пластичность» отменена до применения.
+	List Actions	Список операций
+	List Background Jobs	Список фоновых задач
+	List Color Lookup Looks	Список вариантов калибровки цвета
+	List Commands	Список команд
+	List Curve Presets	Список наборов кривых
+	List Document Presets	Список наборов для новых документов
+	List Export Presets	Список наборов экспорта
+	List Fonts	Список шрифтов
+	List Layers	Список слоёв
+	List Paths	Список контуров
+	List Plug-ins	Список плагинов
+	List Recent Document Settings	Список недавних параметров документов
+	List Slices	Список фрагментов
+	List User Contours	Список пользовательских контуров
+	List Variables	Список переменных
 	Lists recently opened files on the Home screen; File › Open Recent keeps them either way.	Показывает недавно открытые файлы на домашнем экране; в меню «Файл» › «Открыть недавние» они остаются в любом случае.
 	Lists the built-in workspaces you deleted again.	Возвращает в список удалённые вами встроенные рабочие среды.
 	Lithuanian	Литовский
@@ -1644,6 +1741,7 @@ smartSvg	Invalid vector source size	Неверный размер исходно
 	Load Character Styles	Загрузить стили символов
 	Load Character Styles…	Загрузить стили символов…
 	Load Contact Sheet Settings	Загрузить настройки контактного листа
+	Load Curve Preset…	Загрузить набор кривых…
 	Load DeviceLink Profile…	Загрузить профиль DeviceLink…
 	Load Layers	Загрузить слои
 	Load Levels Preset…	Загрузить набор уровней…
@@ -1652,6 +1750,9 @@ smartSvg	Invalid vector source size	Неверный размер исходно
 	Load Paragraph Styles…	Загрузить стили абзацев…
 	Load Preset...	Загрузить набор...
 	Load Preset…	Загрузить набор…
+	Load Shadows/Highlights Settings…	Загрузить настройки «Тени/Света»…
+	Load Tool Preset Set	Загрузить комплект наборов инструментов
+	Load Tool Presets	Загрузить наборы инструментов
 	Load Tool Presets…	Загрузить наборы инструментов…
 	Load a settings file from disk	Загрузить файл настроек с диска
 	Load as selection	Загрузить как выделение
@@ -1675,9 +1776,12 @@ smartSvg	Invalid vector source size	Неверный размер исходно
 	Low Resolution Previews	Просмотр в низком разрешении
 	Lowers the amount by 1% of the available RAM.	Уменьшает объём на 1% доступной ОЗУ.
 	MB ({percent}%)	МБ ({percent}%)
+	Magic Eraser	Волшебный ластик
 	Magic Eraser tool	Инструмент «Волшебный ластик»
 	Magic Wand tool	Инструмент «Волшебная палочка»
 	Magnetic Lasso tool	Инструмент «Магнитное лассо»
+	Make Frames from Layers	Создать кадры из слоёв
+	Make Layer Style Default	Назначить стиль слоя по умолчанию
 	Make a brush preset instead?	Создать вместо этого набор кистей?
 	Make brush presets from the tool presets that can become one?	Создать наборы кистей из тех наборов инструментов, из которых это возможно?
 	Make:	Создать:
@@ -1722,6 +1826,7 @@ gpsData	Map Datum	Система координат карты
 	Memory is nearly full	Память почти заполнена
 	Menu Customization	Настройка меню
 	Menu For	Меню для
+	Menu Item	Пункт меню
 	Merge Channels	Объединить каналы
 	Merge Clipping Mask	Объединить обтравочную маску
 	Merge to HDR Pro is unavailable	Команда «Объединить в HDR Pro» недоступна
@@ -1748,10 +1853,16 @@ gpsData	Map Datum	Система координат карты
 	Most extra space between letters, in percent of the font's own space	Наибольший дополнительный интервал между буквами, в процентах от пробела шрифта
 	Most lines in a row that may end with a hyphen	Наибольшее число строк подряд, которые могут заканчиваться дефисом
 	Motion Blur Layer…	Слой размытия в движении…
+	Move Action or Step	Переместить операцию или шаг
+	Move Color Sampler	Переместить цветовой эталон
+	Move Document	Переместить документ
 	Move Layer Mask	Переместить маску слоя
+	Move Swatch	Переместить образец
+	Move Swatch Group	Переместить группу образцов
 	Move and transforms on several color channels are not implemented yet	Перемещение и трансформирование нескольких цветовых каналов пока не реализованы
 	Move selected Scratch Disk down	Переместить выбранный рабочий диск вниз
 	Move selected Scratch Disk up	Переместить выбранный рабочий диск вверх
+	Move to Set	Переместить в набор
 	Move tool	Инструмент «Перемещение»
 	Moved {files} to the trash	Перемещено в корзину: {files}
 	Moves a selection and fills the hole it leaves.	Перемещает выделенное и заполняет оставшееся на его месте отверстие.
@@ -1763,6 +1874,7 @@ gpsData	Map Datum	Система координат карты
 	Narrowest space between words, in percent of the font's own space	Самый узкий пробел между словами, в процентах от пробела шрифта
 	Native (CJK)	Системная (CJK)
  	Nature	Природа
+	Navigate Type	Навигация по тексту
 	Nearest Neighbor (preserve hard edges)	По соседним пикселям (сохраняет чёткие края)
 	Needs Japanese text in a font that has this feature	Нужен японский текст в шрифте с этой функцией
 	Neutral color	Нейтральный цвет
@@ -1773,14 +1885,23 @@ gpsData	Map Datum	Система координат карты
 	New Artboard from Layers	Новая монтажная область из слоёв
 	New Brush Group…	Новая группа кистей…
 	New Character Style	Новый стиль символов
+	New Contour…	Новый контур…
 	New Crop Preset	Новый набор кадрирования
 	New Document Preset Resolutions	Разрешения наборов для новых документов
+	New Document from Before Image	Новый документ из изображения «До»
+	New Document from State	Новый документ из состояния
 	New Filter Layer	Новый слой-фильтр
+	New Gradient Fill Layer from Preset	Новый слой-заливка с градиентом из набора
+	New Gradient Preset	Новый набор градиента
 	New Gradient Preset…	Новый набор градиента…
 	New Group from Layers	Новая группа из слоёв
+	New Note	Новая заметка
 	New Paragraph Style	Новый стиль абзаца
+	New Pattern Fill Layer from Preset	Новый слой-заливка с узором из набора
+	New Pattern Preset	Новый набор узора
 	New Pattern…	Новый узор…
 	New Set	Новый набор
+	New Shape Preset	Новый набор фигуры
 	New Spot Channel	Новый плашечный канал
 	New Tool Preset…	Новый набор инструментов…
 	New Window for {name}	Новое окно для {name}
@@ -1862,6 +1983,7 @@ gpsData	Map Datum	Система координат карты
 	Number Layers	Нумеровать слои
 	Number Of Tiles	Число плиток
 	Number of Beats	Число долей
+	Number of Levels	Число уровней
 	Number of Recent Fonts to Display	Количество недавних шрифтов
 	Numbered list	Нумерованный список
 	Numbers the things you click on, to count them.	Нумерует объекты, по которым вы щёлкаете, чтобы сосчитать их.
@@ -1915,6 +2037,7 @@ gpsData	Map Datum	Система координат карты
 	Other tools show a crosshair as the pointer.	Остальные инструменты показывают перекрестье вместо указателя.
 	Other tools show their tool icon as the pointer.	Остальные инструменты показывают свой значок вместо указателя.
 	Other...	Другое...
+	Outline Fill	Заливка по контуру
 	Outline Fill Tool	Заливка по контуру
 	Outline Fill tool	Инструмент «Заливка по контуру»
 	Output Folder	Папка вывода
@@ -1933,6 +2056,7 @@ cameraData	Owner	Владелец
 	PSB large document	Большой документ PSB
 	PSD Options:	Параметры PSD:
 	PSD document	Документ PSD
+	Paint Bucket	Заливка
 	Paint Bucket tool	Инструмент «Заливка»
 	Paint each outline on a new layer above this one	Рисовать каждый контур на новом слое над этим
 	Paint with the Sampling Brush to add a sampling area.	Проведите кистью области выборки, чтобы добавить область выборки.
@@ -1971,6 +2095,7 @@ cameraData	Owner	Владелец
 	Patch destination from source	Залатать назначение из источника
 	Patch source from destination	Залатать источник из назначения
 	Patch tool	Инструмент «Заплатка»
+	Path Info	Сведения о контуре
 	Path Options	Параметры контура
 	Path Selection tool	Инструмент «Выделение контура»
 	Path alignment	Выравнивание контуров
@@ -1979,6 +2104,7 @@ cameraData	Owner	Владелец
 	Pattern Angle	Угол узора
 	Pattern Name	Имя узора
 	Pattern Options	Параметры узора
+	Pattern Presets	Наборы узоров
 	Pattern Preview Tile Bounds	Границы плитки при просмотре узора
 	Pattern Scale	Масштаб узора
 	Pattern Stamp tool	Инструмент «Узорный штамп»
@@ -2015,6 +2141,7 @@ cameraData	Owner	Владелец
 	PhotoCraft times a fixed set of operations on a test picture, first in the background and then in this window. This usually takes less than a minute, on a slow computer up to about three. Please leave the mouse and keyboard alone until it is done; Esc stops it.	PhotoCraft замеряет время фиксированного набора операций на тестовой картинке, сначала в фоне, а затем в этом окне. Обычно это занимает меньше минуты, на медленном компьютере примерно до трёх. Не трогайте мышь и клавиатуру, пока всё не закончится; Esc останавливает замер.
 	PhotoCraft tutorials	Учебные материалы PhotoCraft
 	Photoshop Keyboard Shortcuts (.kys)	Комбинации клавиш Photoshop (.kys)
+	Photoshop Step	Шаг Photoshop
 	Pica size definition	Определение размера пики
 	Pick a source folder	Выберите исходную папку
 	Pick an XML file to load	Выберите XML-файл для загрузки
@@ -2030,11 +2157,13 @@ cameraData	Owner	Владелец
 	Pixel Replacement loads the image from the file path stored in each data set.	«Замена пикселов» загружает изображение по пути к файлу, который хранится в каждом наборе данных.
 	Place	Поместить
 	Place Along Path	Расположить вдоль контура
+	Place Custom Shape	Разместить произвольную фигуру
 	Placed files become Smart Objects; off, they become pixel layers.	Помещённые файлы становятся смарт-объектами; если отключено - пиксельными слоями.
 	Places a file at once, without the transform box to size and turn it first.	Помещает файл сразу, без рамки для предварительного изменения размера и поворота.
 	Places points whose color values the Info panel shows.	Расставляет точки, значения цвета в которых показывает панель «Информация».
 	Placing is not available for Bitmap documents.	Помещение недоступно для документов в битовом формате.
 	Placing is not available for Indexed Color documents.	Помещение недоступно для документов в режиме «Индексированный цвет».
+	Play Action	Воспроизвести операцию
 	Playhead	Индикатор времени
 	Plays a sound when a long operation ends.	Воспроизводит звук по окончании долгой операции.
 	Please select the lens profile (LCP) to apply.	Выберите профиль объектива (LCP) для применения.
@@ -2074,11 +2203,13 @@ cameraData	Owner	Владелец
 	Print Resolution	Разрешение для печати
 	Print Resolution Unit	Единица разрешения для печати
 	Print Size Presets	Наборы размеров печати
+	Printer Page	Параметры страницы принтера
 	Printer Profile	Профиль принтера
 	Printer Properties needs an open PhotoCraft window.	Для свойств принтера нужно открытое окно PhotoCraft.
 	Printer discovery is not available in the browser	Поиск принтеров недоступен в браузере
 	Printer discovery is still running. Close and reopen Print after it finishes to try again.	Поиск принтеров ещё идёт. Когда он закончится, закройте и снова откройте окно «Печать».
 	Printer discovery stopped without a result	Поиск принтеров остановился без результата
+	Printers	Принтеры
 gpsData	Processing Method	Метод обработки
 	Profile Mismatches:	Несовпадения профилей:
 	Projection	Проекция
@@ -2105,6 +2236,7 @@ gpsData	Processing Method	Метод обработки
 	RAW Develop Settings	Настройки окна «Обработка RAW»
 	RAW Develop belongs to a different document	«Обработка RAW» относится к другому документу
 	RAW Develop is already open	Обработка RAW уже открыта
+	RAW Develop…	Обработка RAW…
 	RAW color profile unavailable	Цветовой профиль RAW недоступен
 	RGB 16 bit	RGB, 16 бит
 	Radial Symmetry	Радиальная симметрия
@@ -2116,10 +2248,13 @@ gpsData	Processing Method	Метод обработки
 	Raw Data :: Displays the XMP packet in raw RDF/XML form.	Необработанные данные :: Показывает пакет XMP в исходном виде RDF/XML.
 	Raw Options	Параметры Raw
 	Raw Options is already open	Параметры Raw уже открыты
+	Read Before Image	Прочитать изображение «До»
+	Read Composite Pixel	Прочитать пиксель сведённого изображения
 	Reading the layer	Чтение слоя
 	Reads the pen through the tablet driver's WinTab instead of Windows Ink; turn off Windows Ink in the tablet's utility first. Takes effect after PhotoCraft restarts.	Данные пера читаются через WinTab драйвера планшета, а не через Windows Ink; сначала отключите Windows Ink в утилите планшета. Вступит в силу после перезапуска PhotoCraft.
 gpsData	Receiver Movement	Движение приёмника
 	Recent File List Contains	Файлов в списке недавних
+	Record Action	Записать операцию
 	Record Again	Записать снова
 	Recovery Interval	Интервал автосохранения
 	Rectangle tool	Инструмент «Прямоугольник»
@@ -2130,12 +2265,14 @@ gpsData	Receiver Movement	Движение приёмника
 	Reduce the block edges left by JPEG compression and the halos along them. Halos around edges inside a block stay unchanged.	Уменьшает границы блоков, оставшиеся после сжатия JPEG, и ореолы вдоль них. Ореолы вокруг краёв внутри блока не меняются.
 	Release Date	Дата выпуска
 	Relinked Smart Object	Смарт-объект связан заново
+	Reload Plug-ins	Перезагрузить плагины
 	Reloaded the footage	Видеоматериал перезагружен
 	Reloaded {name}: it changed on disk	Файл {name} перезагружен: он изменился на диске
 	Remember to disable the printer's color management in the print settings dialog box.	Не забудьте отключить управление цветом принтера в окне настроек печати.
 	Remember to enable the printer's color management in the print settings dialog box.	Не забудьте включить управление цветом принтера в окне настроек печати.
 	Remove Distortion	Исправить дисторсию
 	Remove Ghosts	Удалить «призраки»
+	Remove Plug-in	Удалить плагин
 	Remove Selected Preset	Удалить выбранный набор
 	Remove Tool Presets After Conversion	Удалить наборы инструментов после преобразования
 	Remove Variable	Удалить переменную
@@ -2151,15 +2288,23 @@ gpsData	Receiver Movement	Движение приёмника
 	Removed the plug-in {name}	Плагин {name} удалён
 	Removes an anchor point from a path.	Убирает узел с контура.
 	Removes red eye from flash photos with a click.	Убирает эффект красных глаз на снимках со вспышкой одним щелчком.
+	Rename Action	Переименовать операцию
+	Rename Document Preset	Переименовать набор для новых документов
+	Rename Export Preset	Переименовать набор экспорта
 	Rename Gradient…	Переименовать градиент…
 	Rename Layers	Переименовать слои
+	Rename Pattern	Переименовать узор
 	Rename Pattern…	Переименовать узор…
+	Rename Snapshot	Переименовать снимок
+	Rename Swatch Group…	Переименовать группу образцов…
+	Rename Swatch…	Переименовать образец…
 	Rename gradients in the Gradients panel	Переименовывайте градиенты на панели «Градиенты»
 	Render the pattern as paint dabs for an impressionist effect	Выводить узор мазками краски для эффекта импрессионизма
 	Rendering	Рендеринг
 	Rendering Intent	Метод рендеринга
 	Reopen Edit Selected Guides to start an edit.	Чтобы начать правку, снова выберите «Изменить выбранные направляющие».
 	Repairs an area with pixels from a source point you pick.	Восстанавливает область пикселями из выбранной вами точки-источника.
+	Replace Actions…	Заменить операции…
 	Replace Adjustment	Заменить коррекцию
 	Replace Existing Data Sets	Заменить существующие наборы данных
 	Replace File	Заменить файл
@@ -2179,15 +2324,19 @@ gpsData	Receiver Movement	Движение приёмника
 	Replaces a selected area with pixels from another area.	Заменяет выделенную область пикселями из другой области.
 	Report a problem	Сообщить о проблеме
 	Reposition	Изменение положения
+	Reset Actions…	Сбросить операции…
+	Reset Adjustment	Сбросить коррекцию
 	Reset All Warning Dialogs	Сбросить все диалоги предупреждений
 	Reset Character	Сбросить параметры символов
 	Reset Depth	Сбросить глубину
+	Reset Layer Mask	Сбросить маску слоя
 	Reset Levels	Сбросить уровни
 	Reset Photo Filters	Сбросить фотофильтры
 	Reset Pixel Aspect Ratios…	Сбросить пиксельные соотношения сторон…
 	Reset Posterize	Сбросить постеризацию
 	Reset Preferences On Quit	Сбросить настройки при выходе
 	Reset Preferences On Quit / Reset All Warning Dialogs	Сбросить настройки при выходе / Сбросить все предупреждения
+	Reset Tool Presets	Сбросить наборы инструментов
 	Reset Tool Presets…	Сбросить наборы инструментов…
 	Reset all strokes	Сбросить все мазки
 	Reset layer mask	Сбросить маску слоя
@@ -2197,6 +2346,9 @@ gpsData	Receiver Movement	Движение приёмника
 	Resize Image During Place	Изменять размер изображения при помещении
 	Resize to Fit	Изменить размер по области
 	Resolution Unit	Единица разрешения
+	Restore Default Gradients	Восстановить стандартные градиенты
+	Restore Default Shapes	Восстановить стандартные фигуры
+	Restore Default Styles	Восстановить стандартные стили
 	Restore Default Workspaces	Восстановить стандартные рабочие среды
 	Restore default settings?	Восстановить настройки по умолчанию?
 	Restore the defaults for every tool?	Восстановить стандартные параметры всех инструментов?
@@ -2219,6 +2371,7 @@ gpsData	Receiver Movement	Движение приёмника
 	Roman Italics	Курсив латиницы
 	Romanian	Румынский
 	Root Note	Основной тон
+	Rotate Brush Tip	Повернуть кончик кисти
 	Rotate Canvas	Повернуть холст
 	Rotate For Best Fit	Поворачивать для лучшего размещения
 	Rotate View tool	Инструмент «Поворот вида»
@@ -2229,11 +2382,15 @@ gpsData	Receiver Movement	Движение приёмника
 	Rulers:	Линейки:
 	Run	Запустить
 	Run Action	Запустить операцию
+	Run Plug-in	Запустить плагин
 smartSvg	SVG editing cancelled: the Smart Object contents changed	Редактирование SVG отменено: содержимое смарт-объекта изменилось
+	SVG editing cancelled: the Smart Object contents changed	Редактирование SVG отменено: содержимое смарт-объекта изменилось
 smartSvg	SVG editing cancelled: the active document changed	Редактирование SVG отменено: сменился активный документ
+	SVG editing cancelled: the active document changed	Редактирование SVG отменено: сменился активный документ
 smartSvg	SVG editor opened. Save the SVG to update this Smart Object.	Редактор SVG открыт. Сохраните SVG, чтобы обновить этот смарт-объект.
 	Same as Source	Та же, что у источника
 	Sample	Образец
+	Sample Color	Взять образец цвета
 	Sample Radius	Радиус выборки
 	Sample Rate	Частота дискретизации
 	Sample Type	Тип сэмпла
@@ -2248,8 +2405,11 @@ smartSvg	SVG editor opened. Save the SVG to update this Smart Object.	Редак
 	Save All is already saving the open documents	Команда «Сохранить все» уже сохраняет открытые документы
 	Save All is not recorded	Команда «Сохранить все» не записывается
 	Save Contact Sheet Settings	Сохранить настройки контактного листа
+	Save Curve Preset…	Сохранить набор кривых…
 	Save Dialog File Format Options	Параметры форматов файлов в диалоге сохранения
+	Save Document Preset	Сохранить набор для новых документов
 	Save Droplet In	Сохранить дроплет в
+	Save Export Preset	Сохранить набор экспорта
 	Save Images failed: {error}	Не удалось сохранить изображения: {error}
 	Save Images stopped. Images saved: {written} of {count}	Сохранение изображений остановлено. Сохранено изображений: {written} из {count}
 	Save Images stopped; the images saved before are kept	Сохранение изображений остановлено; уже сохранённые изображения остаются
@@ -2258,6 +2418,8 @@ smartSvg	SVG editor opened. Save the SVG to update this Smart Object.	Редак
 	Save Log Items To:	Сохранять записи журнала в:
 	Save PDF	Сохранить PDF
 	Save Preset...	Сохранить набор...
+	Save Shadows/Highlights Settings…	Сохранить настройки «Тени/Света»…
+	Save Tool Presets	Сохранить наборы инструментов
 	Save Tool Presets…	Сохранить наборы инструментов…
 	Save a Copy will stop adding "copy" to the suggested file name. If the copy has the same file name and folder as another document, saving it can accidentally overwrite that document and cause loss of work.	Команда «Сохранить копию» перестанет добавлять «copy» к предлагаемому имени файла. Если имя файла и папка копии совпадают с другим документом, при сохранении его можно случайно перезаписать и потерять результаты работы.
 	Save all changes to the current set of menus	Сохранить все изменения в текущем наборе меню
@@ -2324,8 +2486,15 @@ smartSvg	Save to the opened original-format file. Each saved change becomes one 
 	Segment Count:	Число сегментов:
 	Select All Pins	Выделить все булавки
 	Select Border…	Выделить границу…
+	Select Clone Source	Выбрать источник клонирования
 	Select File…	Выбрать файл…
+	Select Gradient	Выбрать градиент
+	Select History State	Выбрать состояние истории
+	Select Layers in Marquee	Выбрать слои рамкой
+	Select Pattern	Выбрать узор
 	Select Pixels	Выделить пиксели
+	Select Snapshot	Выбрать снимок
+	Select Tool Preset	Выбрать набор инструментов
 	Select a data set to apply.	Выберите набор данных для применения.
 	Select a tool preset shown in the list first.	Сначала выберите в списке набор инструментов.
 	Select an Image Folder	Выберите папку с изображениями
@@ -2365,12 +2534,18 @@ smartSvg	Save to the opened original-format file. Each saved change becomes one 
 	Separations	Цветоделение
 	Serbian	Сербский
 	Sessions Only	Только сеансы
+	Set Action Color	Задать цвет операции
+	Set Actions History	Настроить историю операций
 	Set Auto Rotation	Задать автоповорот
 	Set Cache Levels to 2 or higher for optimum GPU performance.	Для наилучшей производительности видеокарты задайте не менее 2 уровней кэша.
 	Set Camera Default	Задать для камеры
+	Set Clone Source	Задать источник клонирования
 	Set Data Points…	Задать точки данных…
 	Set Frame stroke type	Задать тип обводки рамки
 	Set Frame stroke width	Задать толщину обводки рамки
+	Set History Brush Source	Задать источник для кисти истории
+	Set Painting Symmetry	Задать симметрию рисования
+	Set Type Style	Задать стиль текста
 	Set additional options	Задать дополнительные параметры
 	Set additional pen and path options	Задать дополнительные параметры пера и контуров
 	Set align type for stroke	Задать тип выравнивания обводки
@@ -2404,9 +2579,11 @@ smartSvg	Save to the opened original-format file. Each saved change becomes one 
 	Setting description	Описание настройки
 	Shadow Highlight Settings	Параметры теней и светов
 	Shape Burst	Из центра формы
+	Shape Layer Info	Сведения о слое-фигуре
 	Shape Layer Via Copy	Скопировать на новый слой-фигуру
 	Shape Layer Via Cut	Вырезать на новый слой-фигуру
 	Shape Name	Имя фигуры
+	Shape Presets	Наборы фигур
 	Shape bounds	Границы фигуры
 	Shape preview	Просмотр фигуры
 	Shape properties	Свойства фигуры
@@ -2443,7 +2620,9 @@ smartSvg	Save to the opened original-format file. Each saved change becomes one 
 	Show Group	Показать группу
 	Show Inactive Artboard Guides	Показывать направляющие неактивных монтажных областей
 	Show Menu Colors	Показывать цвета меню
+	Show Next Layer Boundary	Показать границы следующего слоя
 	Show Only Crosshair While Painting	Только перекрестье во время рисования
+	Show Previous Layer Boundary	Показать границы предыдущего слоя
 	Show Quick Mask Mode	Показывать режим быстрой маски
 	Show Reference Point when using Transform	Показывать опорную точку при трансформировании
 	Show Screen Mode	Показывать режим экрана
@@ -2461,6 +2640,7 @@ smartSvg	Save to the opened original-format file. Each saved change becomes one 
 	Show or hide this adjustment layer.	Показать или скрыть этот корректирующий слой.
 	Show overlay	Показать наложение
 	Show previously dismissed warning dialogs again?	Снова показывать ранее закрытые предупреждения?
+	Show/Hide Effects	Показать или скрыть эффекты
 	Shows a short explanation when the pointer rests on a control.	Показывает краткое пояснение, когда указатель задерживается на элементе управления.
 	Shows each colour channel in its own colour in the Channels panel instead of in grey.	Показывает каждый цветовой канал в панели «Каналы» его собственным цветом, а не серым.
 	Shows each frame without waiting for the display, so strokes follow the pen sooner but the canvas may tear. Applies at next launch.	Показывает каждый кадр, не дожидаясь экрана: штрихи быстрее следуют за пером, но на холсте возможны разрывы. Применится при следующем запуске.
@@ -2550,6 +2730,7 @@ theme	Soft Light	Soft (светлая)
 	Square Pixels	Квадратные пиксели
 	Square Pixels cannot be deleted.	Квадратные пиксели удалить нельзя.
 	Stack Images	Наложить изображения стопкой
+	Stack Mode: None	Режим стопки: нет
 	Standard Screen Mode Canvas Color	Цвет вокруг холста в стандартном режиме экрана
 	Standard Screen Mode border	Граница стандартного режима экрана
 	Standard Screen Mode color	Цвет стандартного режима экрана
@@ -2569,6 +2750,7 @@ theme	Soft Light	Soft (светлая)
 	Stop opacity: the selected opacity stop's opacity as grey, black for opaque; click to change it	Непрозрачность точки: непрозрачность выбранной точки в виде серого, чёрный означает полную непрозрачность; щёлкните, чтобы изменить
 	Stop recording or playback before changing the Actions library.	Перед изменением библиотеки операций остановите запись или воспроизведение.
 	Stop recording the action before opening a history copy.	Остановите запись операции перед открытием копии из истории.
+	Stop syncing this Smart Object	Прекратить синхронизацию этого смарт-объекта
 	Stopped waiting for the file to answer	Ожидание ответа файла прекращено
 	Stretch Mode	Режим растяжения
 	Stripes	Полосы
@@ -2583,6 +2765,7 @@ theme	Soft Light	Soft (светлая)
 	Strong Red Filter	Сильный красный фильтр
 	Structure	Структура
 	Style Library	Библиотека стилей
+	Style Presets	Наборы стилей
 	Subject Location	Местоположение объекта съёмки
 	Submenu items are hidden so a color cannot be assigned	Пункты подменю скрыты, поэтому цвет назначить нельзя
 	Subtract From Selection	Вычесть из выделения
@@ -2625,6 +2808,7 @@ gpsData	Tag version	Версия тегов
 	Telugu	Телугу
 	Template Folder	Папка шаблонов
 	Tempo	Темп
+	Test Panic	Тестовый сбой
 	Text Anti-aliasing	Сглаживание текста
 	Text Engine	Текстовый движок
 	Text File	Текстовый файл
@@ -2654,11 +2838,17 @@ gpsData	Tag version	Версия тегов
 	The Record Again command changed.	Команда «Записать снова» изменилась.
 	The Ruler tool has been activated while this dialog is open. You may use it to measure the pixel length for use in your scale.	При открытом диалоге активирован инструмент «Линейка». С его помощью можно измерить длину в пикселях для вашего масштаба.
 smartSvg	The SVG exceeds the 16 MiB editor limit	SVG больше предела редактора в 16 МиБ
+	The SVG exceeds the 16 MiB editor limit	SVG больше предела редактора в 16 МиБ
 smartSvg	The SVG exceeds the 16 MiB editor limit; save a smaller SVG to retry	SVG больше предела редактора в 16 МиБ; сохраните SVG меньшего размера, чтобы повторить
+	The SVG exceeds the 16 MiB editor limit; save a smaller SVG to retry	SVG больше предела редактора в 16 МиБ; сохраните SVG меньшего размера, чтобы повторить
 smartSvg	The SVG fingerprint is missing	Отсутствует отпечаток SVG
+	The SVG fingerprint is missing	Отсутствует отпечаток SVG
 smartSvg	The SVG update did not return its fingerprint; syncing stopped	Обновление SVG не вернуло отпечаток; синхронизация остановлена
+	The SVG update did not return its fingerprint; syncing stopped	Обновление SVG не вернуло отпечаток; синхронизация остановлена
 smartSvg	The Smart Object did not export a vector	Смарт-объект не отдал векторные данные
+	The Smart Object did not export a vector	Смарт-объект не отдал векторные данные
 smartSvg	The Smart Object identity is missing	Отсутствует идентификатор смарт-объекта
+	The Smart Object identity is missing	Отсутствует идентификатор смарт-объекта
 	The Spot Healing Brush Tool automatically samples pixels to correct a spot with one step. To manually set the source, use the Healing Brush Tool.	Инструмент «Точечная восстанавливающая кисть» сам берёт пиксели, чтобы исправить пятно за один шаг. Чтобы задать источник вручную, используйте инструмент «Восстанавливающая кисть».
 	The Type editor could not paste	Редактор текста не смог выполнить вставку
 	The action or insertion command changed. Request Insert Menu Item again.	Операция или команда вставки изменились. Запросите «Вставить пункт меню» ещё раз.
@@ -2777,6 +2967,7 @@ smartSvg	The Smart Object identity is missing	Отсутствует идент�
 	The report holds the measured times, your processor, memory, graphics card and system version, the settings you changed, your plug-ins, and the size and layer count of open documents.	Отчёт содержит измеренное время, сведения о процессоре, памяти, видеокарте и версии системы, изменённые вами настройки, ваши плагины, а также размеры и число слоёв открытых документов.
 	The saved RAW color profile is unavailable. The image opened in Display P3.	Сохранённый цветовой профиль RAW недоступен. Изображение открыто в Display P3.
 smartSvg	The saved vector has no valid display preview; save again to retry	В сохранённом векторе нет пригодного изображения для просмотра; сохраните ещё раз, чтобы повторить
+	The saved vector has no valid display preview; save again to retry	В сохранённом векторе нет пригодного изображения для просмотра; сохраните ещё раз, чтобы повторить
 	The selected character has no alternates in its font	У выбранного символа нет вариантов в его шрифте
 	The selected components have no width or height to resize	У выбранных компонентов нет ширины или высоты для изменения размера
 	The selected file must be a path or file name.	Выбранный файл должен быть задан путём или именем файла.
@@ -2810,6 +3001,7 @@ smartSvg	The saved vector has no valid display preview; save again to retry	В �
 	The type layer “{name}” is locked, so its spelling cannot be checked. Skip this locked layer and go on checking?	Текстовый слой «{name}» заблокирован, поэтому проверить орфографию в нём нельзя. Пропустить этот заблокированный слой и продолжить проверку?
 	The value entered is not a valid number.	Введённое значение не является допустимым числом.
 smartSvg	The vector exceeds the 16 MiB editor limit	Вектор больше предела редактора в 16 МиБ
+	The vector exceeds the 16 MiB editor limit	Вектор больше предела редактора в 16 МиБ
 	The video layer changed before it could be converted.	Видеослой изменился до преобразования.
 	The warp changed before its grid could be changed.	Деформация изменилась до того, как удалось изменить её сетку.
 	The {set} set could not be loaded: its file was not found.	Не удалось загрузить комплект {set}: его файл не найден.
@@ -2869,9 +3061,11 @@ gpsData	Time Stamp (GMT)	Отметка времени (GMT)
 	To change a shortcut: choose the set to change, or make a copy with New Set. Click the command's shortcut, press the keys, then press Accept or Enter. OK saves the set.	Чтобы изменить сочетание клавиш, выберите набор или создайте копию кнопкой «Новый набор». Щёлкните сочетание у команды, нажмите клавиши, затем «Принять» или Enter. Кнопка «ОК» сохраняет набор.
 	To make room, close documents you don't need or use Edit › Purge › All.	Чтобы освободить место, закройте ненужные документы или выберите «Редактирование» › «Очистить» › «Все».
 	To turn off menu colors, go to the Interface Preference panel and uncheck Show Menu Colors.	Чтобы отключить цвета меню, откройте настройки интерфейса и снимите флажок «Цвета пунктов меню».
+	Toggle Action Steps	Включить или отключить шаги операции
 	Toggle Guides	Показать или скрыть направляющие
 	Toggle Guides needs an open Warp grid: a Cylinder warp, Warp over type and a Warp being applied have none	Для «Показать или скрыть направляющие» нужна открытая сетка деформации: у цилиндрической деформации, деформации текста и применяемой деформации её нет
 	Toggle Preview Mode	Переключить режим просмотра
+	Toggle Step Dialog	Включить или отключить диалог шага
 	Toggle showing extra tools in the last toolbar slot	Показывать дополнительные инструменты в последней ячейке панели
 	Toggle the Clone Source panel	Показать или скрыть панель «Источник клонирования»
 	Toggle visibility of count group	Вкл/выкл видимость группы счёта
@@ -2916,6 +3110,9 @@ gpsData	Time Stamp (GMT)	Отметка времени (GMT)
 	Turn the overlay on or off to quickly see the affected areas	Включает или отключает наложение, чтобы быстро увидеть затронутые области
 	Turning the scroll wheel zooms the document instead of scrolling it.	Колесо прокрутки меняет масштаб документа, а не прокручивает его.
 	Turns the view without changing the image.	Поворачивает вид, не изменяя изображение.
+	Type Caret	Курсор в тексте
+	Type Layer Info	Сведения о текстовом слое
+	Type Mask	Текстовая маска
 	Type Option	Параметр текста
 	Type Size Presets	Наборы размеров шрифта
 	Type editor	Редактор текста
@@ -2930,22 +3127,28 @@ gpsData	Time Stamp (GMT)	Отметка времени (GMT)
 	Ukrainian	Украинский
 	Unaltered Image	Неизменённое изображение
 	Underlines misspelled words while you edit a type layer, without changing the image	Подчёркивает слова с ошибками при правке текстового слоя, не меняя изображение
+	Undo Actions Library Change	Отменить изменение библиотеки операций
 	Undo Paste Formatting	Отменить вставку форматирования
 	Undo Paste Text	Отменить вставку текста
 	Undo Paste Text with no Formatting	Отменить вставку текста без форматирования
+	Undo Typing	Отменить ввод текста
 	Ungrouped Actions	Операции без группы
 	Unicode (UTF-16)	Юникод (UTF-16)
 	Unicode (UTF-8)	Юникод (UTF-8)
 	Units the rulers use	Единицы измерения линеек
 	Units to use for type	Единицы измерения для текста
+	Unlink Layers	Отменить связь слоёв
 	Unlink Vector Mask	Отсоединить векторную маску
 	Unsharp Mask Layer…	Слой нерезкого маскирования…
 	Untitled Brushes.abr	Кисти без имени.abr
 	Untitled Gradients.GRD	Градиенты без имени.GRD
+	Update SVG Contents	Обновить содержимое SVG
+	Update Vector Contents	Обновить векторное содержимое
 	Update checks are not available here	Проверка обновлений здесь недоступна
 	Update shortcuts for shared commands across tools and taskspaces	Обновлять комбинации клавиш общих команд во всех инструментах и режимах задач
 	Updated linked smart objects changed on disk	Обновлены связанные смарт-объекты, изменённые на диске
 	Updated the Smart Object contents	Содержимое смарт-объекта обновлено
+	Updates wait while another document or an editing dialog is active.	Обновления ждут, пока активен другой документ или открыто окно редактирования.
 	Urdu	Урду
 	Use Auto when a raw has no saved adjustments or selected develop preset.	Применять автокоррекцию, если у RAW нет сохранённых коррекций и не выбран набор обработки.
 	Use Auto-Spacing	Автоматические интервалы
@@ -2976,6 +3179,7 @@ gpsData	Time Stamp (GMT)	Отметка времени (GMT)
 	Use Shift Key for Tool Switch	Переключать инструменты с клавишей Shift
 	Use Smart Quotes	Типографские кавычки
 	Use Specific Defaults by Camera Model	Отдельные настройки для моделей камер
+	Use Swatch	Использовать образец
 	Use Upper Case	Прописными буквами
 	Use WinTab	Использовать WinTab
 	Use a folder	Использовать папку
@@ -3007,6 +3211,8 @@ gpsData	Time Stamp (GMT)	Отметка времени (GMT)
 	Variables let each data set control a layer's visibility, text or replacement pixels.	С помощью переменных каждый набор данных управляет видимостью слоя, его текстом или заменяющими пикселями.
 	Vary Round Brush Hardness based on HUD vertical movement	Менять жёсткость круглой кисти вертикальным движением в HUD
 smartSvg	Vector	Вектор
+	Vector	Вектор
+	Vector Mask Info	Сведения о векторной маске
 smartSvg	Vector editor opened. Save the original-format file to update this Smart Object.	Векторный редактор открыт. Сохраните файл в исходном формате, чтобы обновить этот смарт-объект.
 	Vertical Perspective	Вертикальная перспектива
 	Vertical Type Mask tool	Инструмент «Вертикальный текст-маска»
@@ -3016,6 +3222,7 @@ smartSvg	Vector editor opened. Save the original-format file to update this Smar
 	Video Frame Height	Высота видеокадра
 	Video Frame Width	Ширина видеокадра
 	Vietnamese	Вьетнамский
+	View Layer Mask	Просмотреть маску слоя
 	View Mask Properties	Показать свойства маски
 	View previous state	Посмотреть предыдущее состояние
 	Vignette	Виньетка
@@ -3027,6 +3234,7 @@ smartSvg	Vector editor opened. Save the original-format file to update this Smar
 	Waiting removals	Ожидающие удаления
 	Warning: Could not detect camera metadata. Use the "File > Scripts > Load Images into Stack..." script to preserve metadata for Vignette Removal and/or Geometric Distortion.	Внимание: не удалось найти метаданные камеры. Чтобы сохранить их для удаления виньетирования и коррекции геометрической дисторсии, используйте сценарий «Файл > Сценарии > Загрузить файлы в стопку...».
 	Warning: For better Vignette Removal results, shoot with the same camera, lens, aperture, resolution, orientation, focal length and focus settings.	Внимание: чтобы виньетирование удалялось лучше, снимайте с одинаковыми камерой, объективом, диафрагмой, разрешением, ориентацией, фокусным расстоянием и фокусировкой.
+	Warp Grid	Сетка деформации
 	Warp doesn't work on a group	Деформация не работает с группой
 	Warp guide lines	Направляющие деформации
 	Warp is still being applied	Деформация ещё применяется
@@ -6691,6 +6899,10 @@ smartSvg	{kind} update failed; change the working file and save to retry: {error
 	{name}: no clips	{name}: нет клипов
 @plural	{n} action file loaded|{n} action files loaded	Загружен {n} файл операций|Загружены {n} файла операций|Загружено {n} файлов операций
 @plural	{n} action|{n} actions	{n} операция|{n} операции|{n} операций
+@plural	{n} brush preset moved to {group}.|{n} brush presets moved to {group}.	В группу {group} перемещён {n} набор кистей.|В группу {group} перемещено {n} набора кистей.|В группу {group} перемещено {n} наборов кистей.
+@plural	{n} brush preset was deleted.|{n} brush presets were deleted.	Удалён {n} набор кистей.|Удалено {n} набора кистей.|Удалено {n} наборов кистей.
+@plural	{n} brush preset was moved.|{n} brush presets were moved.	Перемещён {n} набор кистей.|Перемещено {n} набора кистей.|Перемещено {n} наборов кистей.
+@plural	{n} character style loaded|{n} character styles loaded	Загружен {n} стиль символов|Загружено {n} стиля символов|Загружено {n} стилей символов
 	{n} commands are not in PhotoCraft.	Команд, которых нет в PhotoCraft: {n}.
 @plural	{n} file could not be loaded: {errors}|{n} files could not be loaded: {errors}	Не удалось загрузить {n} файл: {errors}|Не удалось загрузить {n} файла: {errors}|Не удалось загрузить {n} файлов: {errors}
 	{n} fps	{n} кадр/с
@@ -6699,6 +6911,7 @@ smartSvg	{kind} update failed; change the working file and save to retry: {error
 	{n} match	Найдено: {n}
 @plural	{n} mip level|{n} mip levels	{n} MIP-уровень|{n} MIP-уровня|{n} MIP-уровней
 	{n} of {max} sample points	{n} из {max} точек замера
+@plural	{n} paragraph style loaded|{n} paragraph styles loaded	Загружен {n} стиль абзаца|Загружено {n} стиля абзацев|Загружено {n} стилей абзацев
 @plural	{n} plane|{n} planes	{n} плоскость|{n} плоскости|{n} плоскостей
 @plural	{n} preset|{n} presets	{n} набор|{n} набора|{n} наборов
 @plural	{n} sample point removed|{n} sample points removed	Удалена {n} точка замера|Удалены {n} точки замера|Удалено {n} точек замера
@@ -6706,6 +6919,8 @@ smartSvg	{kind} update failed; change the working file and save to retry: {error
 @plural	{n} slice|{n} slices	{n} фрагмент|{n} фрагмента|{n} фрагментов
 @plural	{n} step has no PhotoCraft equivalent yet|{n} steps have no PhotoCraft equivalent yet	{n} шаг пока не имеет эквивалента в PhotoCraft|{n} шага пока не имеют эквивалента в PhotoCraft|{n} шагов пока не имеют эквивалента в PhotoCraft
 @plural	{n} step with no Photoshop equivalent left out|{n} steps with no Photoshop equivalent left out	Пропущен {n} шаг без эквивалента в Photoshop|Пропущены {n} шага без эквивалента в Photoshop|Пропущено {n} шагов без эквивалента в Photoshop
+@plural	{n} style in this file is a duplicate: the document already has a style with its name.|{n} styles in this file are duplicates: the document already has styles with their names.	{n} стиль в этом файле является дубликатом: в документе уже есть стиль с таким именем.|{n} стиля в этом файле являются дубликатами: в документе уже есть стили с такими именами.|{n} стилей в этом файле являются дубликатами: в документе уже есть стили с такими именами.
+@plural	{n} style is unique and will be added.|{n} styles are unique and will be added.	{n} стиль уникален и будет добавлен.|{n} стиля уникальны и будут добавлены.|{n} стилей уникальны и будут добавлены.
 @plural	{n} type style loaded|{n} type styles loaded	{n} стиль текста загружен|{n} стиля текста загружены|{n} стилей текста загружено
 @plural	{n} was kept as the document has it|{n} were kept as the document has them	{n} оставлен как в документе|{n} оставлены как в документе|{n} оставлено как в документе
 	{path}: the path is not valid Unicode; rename the file and open it again.	{path}: путь не является допустимым Unicode; переименуйте файл и откройте его снова.
