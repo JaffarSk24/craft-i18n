@@ -5444,7 +5444,7 @@ document	Orientation	Ориентация
 	Preview	Просмотр
 	Preview Image	Просмотр изображения
 	Preview on canvas when reordering layers	Предпросмотр на холсте при изменении порядка слоёв
-	Preview size	Preview size
+	Preview size	Размер предпросмотра
 	Previous Brush	Предыдущая кисть
 	Previous Document	Предыдущий документ
 	Previous frame	Предыдущий кадр
@@ -5463,7 +5463,7 @@ document	Orientation	Ориентация
 	Prime105	Prime 105
 	Prime35	Prime 35
 	Print One Copy	Печать одной копии
-	Print preview image	Print preview image
+	Print preview image	Изображение предпросмотра печати
 	Print resolution	Разрешение при печати
 	Print Resolution:	Разрешение печати:
 	Print Settings…	Параметры печати…
@@ -5818,7 +5818,7 @@ cameraRaw	Saturation	Насыщенность
 	Saved a copy as {path}	Копия сохранена как {path}
 	Saved contours to {file}	Контуры сохранены в {file}
 @plural	Saved for Web: {n} file|Saved for Web: {n} files	Сохранено для Web: {n} файл|Сохранено для Web: {n} файла|Сохранено для Web: {n} файлов
-	Saved Multichannel	Saved Multichannel
+	Saved Multichannel	Сохранённый многоканальный
 	Saved RAW Develop settings to {file}	Настройки Обработка RAW сохранены в {file}
 	Saved {name}	Сохранено: {name}
 @plural	Saved {n} action to {file}|Saved {n} actions to {file}	Сохранена {n} операция в {file}|Сохранены {n} операции в {file}|Сохранено {n} операций в {file}
@@ -6304,7 +6304,7 @@ cameraRaw	Texture	Текстура
 	The fill for this layer must be rasterized before proceeding. It will no longer be editable as a fill. Rasterize the fill?	Перед продолжением необходимо растрировать этот слой заливки. Содержимое заливки перестанет быть редактируемым. Растрировать слой?
 	The frame is locked	Рамка заблокирована
 	The frame is unavailable	Рамка недоступна
-	The GPU compositor is still being prepared	The GPU compositor is still being prepared
+	The GPU compositor is still being prepared	компоновщик GPU ещё готовится
 	The GPU compositor wasn't used: {reason}	Компоновщик GPU не использовался: {reason}
 	The gradient the Gradient tool paints with	Градиент, которым рисует инструмент «Градиент»
 	The History Brush source was deleted: set a new source in the History panel	Источник кисти истории был удалён: задайте новый источник на панели «История»
