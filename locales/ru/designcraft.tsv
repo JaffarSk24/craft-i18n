@@ -25,9 +25,13 @@
 	(default)	(по умолчанию)
 	(missing target)	(цель отсутствует)
 	(missing)	(отсутствует)
+	(modified)	(изменено)
 	(no effects)	(нет эффектов)
 	(not in {format})	(нет в {format})
 	(profile differs)	(профиль отличается)
+	(unchanged)	(без изменений)
+	+Bin	+двоич.
+	+LOC	+строк
 	0.001 to 10	от 0,001 до 10
 	1 Parent Character	1 базовый знак
 	1 Ruby Character	1 знак руби
@@ -60,6 +64,7 @@
 	Active Layer	Активный слой
 	Add Action	Добавить действие
 	Add Anchor Point Tool	Инструмент «Добавить опорную точку»
+	Add Button Action	Добавить действие кнопки
 	Add Mark	Добавить знак
 	Add RGB Swatch	Добавить образец RGB
 	Add Size	Добавить размер
@@ -68,6 +73,7 @@
 	Add a Count (*2, †2)	Добавлять счётчик (*2, †2)
 	Add an object effect to the selected target	Добавить эффект объекта к выбранной части
 	Add at least one version.	Добавьте хотя бы одну версию.
+	Add or Remove Rows or Columns	Добавить или удалить строки или столбцы
 	Add to Flex Layout	Добавить в гибкий макет
 	Add to Next Spread	Добавить к следующему развороту
 	Add to the name	Добавить к имени
@@ -115,8 +121,10 @@
 	All graphics with the same extension	Все графические объекты с тем же расширением
 	Allow Agent Control	Разрешить управление агентами
 	Allow Document Pages to Shuffle	Разрешить перемешивание страниц документа
+	Allowed sizes	Допустимые размеры
 	Along a thin element, such as a black keyline, a trap is at most half as wide as the element.	Вдоль тонкого элемента, например чёрной контурной линии, ширина треппинга не превышает половины ширины элемента.
 	Along the Line:	Вдоль строки:
+	Alternate layout	Альтернативный макет
 	Alternates	Альтернативные знаки
 	Alternating Column Fills	Чередующиеся заливки столбцов
 	Alternating Column Strokes…	Чередование обводки столбцов…
@@ -187,6 +195,7 @@
 	Auto Rename	Переименовать автоматически
 	Auto Tate-Chu-Yoko	Авто тате-тю-ёко
 	Auto Tate-chu-yoko Settings	Параметры авто тате-тю-ёко
+	Auto size	Авторазмер
 	Auto-Collapse Iconic Panels	Автоматически сворачивать панели в виде значков
 	Auto-Size	Авторазмер
 	Auto-Sizing	Авторазмер
@@ -221,16 +230,20 @@
 	Black width is 0	Ширина для чёрного равна 0
 	Black:	Чёрный:
 	Blank Document Presets	Наборы пустых документов
+	Bleed out of range	Выпуск под обрез вне допустимого диапазона
 	Bleed, no marks	Выпуск под обрез, без меток
 	Blending	Наложение
 	Blue areas print as rich black	Синие области печатаются насыщенным чёрным
 	Book Name:	Имя книги:
+	Book Table of Contents Freshness	Актуальность оглавления книги
 	Book Table of Contents refreshed.	Оглавление книги обновлено.
 	Book closed.	Книга закрыта.
 	Book documents	Документы книги
 	Book numbering or TOC needs updating: save the TOC, Update Numbering or Refresh Table of Contents.	Нужно обновить нумерацию или оглавление книги: сохраните оглавление, выполните «Обновить нумерацию» или «Обновить оглавление».
 	Book saved: {path}	Книга сохранена: {path}
+	Booklet Plan	План буклета
 	Booklet Type:	Тип буклета:
+	Bookmarks panel	Панель «Закладки»
 	Both Right & Left Sides	С обеих сторон
 	Both Sides	С обеих сторон
 	Both pages of the parent spread	Обе страницы разворота-шаблона
@@ -257,6 +270,9 @@
 	Bullets	Маркеры
 	Bullets and Numbering…	Маркеры и нумерация…
 	Bunri-Kinshi	Бунри-кинси
+	Button Action Issues	Проблемы с действиями кнопки
+	Button Action Kinds	Типы действий кнопки
+	Button Preview State	Состояние предпросмотра кнопки
 	Button URL	URL-адрес кнопки
 	Button target page	Целевая страница кнопки
 	CMYK Policy:	Правило для CMYK:
@@ -293,6 +309,7 @@
 	Change Object Format Options	Параметры замены формата объекта
 	Change Object Format:	Заменить формат объекта:
 	Change Tab	Изменить табуляцию
+	Changed	Изменено
 	Changed for this job: {count}	Изменено для этого задания: {count}
 	Changed in this document	Изменён в этом документе
 	Chapters Outside the Book's Folder	Главы вне папки книги
@@ -329,6 +346,7 @@
 	Ciceros	Цицеро
 	Clear All Tabs	Удалить все табуляции
 	Clear Attributes Not Defined By Style	Удалить атрибуты, не заданные стилем
+	Clear Cells	Очистить ячейки
 	Clear Effects	Удалить эффекты
 	Clear Object Style Overrides	Удалить переопределения стиля объекта
 	Clear all effects and make object opaque	Удалить все эффекты и сделать объект непрозрачным
@@ -376,6 +394,7 @@
 	Column Gutter	Межколонник
 	Column Strokes	Обводки столбцов
 	Column Strokes in Front	Обводки столбцов сверху
+	Column gutter	Межколонник
 	Column {n}	Столбец {n}
 	Commands	Команды
 	Commit Preview	Применить предпросмотр
@@ -390,6 +409,7 @@
 	Composite RGB is unavailable: PDF/X files are CMYK.	Композит RGB недоступен: файлы PDF/X в CMYK.
 	Compress Images	Сжимать изображения
 	Compression:	Сжатие:
+	Conflicts	Конфликты
 	Constrain proportions	Сохранять пропорции
 	Content Collector Tool	Инструмент «Сборщик содержимого»
 	Content In Front	Содержимое впереди
@@ -416,6 +436,7 @@
 	Convert to Flex Layout	Преобразовать в гибкий макет
 	Convert to Process	Преобразовать в триадные
 	Copies must be a whole number from 1 to 999.	Число копий должно быть целым от 1 до 999.
+	Copy Pages from Document	Копировать страницы из документа
 	Copy To Group	Копировать в группу
 	Copy To Group…	Копировать в группу…
 	Copy Version	Копировать версию
@@ -426,6 +447,7 @@
 	Couldn't write recovery data: {error}	Не удалось записать данные восстановления: {error}
 	Count:	Количество:
 	Cover Image:	Изображение обложки:
+	Cover image	Изображение обложки
 	Cover image (PNG, JPEG)	Изображение обложки (PNG, JPEG)
 	Create Flex Layout	Создать гибкий макет
 	Create Links When Placing Text and Spreadsheet Files	Создавать связи при помещении текстовых файлов и таблиц
@@ -459,14 +481,18 @@
 	Default style for new text frames	Стиль по умолчанию для новых текстовых рамок
 	Default:	По умолчанию:
 	Define Profiles…	Определить профили…
+	Definition	Определение
 	Delete Anchor Point Tool	Инструмент «Удалить опорную точку»
+	Delete Button Action	Удалить действие кнопки
 	Delete Cell Style	Удалить стиль ячейки
 	Delete Character Style	Удалить стиль символа
 	Delete Character Style…	Удалить стиль символа…
 	Delete Document Preset	Удалить набор настроек документа
 	Delete Element	Удалить элемент
 	Delete Export Preset	Удалить набор настроек экспорта
+	Delete History State	Удалить состояние истории
 	Delete Object Style	Удалить стиль объекта
+	Delete Object Style…	Удалить стиль объекта…
 	Delete Paragraph Style…	Удалить стиль абзаца…
 	Delete Points	Удалить точки
 	Delete Preset	Удалить набор
@@ -478,9 +504,11 @@
 	Delete Style Group…	Удалить группу стилей…
 	Delete Style…	Удалить стиль…
 	Delete Surrounding Text	Удалить окружающий текст
+	Delete TOC Style	Удалить стиль оглавления
 	Delete Tab	Удалить табуляцию
 	Delete Table Style	Удалить стиль таблицы
 	Delete Trap Preset	Удалить набор треппинга
+	Delete Trap Presets	Удалить наборы треппинга
 	Delete Trap Presets…	Удалить наборы треппинга…
 	Delete selected pages	Удалить выбранные страницы
 	Delete the cell style "{name}"?	Удалить стиль ячейки «{name}»?
@@ -549,6 +577,8 @@
 	Document Chapter Numbering	Нумерация глав документа
 	Document Folder	Папка документа
 	Document Name	Имя документа
+	Document Output Settings	Параметры вывода документа
+	Document Profiles	Профили документа
 	Document:	Документ:
 	Document: {name}	Документ: {name}
 	Does not fit the paper	Не помещается на бумаге
@@ -562,12 +592,16 @@
 	Drag Rows or Columns	Перетащить строки или столбцы
 	Drag to draw the table, press Enter to place it at the pointer, or press Esc to cancel.	Перетащите, чтобы нарисовать таблицу, нажмите Enter, чтобы разместить её в позиции указателя, или Esc для отмены.
 	Drop Caps	Буквицы
+	Duplicate Cell Style	Дублировать стиль ячейки
 	Duplicate Group	Дублировать группу
+	Duplicate Object Style	Дублировать стиль объекта
 	Duplicate Preset	Дублировать набор
 	Duplicate Spread at End of Document	Дублировать разворот в конец документа
 	Duplicate Spreads	Дублировать развороты
 	Duplicate Spreads at End of Document	Дублировать развороты в конец документа
 	Duplicate Style	Дублировать стиль
+	Duplicate Table Style	Дублировать стиль таблицы
+	Duplicate Trap Preset	Дублировать набор треппинга
 	Duplicate version	Дублировать версию
 	Duplicated 1 column	Дублирован 1 столбец
 	Duplicated 1 row	Дублирована 1 строка
@@ -577,12 +611,15 @@
 	EPUB Split Document	Разделение документа EPUB
 	Each page of this spread becomes one image at {ppi} ppi: parent items on it involve transparency.	Каждая страница этого разворота становится одним изображением с разрешением {ppi} ppi: элементы шаблона на ней используют прозрачность.
 	Edge:	Край:
+	Edit Button Action	Изменить действие кнопки
 	Edit Preflight Profile…	Изменить профиль предпечатной проверки…
 	Edit a Copy…	Изменить копию…
 	Edit nested tables in Layout view	Вложенные таблицы редактируются в режиме макета
 	Edit page size	Изменить размер страницы
 	Edit the gradient's stops in the Gradient panel.	Редактируйте точки градиента на панели «Градиент».
 	Editing parent {label}	Редактирование шаблона {label}
+	Editorial	Редакторские
+	Effects Levels	Уровни эффектов
 	Effects applied: double-click or press Enter to edit them	Эффекты применены: дважды щёлкните или нажмите Enter, чтобы изменить их
 	Effects level: {level}	Уровень эффектов: {level}
 	Effects levels	Уровни эффектов
@@ -597,6 +634,7 @@
 	Em Box Top/Right	Верх/право кегельной площадки
 	Email Address:	Адрес эл. почты:
 	Embed Preflight Profile	Встроить профиль предпечатной проверки
+	Embed Preset	Встроить набор
 	Embed Working Profile Into New Documents	Внедрять рабочий профиль в новые документы
 	Embed in Document	Встроить в документ
 	Embed this profile	Встроить этот профиль
@@ -642,7 +680,10 @@
 	Existing	Существующий
 	Expand Panels	Развернуть панели
 	Export Images…	Экспорт изображений…
+	Export JPEG…	Экспорт в JPEG…
+	Export PNG…	Экспорт в PNG…
 	Export PowerPoint…	Экспорт в PowerPoint…
+	Export Preset	Экспортировать набор
 	Export Presets	Наборы настроек экспорта
 	Export Preset…	Экспортировать набор…
 	Export Warnings	Предупреждения экспорта
@@ -651,9 +692,13 @@
 	Exported {count} image file(s)	Экспортировано файлов изображений: {count}
 	Exported {name} to {file}.	Экспортировано: {name} в {file}.
 	Exported {n} files	Экспортировано файлов: {n}
+	Extend Cell Selection	Расширить выделение ячеек
+	Extension	Расширение
 	Extra Large	Очень большой
 	Extra Small	Очень малый
 	Extract Color Theme	Извлечь цветовую тему
+	Facing pages	Разворотные страницы
+	Family	Семейство
 	Fancy	Причудливый
 	Favorite	Избранное
 	Feather Width:	Ширина растушёвки:
@@ -673,6 +718,7 @@
 	Find Missing Links	Поиск отсутствующих связей
 	Find Missing Links When Opening	Искать отсутствующие связи при открытии
 	Find Missing Links…	Найти отсутствующие связи…
+	Find Next (Object)	Найти далее (объект)
 	Find Object Format Options	Параметры поиска формата объекта
 	Find Object Format:	Найти формат объекта:
 	Find and Relink Automatically	Найти и восстановить автоматически
@@ -704,6 +750,7 @@
 	Folder of the Original Link	Папка исходной связи
 	Font Family	Семейство шрифтов
 	Font Style	Начертание
+	Font size limits must satisfy {lowest} <= min <= max <= {highest} pt	Пределы размера шрифта должны удовлетворять условию {lowest} <= мин. <= макс. <= {highest} пт
 	Fonts: {used} in use, {missing} unavailable	Шрифты: используется {used}, недоступно {missing}
 	Footer	Нижний колонтитул
 	For images above (ppi):	Для изображений выше (ppi):
@@ -729,6 +776,7 @@
 	Found 9	Найдено 9
 	Found Text	Найденный текст
 	Found {count} missing links near the document	Найдено отсутствующих связей рядом с документом: {count}
+	Frame	Рамка
 	Frame Edges	Края рамок
 	Free Transform Tool	Инструмент «Свободное трансформирование»
 	Full-Width Line-End Punctuation	Полноширинная пунктуация в конце строки
@@ -739,7 +787,9 @@
 	Generate Report	Создать отчёт
 	Georgian	Грузинский
 	Get Cell Diagonal Lines	Получить диагональные линии ячейки
+	Get Cell Options	Получить параметры ячейки
 	Get Cell Stroke	Получить обводку ячейки
+	Get Table Layout	Получить макет таблицы
 	Get Tabs	Получить табуляции
 	Glyph	Глиф
 	Glyph ID	ID глифа
@@ -747,6 +797,7 @@
 	Glyph Set	Набор глифов
 	Glyph:	Глиф:
 	Glyphs…	Глифы…
+	Go to History State	Перейти к состоянию истории
 	Go to page {page}	Перейти к странице {page}
 	Gold	Золотой
 	Grab bag	Разное
@@ -774,6 +825,7 @@
 	Header	Верхний колонтитул
 	Header Columns	Столбцы заголовка
 	Headers and Footers	Верхние и нижние колонтитулы
+	Headers and Footers…	Верхние и нижние колонтитулы…
 	Heading	Заголовок
 	Height and Width (Keep Proportions)	Высота и ширина (сохранять пропорции)
 	Hidden Characters	Скрытые символы
@@ -781,10 +833,12 @@
 	Hidden Until Triggered	Скрыта до срабатывания
 	Hide Spread	Скрыть разворот
 	Hide Styles	Скрыть начертания
+	Hide or Unhide Spread	Скрыть или показать разворот
 	Highlight Opacity:	Непрозрачность подсветки:
 	Highlight:	Свет:
 	Historical Forms	Исторические формы
 	Historical Ligatures	Исторические лигатуры
+	History States	Состояния истории
 	Horizontal & Vertical	По горизонтали и вертикали
 	Horizontal Kana	Горизонтальная кана
 	Horizontal Spacing	Горизонтальный интервал
@@ -796,6 +850,7 @@
 	IDML Losses	Потери IDML
 	IDML can't keep all of this document. Saving it as IDML loses:	IDML не может сохранить всё содержимое этого документа. При сохранении в IDML будет потеряно:
 	Icons	Значки
+	Identifier	Идентификатор
 	Ideographic Space	Идеографический пробел
 	Ignore Optical Margin	Игнорировать оптическое выравнивание полей
 	Ignore Text Wrap	Игнорировать обтекание текстом
@@ -807,8 +862,10 @@
 	Image import cancelled while a dialog is open	Импорт изображения отменён, пока открыто диалоговое окно
 	Image loaded for placement	Изображение загружено для размещения
 	Import InDesign Shortcut Set	Импорт набора сочетаний InDesign
+	Import Presets	Импортировать наборы
 	Import Presets…	Импортировать наборы…
 	Import Warnings	Предупреждения импорта
+	Import as New Set	Импортировать как новый набор
 	Import cancelled: the originating document has closed	Импорт отменён: исходный документ закрыт
 	Imported	Импортирован
 	Imported 1 preset.	Импортирован 1 набор.
@@ -843,11 +900,13 @@
 	Inner Vertical	Внутренние вертикальные
 	Insert Columns	Вставить столбцы
 	Insert Field	Вставить поле
+	Insert Kashidas	Вставлять кашиды
 	Insert Rows	Вставить строки
 	Inset	Отступ внутрь
 	Inset Spacing	Внутренние отступы
 	Inside Gutter:	Внутренний межколонник:
 	Inside:	Внутри:
+	Instructions	Инструкции
 	Intent	Метод преобразования
 	Intents	Методы преобразования
 	Interactive PDF	Интерактивный PDF
@@ -882,6 +941,7 @@
 	Keep Existing	Оставить существующее
 	Keep Lines Together	Не разрывать строки
 	Keep Options	Параметры удержания
+	Keep Print Settings	Сохранить параметры печати
 	Keep the colour numbers	Сохранить значения цветов
 	Keep the graphic in a file and link to it	Хранить графический объект в файле и связать с ним
 	Keep with Next Row	Не отрывать от следующей строки
@@ -908,10 +968,12 @@
 	Layer:	Слой:
 	Layers:	Слои:
 	Layout adjusted: {changes}.	Макет настроен: {changes}.
+	Layout page	Страница макета
 	Layouts	Макеты
 	Layout…	Макет…
 	Leader:	Заполнитель:
 	Leading Model:	Модель интерлиньяжа:
+	Leading Step	Шаг интерлиньяжа
 	Leave	Не менять
 	Leave as is (use the working space)	Оставить как есть (использовать рабочее пространство)
 	Left Border	Левая граница
@@ -920,6 +982,7 @@
 	Left Side	С левой стороны
 	Left Stroke	Обводка слева
 	Left-aligned tab	Табуляция по левому краю
+	Left-to-Right	Слева направо
 	Left-to-Right Mark	Метка «слева направо»
 	Left-to-Right Paragraph Direction	Направление абзаца слева направо
 	Left/Right Position:	Положение слева/справа:
@@ -937,11 +1000,13 @@
 	Line Spacing:	Межстрочный интервал:
 	Line Stroke	Обводка линии
 	Line Tool	Инструмент «Линия»
+	Line breaks	Разрывы строк
 	Lines:	Строк:
 	Lining	Прописные цифры
 	Link Anchored Caption	Привязать подпись по ссылке
 	Link Checks	Проверки связей
 	Link Options	Параметры связи
+	Link Summary	Сводка по связям
 	Links Need Attention	Связи требуют внимания
 	Links and Images: {found} linked, {modified} changed, {missing} not found	Связи и изображения: связано {found}, изменено {modified}, не найдено {missing}
 	Liquid Page Rule:	Правило жидкой страницы:
@@ -953,6 +1018,7 @@
 	Load All Text Styles…	Загрузить все стили текста…
 	Load Cell Styles…	Загрузить стили ячеек…
 	Load Character Styles…	Загрузить стили символов…
+	Load Document Fonts	Загрузить шрифты документа
 	Load Glyph In Find	Подставить глиф в поиск
 	Load Object Styles…	Загрузить стили объектов…
 	Load Paragraph Styles…	Загрузить стили абзацев…
@@ -980,6 +1046,7 @@
 	Manage Presets…	Управление наборами…
 	Manual	Вручную
 	Marathi	Маратхи
+	Margins out of range	Поля вне допустимого диапазона
 	Mark	Знак
 	Mark Positioning	Позиционирование знаков
 	Marker	Маркер
@@ -995,6 +1062,7 @@
 	Medium Sample Text Size	Средний размер образца
 	Menu	Меню
 	Merge Consecutive Borders and Shading	Объединять соседние границы и заливки
+	Merge User Dictionary	Объединить пользовательский словарь с документом
 	Middle Left	Посередине слева
 	Middle Right	Посередине справа
 	Min	Мин.
@@ -1015,6 +1083,8 @@
 	Mojikumi Set:	Набор модзикуми:
 	Monospaced	Моноширинный
 	Most Recent Folder	Последняя использованная папка
+	Move Book Document	Переместить документ книги
+	Move Button Action	Переместить действие кнопки
 	Move Element	Переместить элемент
 	Move Guides	Переместить направляющие
 	Move In	Переместить внутрь
@@ -1026,6 +1096,7 @@
 	Move panel column	Переместить столбец панелей
 	Move panel window	Переместить окно панели
 	Move tab group	Переместить группу вкладок
+	Move to Cell	Перейти к ячейке
 	Moved <{tag}> down	<{tag}> перемещён вниз
 	Moved <{tag}> in	<{tag}> перемещён внутрь
 	Moved <{tag}> out	<{tag}> перемещён наружу
@@ -1033,6 +1104,7 @@
 	Multi-State Object {id}	Объект с несколькими состояниями {id}
 	Multiline Off	Многострочный режим: выкл.
 	Multiline On	Многострочный режим: вкл.
+	N/A	Н/Д
 	Name with Color Value	Имя по значению цвета
 	Needs numbering update	Требуется обновить нумерацию
 	Needs the desktop app: the browser can't look for files by name	Нужно настольное приложение: браузер не может искать файлы по имени
@@ -1041,6 +1113,8 @@
 	Neutral Density	Нейтральная плотность
 	Neutral Density: {ink}	Нейтральная плотность: {ink}
 	New Cell Style	Новый стиль ячеек
+	New Document Defaults	Параметры новых документов по умолчанию
+	New Document from History State	Создать документ из состояния истории
 	New Element	Новый элемент
 	New Group From Styles…	Новая группа из стилей…
 	New Group…	Новая группа…
@@ -1052,6 +1126,7 @@
 	New Trap Preset	Новый набор треппинга
 	New Trap Preset…	Новый набор треппинга…
 	New extension	Новое расширение
+	New shortcut:	Новое сочетание клавиш:
 	Next Columns	Следующие столбцы
 	Next Rows	Следующие строки
 	No Adjustment	Без настройки
@@ -1151,7 +1226,9 @@
 	Only exact file names are searched.	Поиск ведётся только по точным именам файлов.
 	Only facing pages can be split	Разделить можно только разворотные страницы
 	Only part of the folder was searched: it holds more files than one search reads.	Просмотрена только часть папки: в ней больше файлов, чем читается за один поиск.
+	Open Book Document	Открыть документ книги
 	Open Book Document with Its Errors	Открыть документ книги с его ошибками
+	Open Package	Открыть пакет
 	Open Package Folder…	Открыть папку пакета…
 	Open Recent File	Открыть недавний файл
 	Open a document first	Сначала откройте документ
@@ -1179,6 +1256,7 @@
 	Over the limit: light red is a little over, dark red is far over	Превышение лимита: светло-красный означает небольшое, тёмно-красный сильное
 	Overrides: 	Переопределения: 
 	PDF File	Файл PDF
+	PDF Presets	Наборы PDF
 	PDF export uses another preset with the current settings.	При экспорте PDF с текущими настройками используется другой набор.
 	PDF import cancelled: the originating document has closed	Импорт PDF отменён: исходный документ закрыт
 	PDF settings	Параметры PDF
@@ -1188,8 +1266,11 @@
 	Page Options	Параметры страницы
 	Page Order	Порядок страниц
 	Page Size:	Размер страницы:
+	Page Sizes	Размеры страниц
 	Page Tool	Инструмент «Страница»
+	Page layout	Вёрстка страниц
 	Page range not understood: {text}	Не удалось распознать диапазон страниц: {text}
+	Page size out of range (1 pt to 216 in)	Размер страницы вне допустимого диапазона (от 1 пт до 216 дюймов)
 	Page {label} of {count}	Страница {label} из {count}
 	Page {name} is on a hidden spread.	Страница {name} находится на скрытом развороте.
 	Page {n}	Страница {n}
@@ -1205,10 +1286,12 @@
 	Panel Locations	Расположение панелей
 	Panel Options	Параметры панели
 	Paper Size:	Формат бумаги:
+	Paper Sizes	Форматы бумаги
 	Paper unknown	Бумага неизвестна
 	Paragraph Border	Граница абзаца
 	Paragraph Borders and Shading	Границы и заливка абзаца
 	Paragraph Borders and Shading…	Границы и заливка абзаца…
+	Paragraph Direction	Направление абзаца
 	Paragraph Direction:	Направление абзаца:
 	Paragraph Layout	Расположение абзаца
 	Paragraph Layout:	Расположение абзаца:
@@ -1260,11 +1343,16 @@
 	Positive Lookahead	Позитивная опережающая проверка
 	Positive Lookbehind	Позитивная ретроспективная проверка
 	Precise	Точный
+	Preflight Book	Предпечатная проверка книги
+	Preflight Book Results	Результаты предпечатной проверки книги
 	Preflight Book…	Предпечатная проверка книги…
+	Preflight Info	Сведения о предпечатной проверке
+	Preflight Options	Параметры предпечатной проверки
 	Preflight Options…	Параметры предпечатной проверки…
 	Preflight Page Range	Диапазон страниц проверки
 	Preflight Profile	Профиль предпечатной проверки
 	Preflight Profile Editor	Редактор профилей предпечатной проверки
+	Preflight Rules	Правила предпечатной проверки
 	Preflight finished: {n} of {total} documents have errors.	Проверка завершена. Документов: {total}, из них с ошибками: {n}.
 	Preflight found 1 error in {profile}.	Предпечатная проверка нашла 1 ошибку по профилю {profile}.
 	Preflight found no errors in {profile}.	Предпечатная проверка не нашла ошибок по профилю {profile}.
@@ -1286,29 +1374,37 @@
 	Preserve Local Formatting	Сохранить локальное форматирование
 	Preserve RGB Numbers	Сохранять значения RGB
 	Preset Details	Сведения о наборе
+	Preset Kinds	Типы наборов
 	Preset Name	Имя набора
 	Preset Options…	Параметры набора…
 	Preset name	Имя набора
 	Preset saved.	Набор сохранён.
 	Preset tags	Готовые теги
 	Presets aren't kept in groups.	Наборы не объединяются в группы.
+	Press Button	Нажать кнопку
 	Preview Change	Предпросмотр изменения
 	Preview Record	Предпросмотр записи
 	Preview thumbnails are not color proofs	Миниатюры предпросмотра не являются цветопробами
 	Preview view	Вид предпросмотра
 	Preview:	Просмотр:
+	Primary text frame	Основная текстовая рамка
 	Print Dialog…	Диалог печати…
+	Print Inks	Краски для печати
 	Print Layer	Печатать слой
+	Print Layout	Макет печати
 	Print Parent Pages	Печатать страницы-шаблоны
+	Print Summary	Сводка по печати
 	Print To:	Печатать в:
 	Print plate: {row}	Печатная форма: {row}
 	Print:	Печать:
 	Print: marks + bleed	Печать: метки + выпуск под обрез
 	Printable area	Область печати
 	Printer Options	Параметры принтера
+	Printer Paper Sizes	Форматы бумаги принтера
 	Printer Profile available	Профиль принтера доступен
 	Printer Profile unavailable: color is {mode}	Профиль принтера недоступен, цвет: {mode}
 	Printer Profile:	Профиль принтера:
+	Printer Profiles	Профили принтера
 	Printer Spread Size	Размер печатного разворота
 	Printer default	Как в настройках принтера
 	Printer spreads larger than the paper are scaled down to fit, and each is centred on its sheet.	Печатные развороты, которые больше бумаги, уменьшаются по её размеру, и каждый центрируется на листе.
@@ -1333,6 +1429,7 @@
 	Quality 	Качество 
 	Quality (1-100):	Качество (1-100):
 	Quick Apply Lists	Списки быстрого применения
+	Quick Apply Options	Параметры быстрого применения
 	Quick Apply Types	Типы быстрого применения
 	Quotes	Кавычки
 	RGB Policy:	Правило для RGB:
@@ -1343,9 +1440,11 @@
 	Recovery Progress	Ход восстановления
 	Rect	Прямоуг.
 	Rectangle Frame Tool	Инструмент «Прямоугольная рамка»
+	Redefine Cell Style	Переопределить стиль ячейки
 	Redefine Character Style	Переопределить стиль символа
 	Redefine Document Style	Переопределить стиль документа
 	Redefine Paragraph Style	Переопределить стиль абзаца
+	Redefine Table Style	Переопределить стиль таблицы
 	Redefined {name}	Стиль {name} переопределён
 	Reference Point	Точка отсчёта
 	Reflowable EPUB	EPUB с переформатируемым макетом
@@ -1365,6 +1464,7 @@
 	Reload every link whose file has changed	Перезагрузить все связи, файлы которых изменились
 	Remove Data Source	Удалить источник данных
 	Remove Embedded Preflight Profile	Удалить встроенный профиль предпечатной проверки
+	Remove Embedded Preset	Удалить встроенный набор
 	Remove Existing Ruler Guides	Удалить имеющиеся направляющие линеек
 	Remove Field	Удалить поле
 	Remove Flex Layout	Удалить гибкий макет
@@ -1381,6 +1481,7 @@
 	Removed 1 row	Удалена 1 строка
 	Removed {n} columns	Удалено столбцов: {n}
 	Removed {n} rows	Удалено строк: {n}
+	Rename Preset	Переименовать набор
 	Rename Style Group	Переименовать группу стилей
 	Renamed {name} to {newName}.	{name} переименован в {newName}.
 	Rendering Intent:	Метод преобразования:
@@ -1393,6 +1494,7 @@
 	Repeat Them	Повторять
 	Replace All	Заменить все
 	Replace All updates this font throughout text and styles. Done keeps remaining fallback fonts.	«Заменить все» меняет этот шрифт во всём тексте и стилях. «Готово» оставляет прочие замещающие шрифты.
+	Replace Document	Заменить документ
 	Replace Document…	Заменить документ…
 	Replace Existing Table of Contents	Заменить имеющееся оглавление
 	Replace File?	Заменить файл?
@@ -1405,6 +1507,8 @@
 	Report an issue	Сообщить о проблеме
 	Report saved: {path}	Отчёт сохранён: {path}
 	Reset Bar Position	Сбросить положение панели
+	Reset Button Preview	Сбросить предпросмотр кнопки
+	Reset Default Trap Preset	Сбросить набор треппинга по умолчанию
 	Reset Density	Сбросить плотность
 	Reset Indents	Сбросить отступы
 	Reset to Built-in Values	Вернуть встроенные значения
@@ -1412,6 +1516,7 @@
 	Resize Anchored Object	Изменить размер привязанного объекта
 	Resize Page	Изменить размер страницы
 	Resize Row or Column	Изменить размер строки или столбца
+	Resize Table	Изменить размер таблицы
 	Resize Window	Изменить размер окна
 	Resize with Page:	Менять размер вместе со страницей:
 	Resize:	Изменить размер:
@@ -1436,12 +1541,14 @@
 	Right Side	С правой стороны
 	Right Stroke	Обводка справа
 	Right-aligned tab	Табуляция по правому краю
+	Right-to-Left	Справа налево
 	Right-to-Left Mark	Метка «справа налево»
 	Right-to-Left Paragraph Direction	Направление абзаца справа налево
 	Right/Bottom	Справа/снизу
 	Roman Baseline	Латинская базовая линия
 	Roman Italics	Латинский курсив
 	Roman Word Break	Разрыв латинских слов
+	Rotate 180°	Повернуть на 180°
 	Rotate Clockwise	Повернуть по часовой стрелке
 	Rotate Counterclockwise	Повернуть против часовой стрелки
 	Rotate Roman Characters in Vertical Text	Поворачивать латинские знаки в вертикальном тексте
@@ -1498,10 +1605,13 @@
 	Save Document Preset	Сохранить набор настроек документа
 	Save Document Preset As:	Сохранить набор настроек документа как:
 	Save Export Preset	Сохранить набор настроек экспорта
+	Save Preflight Report…	Сохранить отчёт предпечатной проверки…
 	Save Preset	Сохранить набор
 	Save Report…	Сохранить отчёт…
 	Save Style	Сохранить стиль
 	Save Styles…	Сохранить стили…
+	Save TOC Style	Сохранить стиль оглавления
+	Save Trap Preset	Сохранить набор треппинга
 	Save as DesignCraft…	Сохранить как DesignCraft…
 	Save documents as:	Сохранять документы как:
 	Save the changes to {name} before closing?	Сохранить изменения в {name} перед закрытием?
@@ -1529,6 +1639,7 @@
 	Section page numbers (Preferences › General › Page Numbering)	Номера страниц по разделам («Установки» › «Основные» › «Нумерация страниц»)
 	Select All Unused	Выделить все неиспользуемые
 	Select Anchored Object	Выделить привязанный объект
+	Select Book Documents	Выделить документы книги
 	Select Cell	Выделить ячейку
 	Select Guide	Выделить направляющую
 	Select Page	Выделить страницу
@@ -1554,6 +1665,7 @@
 	Selected Text	Выделенный текст
 	Separating…	Цветоделение…
 	Separations	Цветоделения
+	Separator	Разделитель
 	Sequence reset to All Pages for spreads	Для разворотов последовательность сброшена на «Все страницы»
 	Sequence:	Последовательность:
 	Serif	С засечками
@@ -1561,6 +1673,9 @@
 	Set Anchor	Изменить опорную точку
 	Set Attribute	Задать атрибут
 	Set Composite Font	Задать составной шрифт
+	Set Default Preset	Задать набор по умолчанию
+	Set Default Style	Задать стиль по умолчанию
+	Set Default Table Style	Задать стиль таблицы по умолчанию
 	Set Font Size Limits	Задать пределы размера шрифта
 	Set OpenType Features	Задать функции OpenType
 	Set all conflicts to	Для всех конфликтов выбрать
@@ -1582,6 +1697,7 @@
 	Shortcut:	Сочетание клавиш:
 	Show All Plates	Показать все формы
 	Show CJK Features	Показывать функции CJK
+	Show Flex Controls	Показать элементы гибкого макета
 	Show Hidden Spreads	Показывать скрытые развороты
 	Show Layer	Показывать слой
 	Show Parent Page Overlay	Показывать наложение страницы-шаблона
@@ -1647,6 +1763,9 @@
 	Space Between	Равные промежутки между элементами
 	Space Between Pages:	Расстояние между страницами:
 	Space Evenly	Равномерные промежутки
+	Space after	Отбивка после
+	Space before	Отбивка перед
+	Space between	Интервал между
 	Span Columns	Объединение колонок
 paragraphLayout	Span Columns	На все колонки
 	Span Columns…	Объединение колонок…
@@ -1654,6 +1773,8 @@ paragraphLayout	Span Columns	На все колонки
 	Special Characters View	Вид панели специальных символов
 	Specify Attributes to Change…	Задать атрибуты замены…
 	Specify Attributes to Find…	Задать атрибуты поиска…
+	Spelling Dictionaries	Орфографические словари
+	Spelling at Caret	Орфография у курсора
 	Spelling not checked: no dictionary for {}	Орфография не проверена: нет словаря для языка {}
 	Spine	Корешок
 	Split Column	Разделение колонки
@@ -1669,6 +1790,7 @@ paragraphLayout	Split Column	Разделить колонку
 	Spread is hidden	Разворот скрыт
 	Spread shown	Разворот показан
 	Spread:	Расширение:
+	Spreadsheet Import Options: Sheets	Параметры импорта таблицы: листы
 	Start	В начале
 	Start #	Начальный №
 	Start At	Начать с
@@ -1678,11 +1800,13 @@ paragraphLayout	Split Column	Разделить колонку
 	Start Paragraph:	Начинать абзац:
 	Start Row	Начинать строку
 	Start Section	Начать раздел
+	Start number	Начальный номер
 	State	Состояние
 	Step:	Шаг:
 	Stop Preview	Завершить предпросмотр
 	Story Editor Table View	Вид таблиц в редакторе материала
 	Story Editor — {count} words	Редактор материала: слов {count}
+	Story Markers	Маркеры материала
 	Story Options	Параметры материала
 	Story {story} ← story {parent}	Материал {story} ← материал {parent}
 	Stroke Behind Fill	Обводка под заливкой
@@ -1697,6 +1821,7 @@ paragraphLayout	Split Column	Разделить колонку
 	Stylistic Alternates	Стилистические варианты
 	Stylistic Set	Стилистический набор
 	Subject:	Тема:
+	Suggestions	Варианты
 	Suppress Text Wrap When Layer is Hidden	Отключать обтекание, когда слой скрыт
 	Swap Fill and Stroke	Поменять заливку и обводку
 	Swap Text Fill and Stroke	Поменять заливку и обводку текста
@@ -1708,7 +1833,9 @@ paragraphLayout	Split Column	Разделить колонку
 	Swatch drop: fill	Перетаскивание образца: заливка
 	Swatch drop: stroke	Перетаскивание образца: обводка
 	Swatch:	Образец:
+	Synchronize Options	Параметры синхронизации
 	TOC Style:	Стиль оглавления:
+	TOC Styles	Стили оглавления
 	Tab Position:	Позиция табуляции:
 	Tab aligned on a character	Табуляция по знаку
 	Table Anchor	Привязка таблицы
@@ -1717,15 +1844,19 @@ paragraphLayout	Split Column	Разделить колонку
 	Table Formatting Controls	Элементы форматирования таблицы
 	Table Options…	Параметры таблицы…
 	Table Setup	Настройка таблицы
+	Table Setup…	Настройка таблицы…
 	Table Spacing	Интервалы таблицы
 	Table Style Options	Параметры стиля таблицы
+	Table Style Overrides	Переопределения стиля таблицы
 	Table Styles	Стили таблиц
 	Table collapsed	Таблица свёрнута
 	Table expanded	Таблица развёрнута
+	Table of Contents Source Styles	Исходные стили оглавления
 	Table selected	Таблица выделена
 	Table: {rows} rows, {columns} columns	Таблица: строк {rows}, столбцов {columns}
 	Tablet 1024 × 1366	Планшет 1024 × 1366
 	Tabular	Табличные
+	Take It	Переназначить
 	Tamil	Тамильский
 	Tan	Желтовато-коричневый
 	Task Bar fill	Заливка на панели задач
@@ -1743,6 +1874,7 @@ paragraphLayout	Split Column	Разделить колонку
 	Text Only	Только текст
 	Text Only pastes tables from other applications as tab-separated text, which can fill selected table cells or be converted with Table › Convert Text to Table.	В режиме «Только текст» таблицы из других приложений вставляются как текст с разделением табуляцией. Им можно заполнить выделенные ячейки таблицы или преобразовать его командой «Таблица › Преобразовать текст в таблицу».
 	Text Rotation	Поворот текста
+	Text Wrap Outline	Контур обтекания текстом
 	Text anchor “{name}”	Текстовый якорь «{name}»
 	Text anchor “{name}” on page {page}	Текстовый якорь «{name}» на странице {page}
 	Text and Formatting	Текст и форматирование
@@ -1783,6 +1915,7 @@ paragraphLayout	Split Column	Разделить колонку
 	The document isn't being checked now. Continue outputs it unchecked.	Документ сейчас не проверяется. «Продолжить» выведет его без проверки.
 	The document no longer has this preset.	В документе больше нет этого набора.
 	The document the dialog opened on is closed.	Документ, для которого открыт диалог, закрыт.
+	The document the dialog opened on is no longer the active one	Документ, для которого открыто это окно, больше не активен
 	The document this dialog opened on is no longer active.	Документ, для которого было открыто это окно, больше не активен.
 	The document this dialog was opened for has closed	Документ, для которого был открыт этот диалог, закрыт
 	The document this dialog was opened for is no longer the active one; nothing was changed	Документ, для которого было открыто это окно, больше не активен; ничего не изменено
@@ -1888,11 +2021,13 @@ paragraphLayout	Split Column	Разделить колонку
 	Transform Anchored Image Content	Трансформировать содержимое привязанного изображения
 	Transition	Переход
 	Transparency Flattener	Сведение прозрачности
+	Transparency…	Прозрачность…
 	Transparent Objects	Прозрачные объекты
 	Transparent background	Прозрачный фон
 	Transverse:	Поперечная подача:
 	Trap 1-Bit Images	Треппинг 1-битных изображений
 	Trap Appearance	Внешний вид треппинга
+	Trap Areas of a Sheet	Области треппинга на листе
 	Trap Assignments	Назначения треппинга
 	Trap Color Reduction:	Ослабление цвета треппинга:
 	Trap Images Internally	Треппинг внутри изображений
@@ -1900,12 +2035,14 @@ paragraphLayout	Split Column	Разделить колонку
 	Trap Objects To Images	Треппинг объектов с изображениями
 	Trap Placement is for the edge between an object and an image. 1-bit images don't use it.	Параметр «Размещение треппинга» действует на границе между объектом и изображением. Однобитные изображения его не используют.
 	Trap Placement:	Размещение треппинга:
+	Trap Preset Conflicts	Конфликты наборов треппинга
 	Trap Preset:	Набор треппинга:
 	Trap Presets	Наборы треппинга
 	Trap Presets Panel Menu	Меню панели наборов треппинга
 	Trap Thresholds	Пороги треппинга
 	Trap Width	Ширина треппинга
 	Trap width {default}, black {black}	Ширина треппинга {default}, для чёрного {black}
+	Trapping Status	Состояние треппинга
 	Trapping is applied when separations are printed. It never shows in the editing view.	Треппинг применяется при печати цветоделений. В режиме редактирования он не отображается.
 	Trapping isn't built into this version yet	Треппинг пока не встроен в эту версию
 	Trapping isn't built into this version yet: trap presets change no output.	Треппинг пока не встроен в эту версию: наборы треппинга не влияют на вывод.
@@ -1928,8 +2065,10 @@ paragraphLayout	Split Column	Разделить колонку
 	Unhide Spread	Показать разворот
 	Unlimited	Без ограничения
 	Unlock Zero Point	Разблокировать нулевую точку
+	Unreadable	Не читается
 	Unsaved Changes	Несохранённые изменения
 	Until	До
+	Unused Trap Presets	Неиспользуемые наборы треппинга
 	Up/Down Position:	Положение сверху/снизу:
 	Update All	Обновить все
 	Update Data Source	Обновить источник данных
@@ -2021,7 +2160,11 @@ paragraphLayout	Split Column	Разделить колонку
 	[Root]	[Корень]
 	a group `{path}` already exists	группа «{path}» уже существует
 	and {k} more	и ещё {k}
+	built-in	встроенный
+	default	по умолчанию
+	differs	отличается
 	dropcap	буквица
+	empty shortcut	пустое сочетание клавиш
 	image editing	редактирование изображений
 	in document	в документе
 	inserted by its own command	вставляется отдельной командой
@@ -2037,15 +2180,20 @@ paragraphLayout	Split Column	Разделить колонку
 	paragraph style "{name}"	стиль абзаца «{name}»
 	photo library and raw development	фототека и проявка RAW
 	reading, organizing and protecting PDFs	чтение, упорядочивание и защита PDF
+	reserved by the system	зарезервировано системой
 	select a document page	выберите страницу документа
+	selected	выделено
+	targeted	текущая цель
 	the default printer	принтер по умолчанию
 	the document's CMYK	CMYK документа
 	the document's colour profiles and intents (Edit › Assign Profiles)	цветовые профили и методы преобразования документа («Редактирование › Назначить профили»)
+	undone	отменено
 	varies {least}% to {most}%	от {least}% до {most}%
 	vector illustration	векторная иллюстрация
 	video editing, color and sound	монтаж видео, цвет и звук
 	{Panel} Menu	Меню панели «{Panel}»
 	{chord} edits text, so it can't apply a style.	Сочетание {chord} служит для правки текста, поэтому его нельзя назначить стилю.
+	{chord} is reserved by the system	Сочетание {chord} зарезервировано системой
 	{chord} is reserved by the system.	Сочетание {chord} зарезервировано системой.
 	{chord} is the shortcut of {command}.	Сочетание {chord} назначено команде «{command}».
 	{contributors} contributors · {commits} commits	Участников: {contributors} · коммитов: {commits}
@@ -2109,6 +2257,8 @@ paragraphLayout	Split Column	Разделить колонку
 	{} table cell(s) with a broken style link: they follow their table style again	ячейки таблиц с разорванной связью со стилем: {} (они снова следуют стилю таблицы)
 	~~ marks a second-choice break and ~~~ a poor but acceptable one. A ~ before the word means never hyphenate it. Type \\~ for a tilde that is part of the word.	~~ отмечает запасное место переноса, а ~~~ неудачное, но допустимое. ~ перед словом запрещает его переносить. Введите \\~, чтобы тильда была частью слова.
 	« Add	« Добавить
+	ΔLOC	Δстрок
 	“{file}” already exists. Do you want to replace it?	Файл «{file}» уже существует. Заменить его?
 	“{}” has been edited in this layout. Updating replaces those edits with the text from the file.	«{}» редактировался в этом макете. При обновлении эти правки будут заменены текстом из файла.
 	“{}” has changes that are not saved. Save them before closing?	В «{}» есть несохранённые изменения. Сохранить их перед закрытием?
+	−LOC	−строк

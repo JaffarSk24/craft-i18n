@@ -2093,3 +2093,152 @@ paragraphLayout	Split Column
 	Zero or More Times
 	Zero or More Times, Shortest Match
 	Zero or One Time, Shortest Match
+	(modified)
+	(unchanged)
+	+Bin
+	+LOC
+	Add Button Action
+	Add or Remove Rows or Columns
+	Allowed sizes
+	Alternate layout
+	Auto size
+	Bleed out of range
+	Book Table of Contents Freshness
+	Booklet Plan
+	Bookmarks panel
+	Button Action Issues
+	Button Action Kinds
+	Button Preview State
+	Changed
+	Clear Cells
+	Column gutter
+	Conflicts
+	Copy Pages from Document
+	Cover image
+	Definition
+	Delete Button Action
+	Delete History State
+	Delete Object Style…
+	Delete TOC Style
+	Delete Trap Presets
+	Document Output Settings
+	Document Profiles
+	Duplicate Cell Style
+	Duplicate Object Style
+	Duplicate Table Style
+	Duplicate Trap Preset
+	Edit Button Action
+	Editorial
+	Effects Levels
+	Embed Preset
+	Export JPEG…
+	Export PNG…
+	Export Preset
+	Extend Cell Selection
+	Extension
+	Facing pages
+	Family
+	Find Next (Object)
+	Font size limits must satisfy {lowest} <= min <= max <= {highest} pt
+	Get Cell Options
+	Get Table Layout
+	Go to History State
+	Headers and Footers…
+	Hide or Unhide Spread
+	History States
+	Identifier
+	Import Presets
+	Import as New Set
+	Insert Kashidas
+	Instructions
+	Keep Print Settings
+	Layout page
+	Leading Step
+	Left-to-Right
+	Line breaks
+	Link Summary
+	Load Document Fonts
+	Margins out of range
+	Merge User Dictionary
+	Move Book Document
+	Move Button Action
+	Move to Cell
+	N/A
+	New Document Defaults
+	New Document from History State
+	New shortcut:
+	Open Book Document
+	Open Package
+	PDF Presets
+	Page Sizes
+	Page layout
+	Page size out of range (1 pt to 216 in)
+	Paper Sizes
+	Paragraph Direction
+	Preflight Book
+	Preflight Book Results
+	Preflight Info
+	Preflight Options
+	Preflight Rules
+	Preset Kinds
+	Press Button
+	Primary text frame
+	Print Inks
+	Print Layout
+	Print Summary
+	Printer Paper Sizes
+	Printer Profiles
+	Quick Apply Options
+	Redefine Cell Style
+	Redefine Table Style
+	Remove Embedded Preset
+	Rename Preset
+	Replace Document
+	Reset Button Preview
+	Reset Default Trap Preset
+	Resize Table
+	Right-to-Left
+	Rotate 180°
+	Save Preflight Report…
+	Save TOC Style
+	Save Trap Preset
+	Select Book Documents
+	Separator
+	Set Default Preset
+	Set Default Style
+	Set Default Table Style
+	Show Flex Controls
+	Space after
+	Space before
+	Space between
+	Spelling Dictionaries
+	Spelling at Caret
+	Spreadsheet Import Options: Sheets
+	Start number
+	Story Markers
+	Suggestions
+	Synchronize Options
+	TOC Styles
+	Table Setup…
+	Table Style Overrides
+	Table of Contents Source Styles
+	Take It
+	Text Wrap Outline
+	The document the dialog opened on is no longer the active one
+	Transparency…
+	Trap Areas of a Sheet
+	Trap Preset Conflicts
+	Trapping Status
+	Unreadable
+	Unused Trap Presets
+	built-in
+	default
+	differs
+	empty shortcut
+	reserved by the system
+	selected
+	targeted
+	undone
+	{chord} is reserved by the system
+	ΔLOC
+	−LOC
